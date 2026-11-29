@@ -1,22 +1,22 @@
 <!-- public -->
 # ciphers
 
-Attempts on famous unsolved ciphers. Mostly negative results, each with the code and test corpus to repeat them.
+Attempts at famous unsolved ciphers. Most ended without a solution. Each folder has the code and test texts needed to repeat the work and check it.
 
-Worked on with AI tools. Every method is checked against a control it should solve before any claim is made about the real cipher.
+Every method is first run on a test case it should be able to solve before any claim is made about the real cipher. Worked on with AI tools.
 
-| Folder | Cipher | Outcome |
+| Folder | Cipher | Status |
 |---|---|---|
-| `beale` | Beale ciphers 1 and 3 | Tested as book ciphers against about 7,000 texts. No key found. Control B2 decodes with the Declaration of Independence. Evidence B1 and B3 are not ordinary book ciphers |
-| `somerton-man` | Somerton Man ("Tamam Shud") code | Letters fit English word initials, matching earlier work. No source text in a 70-text, 5.3M-word corpus |
-| `zodiac` | Zodiac Z13 and Z32, plus suspects | Public evidence names nobody. No suspect's name fits Z13 literally. Z13 and Z32 are too short for any solver: under 200 letters it prefers garbage to the true text |
-| `lovisa-ulrika` | Swedish royal cipher letters, 1760s | Partly read. 1,655 groups of a French dispatch transcribed. A passage beyond the surviving clear copy of a 1764 letter recovered. Priority unverified: Jägerskiöld reported deciphering letters in the collection |
-| `debosnys` | Henry Debosnys jailhouse cipher, 1882–83 | No key found. Screened 100,000+ French poetry passages and 30,137 songbook passages, with planted controls and held-out lines |
+| `beale` | Beale ciphers 1 and 3 | No key found. Tested as book ciphers against about 7,000 texts. The same search finds the Declaration of Independence as the key to cipher 2, and the number patterns in 1 and 3 suggest they aren't ordinary book ciphers |
+| `somerton-man` | Somerton Man ("Tamam Shud") code | No source found. The letters do look like the first letters of English words, as earlier work said, but none of 70 texts (5.3 million words) matches |
+| `zodiac` | Zodiac Z13 and Z32, and the suspects | Unsolved. The public evidence doesn't identify anyone, and no suspect's name fits Z13 as written. Both ciphers are too short to solve reliably, since below about 200 letters solvers score nonsense higher than the real text |
+| `lovisa-ulrika` | Queen Lovisa Ulrika's cipher letters, 1760s | Partly read. Transcribed 1,655 number groups from a French dispatch and recovered a passage that goes further than the surviving plain copy of a 1764 letter. The historian Jägerskiöld reported deciphering letters from this collection, so how much is new isn't settled |
+| `debosnys` | Henry Debosnys jailhouse cipher, 1882–83 | No key found. Screened over 100,000 French poetry passages and 30,137 songbook passages. Test texts hidden in the collection were found every time |
 | [historical-cipher-readings](historical-cipher-readings/README.md) | Mexican telegrams, French newspaper ads and related archival studies | Three González Garza documents read with the Hernández card and eleven *Le Figaro* notices deciphered. Includes the original wording, translations and reproduction scripts. |
 
 ## Solved
 
-Pancho Villa / Carbajal telegrams, 1914: transcriptions, reconstructed key and checks are in [pancho-villa-telegram-decipherment](https://github.com/ashtonwallen/pancho-villa-telegram-decipherment).
+The 1914 Pancho Villa and Carbajal telegrams have their own repo with the transcriptions, the rebuilt key and the checks: [pancho-villa-telegram-decipherment](https://github.com/ashtonwallen/pancho-villa-telegram-decipherment).
 
 ## Running
 
@@ -27,12 +27,12 @@ cd beale
 uv run python run_all.py
 ```
 
-Raw texts and large result files are left out. `DATA.md` and `data-manifest.csv` in each folder list every left-out file with size and SHA-256. The notes and download scripts say where each one came from.
+Raw texts and large result files aren't in the repo. `DATA.md` and `data-manifest.csv` in each folder list every missing file with its size and SHA-256 hash, and the notes and download scripts say where to get them.
 
-## Notes on the Zodiac folder
+## Zodiac suspects
 
-The suspect matrix compares published evidence. It does not accuse anyone. Its main finding is that the evidence doesn't support naming a suspect.
+The suspect comparison lays out the published evidence side by side. It doesn't accuse anyone, and the main thing it shows is that the evidence isn't enough to name a suspect.
 
 ## License
 
-Code: MIT. Text and notes: CC BY 4.0.
+Code is MIT. Text and notes are CC BY 4.0.
