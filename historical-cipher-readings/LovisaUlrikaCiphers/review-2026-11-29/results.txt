@@ -1,0 +1,14 @@
+March clear suffix: 1331 normalized letters. May draft: 1892.
+Cipher: 592 groups, 31 main lines.
+c01 vs March: 620/1331, 0.466
+c01 vs May: 51/1892, 0.027
+c02 vs March: 988/1331, 0.742
+c02 vs May: 120/1892, 0.063
+27 Nov tagged reading vs March: 1248/1331, 0.938
+27 Nov tagged reading vs May: 82/1892, 0.043
+March, c02, maximum of 200 shuffled keys: 87/1331
+Swedish windows in order, c01, matching letters in 5+ blocks: [13, 17, 21, 0]; sum 51
+Swedish windows, c01, maximum sum with 200 shuffled keys: 28
+89R dateline, c02 unmodified: a#forsden#januarii
+88L.04, c01 unmodified: utrattautan
+88L.04, c02 unmodified: utrattautan

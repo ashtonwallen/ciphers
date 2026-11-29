@@ -1,0 +1,99 @@
+Presidio telegrams of March 27 and 29, 1911
+Research status, November 28, 2026
+
+Two Western Union telegrams from Presidio, Texas, to El Paso survive in the
+Federico González Garza papers at the Centro de Estudios de Historia de México
+(CEHM), Fondo CMXV. The March 29 telegram contains the exact letter sequence
+ENTREVISTADOCON. Reading it as “entrevistado con…” extends the published
+reading. A passage in the March 27 afternoon telegram may refer to a meeting
+and negotiations. That reading requires changes to four decoded letters.
+
+How to check the letters
+------------------------
+The card headed “Hernández” pairs L with A, N with E, R with I, S with O,
+and T with U. Exchange the letters in either direction and copy every other
+letter as written. The spaces on the form separate groups for transmission.
+A Spanish word can end inside a group or continue across groups. Capital
+letters below make the comparison easier. The spaces in the two aligned
+rows follow the telegram.
+
+Key card, CMXV.16.1557.1, image 16
+https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/16/1557/1/CMXV.16.1557.1.0016.jpg
+
+March 29, 7:45 p.m. — CMXV.15.1432.3-4
+--------------------------------------
+The form is signed “E. H. Leroy” and addressed to Fred G. Garza at the
+Alberta Hotel. Its first line ends with NEUIN. The second line begins
+VROUL DSCSE UMONS. Applying the card gives these results.
+
+    Form    NEUIN  VROUL  DSCSE  UMONS
+    Card    ENTRE  VISTA  DOCON  TMSEO
+
+The first three groups give ENTREVISTADOCON, all 15 letters exactly.
+“Entrevistado con…” (“met with…”) accounts for the participial ending -do
+and the following letters con. The public project already printed DOCON in
+its mechanical output. Its interpreted reading stopped at “entrevista” and
+listed DSCSE among the unread groups. The advance here is the word division
+across those groups.
+
+The space after CON in the suggested reading is editorial. The actual
+stream continues CONTMSEO. CON could be the start of a longer word, and
+the text does not securely identify the other party. LUQUE occurs earlier
+on the form. Its presence does not by itself establish who met whom.
+
+March 29 original
+https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/15/1432/3-4/CMXV.15.1432.3-4.0001.jpg
+
+March 27, 3:08 p.m. — CMXV.15.1420.6-6
+--------------------------------------
+The form is signed “B. H. Leroy” and addressed to Fred G. Garcia at the
+Alberta Hotel. The public project recognized “salgo”, “hoy”, “carta”,
+“Luque” and “arreglos”. The last two lines on the form give this sequence.
+
+    Form    CLIUL  ATQTN  TIDSN  CUINO  ROTLN  CUILI  LIING  ASOCL  PRUTA
+    Card    CARTA  LUQUE  URDOE  CTRES  ISUAE  CTRAR  ARREG  LOSCA  PITUL
+
+Regrouping without changing any letters gives
+
+    CARTA LUQUE | URDO | ECTRESISUA | ECTRAR | ARREGLOS | CAPITUL
+
+ECTRESISUA could be ENTREVISTA (“meeting”). This requires three changes
+at positions 2 (C to N), 6 (S to V) and 9 (U to T). ECTRAR could be
+ENTRAR (“enter”), with the same C to N change at position 2. In sequence
+they suggest “entrevista … entrar [en] arreglos”, a meeting and the
+opening of talks. The bracketed en supplies ordinary Spanish syntax and
+has no corresponding letters on the form. The March 29 telegram supplies
+an exact ENTREVISTA stem and also mentions Luque.
+
+URDO remains unresolved. Both URGE and PIDO would require two substitutions.
+CAPITUL is the exact end of the message before the signature. “Capitular”
+and “capitulación” fit the subject, but the ending is missing. On March 29
+the El Paso Morning Times reported a private letter received from Presidio
+the previous afternoon predicting Ojinaga's capitulation. The report gives
+context for the fragment. It does not reproduce this telegram or verify
+its wording. The March 27 passage remains a proposed partial reading.
+
+March 27 afternoon original
+https://visor.cehm.org.mx/assets/docx/fondos/jzd/CMXV/15/1420/6-6/CMXV.15.1420.6-6.0001.jpg
+El Paso Morning Times, March 29, 1911, front page, “Capitulation of Ojinaga Is Daily Expected”
+https://texashistory.unt.edu/ark:/67531/metapth541137/m1/1/
+
+Prior readings and limits
+-------------------------
+William Echols identified the Hernández card for a related telegram.
+Daniel Jalkut applied it to these siblings in Cyphersolver contribution
+831. Its reviewed status for both telegrams was “decoded, not read”.
+The public transcription and mechanical output supply the baseline for
+the comparison above. Neither whole message has a verified reading. The
+archive's distinct March 27 morning telegram, CMXV.15.1420.5-6, already
+had a partial reading of ten sure words out of nineteen. The additions
+in this note concern the afternoon and March 29 telegrams only.
+
+Cyphersolver's interpreted readings
+https://github.com/dbourdeau/cyphersolver/blob/main/targets/duron1911/siblings/reading.md
+Published mechanical output
+https://github.com/dbourdeau/cyphersolver/blob/main/targets/duron1911/siblings/decryption.txt
+Contributor's verification and review history
+https://github.com/dbourdeau/cyphersolver/pull/831#issuecomment-7044070500
+Catalogue entry 1462
+https://cyphersolver.com/solve/1462.html

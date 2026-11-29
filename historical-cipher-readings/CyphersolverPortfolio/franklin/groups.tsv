@@ -1,0 +1,50 @@
+witness	manuscript_line	groups	notes
+signed	1	357 495 215 120^ 522 379 134 208 569 583 213 543	
+signed	2	239_ 642 485 260 559_ 338 569 38 55 55 42__ 241 539 228_ 141^ 619	Two further dark points above the right edge of 559 may belong to the red gloss or the notation. There is no 280 after 228.
+signed	3	422 379 180 338 68 19^ 658 250 50 416 42_ 417 370 365 352	The red gloss over 370 reads sha. 352 is on the line.
+signed	4	102 583 2 68 2 153 392 241 187^ 191 272 143_ 206 379 141^ 78	
+signed	5	650 241 80 548 93 460 122 143_ 460 379 141^ 180 559 583 140	Both occurrences of 460 carry the red gloss Money. Each final digit is a short oval.
+signed	6	383 78 510_? 365 365 80 140_ 280_ 143_ 159 258^ 142 418 140	510 is heavily inked. A point below it and smaller strokes beside it are visible. The force of those marks is unclear.
+signed	7	384 559 559 640 195 30 19 619 525 27	The last two groups are 525 and 27.
+duplicate	1	357 495 215 120^	
+duplicate	2	522 379 134 208 569 583 213 543 239_ 642	
+duplicate	3	485 260 559_ 338 569 38 55 55 42__ 241 539 228_	The two dots below 42 are vertically arranged.
+duplicate	4	280 141^ 619 422 379 180 338 68 19^ 658 250	
+duplicate	5	50 416 42_ 417 379 365 +352 102 583 2 68 2 153 392	352 is above the writing line, with a caret after 365. It counts once.
+duplicate	6	241 187^ 191 272 143_ 206 379 141^ 78 650 241	
+duplicate	7	80 548 93 460 122 143_ 466 379 141^ 180 559	
+duplicate	8	583 140 383 78 510 365 365 80 140_ 280_ 143_	
+duplicate	9	159 258^ 142 418 140 384 559 559 640^ 195 30	
+duplicate	10	19 619 525 27	
+triplicate	1	357 495 215 120^	An ink blot touches the last digit of 120 beside the overdot.
+triplicate	2	522 379 134 208 569 583 213 543 239_ 642	
+triplicate	3	485 260 559_ 338 569 38 55 55 42__ 241	The two dots below 42 are side by side.
+triplicate	4	539 228_ 280 141^ 619_? 422 379 180 338 68	A small separate stroke lies below and to the left of 619.
+triplicate	5	19^ 658 250 50 416^? 42_ 417 379 365 102	A fine ink fleck is visible above 416.
+triplicate	6	583 2 68 2 153 392 241 187^ 191 272 143_	
+triplicate	7	206 379 141^ 78 650 241 80 548^? 93 460 122	A faint point lies above 548.
+triplicate	8	143_ 466 379 141^ 180 559 583 140 383 78 510	
+triplicate	9	365 365 80 140_ 280_ 143__ 159 258^ 142 418	Two small points are visible below 143.
+triplicate	10	140 384 559 559 640^ 195 30 19 619 525	
+triplicate	11	27	
+fourth	1	357 495 215 120^ 522 379 134 208	
+fourth	2	569 583 213 543 239_ 642 485 260 559_	
+fourth	3	338 569 38 55 55 42__ 241 539 228 280	
+fourth	4	141^ 619 422 379 180 338 68 19^ 658	
+fourth	5	250 50 416 42_ 417 379 365 102 583 2	
+fourth	6	68 2 153 392 241 187^ 191 272 143_	
+fourth	7	206 379 141^ 78 650 241 80 548 93	
+fourth	8	460 122 143_ 466 379 141^ 180 559	
+fourth	9	583 140 383 78 510 365 365 80 140_	
+fourth	10	280_ 143_ 159 258^ 142 418 140 384 559	
+fourth	11	559 640^ 195 30 19 619 525 27	
+register	1	357 495 215 120^ 522 379 134	A second point follows the separator after 522, below and to its right.
+register	2	208 569 583 213 543 239 642 485	
+register	3	260 559 338? 569 38 55 55 42 241	The middle digit of the first 338 is faint.
+register	4	539 228^? 280 141 619 422 379 180	A faint speck is visible above and to the right of 228.
+register	5	338 68 19^ 658 250 50 416 42 417 379	
+register	6	365 102 583 2 68 2 153 392 241	
+register	7	187 191 272 143_ 206^? 379 141^? 180 559	A faint point or speck lies above each of 206 and 141. 180 is heavily inked.
+register	8	583 140 383 78 510 365 365 80 140	The second 365 is faint.
+register	9	280_ 143_ 159 258^ 142 418 140 384	
+register	10	559 559 640 195 30 19^ 619 525 27	A diagonal stroke precedes 27.

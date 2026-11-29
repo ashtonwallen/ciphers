@@ -1,0 +1,56 @@
+Historical cipher portfolio, November 29, 2026
+Local review of 31 distinct documents. Fourteen whole-document cipher readings
+were added to the original 17. Additional catalogue checks are filed separately.
+
+3 González Garza documents addressed to Braulio Hernández. The April 1, 1911
+telegram gives CHIHUAHUA and OJINAGA, 16/16 letters. The March 30 letter gives
+seven coded words in full, 47/47 letters. A March 29 outgoing reply reproduces
+TOTAL and HOMBRS. The incoming telegram supplies the missing E. Earlier work
+established the card. See complete-mexico/README.md and complete-mexico/march29.md.
+
+11 Le Figaro notices from Didier Müller's separate collection, all with blank
+decipherment fields on November 29. Six alphabetic notices account for 402
+cipher letters, including the Rarécourt and Clermont-en-Argonne place names.
+Five numbered notices account for a further 93. Their headings assign A the
+values 2, 5 and 3. Two October messages resolve in sense throughout. Exact
+expansions of some abbreviations in the other messages remain open. See
+complete-press/READINGS.md, complete-argonne/reading.md and complete-numeric/reading.md.
+
+9 San Antonio telegrams. Gabriel’s April 27, 1911 message has a partial
+reading supported by the May 1 correspondence. Eight forms with existing
+period decipherments were checked against the G.A. key, reproducing
+163 of 166 pencilled letters. See ../MaderoTelegramConcordance1911.
+
+1 Carbajal draft. The August 2, 1914 draft matches the account of Villa’s
+election proposal. The counts show 17 quotation-aligned occurrences and
+two conditional placements among 40 code groups. The codebook is open.
+See ../CarbajalTelegram1914/cipher-word-count.md.
+
+3 Swedish dispatches. A contemporary clear and Jägerskiöld’s citation
+identify the January 5 report. The March 6 cipher continuation matches
+31 lines to the final 304 words of the filed decipherment. The line
+guide preserves 1,331 normalized letters. The witness corroborates
+three conjectured code values at seven places. Two of those values also
+occur in different sentences in other dispatches. On the undated
+dispatch two values for dates are supported by other letters.
+See ../LovisaUlrikaCiphers/review-2026-11-29.
+
+2 Bonilla telegrams. Ashton's previous Villa study had already supplied
+the readings of both short passages. A June 1914 El Paso newspaper
+identifies the engineer as Manuel Bonilla and describes his post.
+See bonilla/reading.md and run python bonilla/replay.py.
+
+1 Presidio extension. The March 29, 1911 sheet gives ENTREVISTADOCON.
+The additional March 27 afternoon reading is tentative and excluded
+from the document total. Its ending gains a contemporary parallel in the
+March 29 outgoing reply. See complete-mexico/march29.md.
+
+1 Livingston-to-Franklin dispatch of September 18, 1782. Four Penn
+copies and one office-register copy preserve five witnesses to this
+one item. A contemporary decipherment and Yale’s working transcription
+recover the passage omitted by Wharton. Direct comparison documents
+variant code groups. See franklin/reading.md and run python
+franklin/collate.py for the numeral comparison.
+
+Earlier decipherments and contextual proposals are credited in the
+corresponding study files. Catalogue-wide priority remains unverified.

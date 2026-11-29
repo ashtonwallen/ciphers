@@ -1,0 +1,37 @@
+# Riksarkivet A0073297, 106 right and 107 left. 4/15 May 1764 draft.
+# One line per manuscript line. [del:...] is crossed out; [ins:...] is inserted.
+# Hyphens at line ends mark words that continue on the next manuscript line.
+106R.01 J’ai [del:reavoir] reçu avec une reconnoissance très sensible vos deux lettres du
+106R.02 10 [del:d’Avril] de May et du 22 d’Avr: ainsi qu’une autre en chiffre et sans date.
+106R.03 Vous devés assés connoitre mes sentimens pour ne pas douter du plaisir
+106R.04 avec lequel j’ai appris les bon[del:nes] apparances qui se presentent ches-
+106R.05 nous pour le succès de nos affaires. La Cour d’ici n’en paroit pas avoir
+106R.06 des idées aussi avantageuses. [del:car] l’on m’a au contraire fait connoi-
+106R.07 tre que leurs Majestés se laissent imposer de plus [ins:en plus] par les promesses
+106R.08 de certaines gens qui loin de vouloir jamais les effectuer, tachent seule-
+106R.09 ment de détourner la Cour de ses anciennes liaisons pour la planter
+106R.10 ensuite là. Je m’applique autant que possible à détruire ces im-
+106R.11 pressions et au moins fait on quelque fois semblant de me croire. Mon-
+106R.12 sieur de Panin [del:les assurances les plus positives de] continue aussi toujours
+106R.13 de donner les assurances les plus positives de l’intention ferme où est
+106R.14 l’Impératrice de remettre le Roi dans une situation plus désirable, mais
+106R.15 autant que j’ai pû approfondir, la maniere de penser de cette Princesse,
+106R.16 il seroit inutile de se flatter qu’Elle poussera ce projet a un certain point,
+106R.17 et je sais à n’en [ins:pouvoir] douter que le Roi de Prusse la fortifie dans ces sentimens.
+106R.18 Ce Prince vient de s’unir etroitement avec Elle et persistera vraisembl-
+106R.19 ement encore longtemps dans son ancien sisteme. Vous jugés donc com-
+106R.20 bien il est important dans des circonstances aussi délicates de cacher
+107L.01 ses prédilections, de n’indisposer personne et de menager les deux
+107L.02 partis de façon à pouvoir profiter habilement des circonstances
+107L.03 d’autant plus qu’il y a des gens qui pour faire leur cour à l’Impé-
+107L.04 ratrice tachent de l’allarmer au sujet des dispositions de Sa Majesté
+107L.05 la Reine, je ne veux [ins:pas] croire que Saldern et Stakejeff soient du
+107L.06 nombre, mais ce que je sais positivement, c’est qu’ils rapportent
+107L.07 ici toutes sortes d’histoires qu’ils feroient sans doute mieux de taire.
+107L.08 Le premier loin de me marquer la moindre confiance évite de me par-
+107L.09 ler ce que je veux plutôt attribuer à [del:pour] poltronnerie qui lui fait
+107L.10 toujours voir le knout devant les yeux qu’à quelque autre raison
+107L.11 ayant toujours cherché à le prevenir par mille politesses. Si l’on antici-
+107L.12 pe la Diette je ne manquerai de profiter de cette occasion pour pres-
+107L.13 ser Monsieur de Panin afin qu’il s’explique catégoriquement sur
+107L.14 les secours que Sa Majesté l’Impératrice est intentionnée d’offrir.

@@ -1,0 +1,28 @@
+Madero telegrams from San Antonio, April–May 1911
+Updated November 29, 2026
+
+Partial reading of Gabriel’s April 27 telegram, CEHM CMXV.17.1648.2-3.
+Names in Gabriel Madero’s May 1 telegram suggest Manuel Cárdenas, his
+father Daniel, and Carranza. On the three-name hypothesis, seven of the
+ten letters in a fourth span read ESA?ES?E?A. Completing it as ESA O
+ESPERA requires three further letters. Under a table with one cell per
+plaintext letter and alternative column labels, all 37 positions can fit
+the completion only with MANUL CARDENAS and P/R as two labels for one
+column. The first name is one letter short. Eight predicted pairs could
+test the ending on another message using this key. No contemporary key
+or complete decipherment has been verified for the April 27 telegram.
+
+Eight additional forms carry decipherments in pencil. The surviving
+Clave G.A. reproduces 163/166 pencilled letters across 21 coded passages.
+Eighteen passages and five forms match throughout. Seven complete
+corresponding texts are visible in the online register. The April 29
+Mercedes original bears number 97, within a gap in the scanned register.
+These eight readings were available to the original recipients.
+
+Sources and reproduction
+README.md and telegrams.md link the original forms, register entries
+and key. sources.tsv gives image addresses and SHA-256 hashes.
+Run python verify.py, python check_gabriel.py, python check_name_controls.py
+and python check_coordinate_aliases.py from this folder with Python 3.10
+or later. gabriel.md gives the inferred cells, the manuscript evidence,
+prior attribution and competing readings.
