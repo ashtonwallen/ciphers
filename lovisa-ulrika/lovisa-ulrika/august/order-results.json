@@ -1,0 +1,163 @@
+{
+  "112L opening": {
+    "labels": [
+      "112L.01",
+      "112L.02",
+      "112L.03",
+      "112L.04",
+      "112L.05"
+    ],
+    "cipher_groups": 87,
+    "published_key": {
+      "fraction": 0.47644,
+      "letters": 91,
+      "blocks": [
+        "sitionsdesamajestelimperat",
+        "ssurancesles",
+        "avoitconst",
+        "forteset",
+        "ncerite"
+      ]
+    },
+    "earlier_extension": {
+      "fraction": 0.596859,
+      "letters": 114,
+      "blocks": [
+        "positionsdesamajestelimperat",
+        "ssuranceslesplusforteset",
+        "lesquemonsieu",
+        "avoitconst",
+        "iteparles"
+      ]
+    },
+    "earlier_extension_in_scan_order": {
+      "fraction": 0.596859,
+      "letters": 114,
+      "blocks": [
+        "positionsdesamajestelimperat",
+        "ssuranceslesplusforteset",
+        "lesquemonsieu",
+        "avoitconst",
+        "iteparles"
+      ]
+    },
+    "automatic_march_may_extension": {
+      "fraction": 0.560209,
+      "letters": 107,
+      "blocks": [
+        "ssuranceslesplusforteset",
+        "positionsdesamajestel",
+        "lesquemonsieu",
+        "avoitconst",
+        "iteparles"
+      ]
+    }
+  },
+  "112L to 114R inside représentations": {
+    "labels": [
+      "112L.last",
+      "114R.01",
+      "114R.02",
+      "114R.03"
+    ],
+    "cipher_groups": 84,
+    "published_key": {
+      "fraction": 0.601064,
+      "letters": 113,
+      "blocks": [
+        "procurerquelquechan",
+        "utdepenserpour",
+        "ationsquejaif",
+        "parcequece",
+        "jettoutes"
+      ]
+    },
+    "earlier_extension": {
+      "fraction": 0.638298,
+      "letters": 120,
+      "blocks": [
+        "procurerquelquechangementa",
+        "rdavantageparcequece",
+        "jettouteslesreprese",
+        "utdepenserpour",
+        "ationsquejaif"
+      ]
+    },
+    "earlier_extension_in_scan_order": {
+      "fraction": 0.638298,
+      "letters": 120,
+      "blocks": [
+        "procurerquelquechangementa",
+        "rdavantageparcequece",
+        "jettouteslesreprese",
+        "utdepenserpour",
+        "ationsquejaif"
+      ]
+    },
+    "automatic_march_may_extension": {
+      "fraction": 0.638298,
+      "letters": 120,
+      "blocks": [
+        "procurerquelquechangementa",
+        "rdavantageparcequece",
+        "jettouteslesreprese",
+        "utdepenserpour",
+        "ationsquejaif"
+      ]
+    }
+  },
+  "115 to 112R before question": {
+    "labels": [
+      "115.end-3",
+      "115.end-2",
+      "115.last",
+      "112R.01",
+      "112R.02"
+    ],
+    "cipher_groups": 109,
+    "published_key": {
+      "fraction": 0.493724,
+      "letters": 118,
+      "blocks": [
+        "ndancemereservantd",
+        "ilaetequestiondeso",
+        "reconnoissa",
+        "nceeternel",
+        "quepourla"
+      ]
+    },
+    "earlier_extension": {
+      "fraction": 0.560669,
+      "letters": 134,
+      "blocks": [
+        "macorrespondancemereservantd",
+        "reconnoissanceeternel",
+        "ilaetequestiondeso",
+        "ermonrespectu",
+        "rviceluite"
+      ]
+    },
+    "earlier_extension_in_scan_order": {
+      "fraction": 0.280335,
+      "letters": 67,
+      "blocks": [
+        "macorrespondancemereservantd",
+        "quepourla",
+        "oursanime",
+        "ennejeme",
+        "entoute"
+      ]
+    },
+    "automatic_march_may_extension": {
+      "fraction": 0.560669,
+      "letters": 134,
+      "blocks": [
+        "macorrespondancemereservantd",
+        "reconnoissanceeternel",
+        "ilaetequestiondeso",
+        "ermonrespectu",
+        "rviceluite"
+      ]
+    }
+  }
+}

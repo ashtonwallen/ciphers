@@ -1,0 +1,146 @@
+Nyheter från Finland and the cipher on 87–89
+Ashton Allen · 21 November 2026
+
+The numeric cipher on scans 87–89 contains the Swedish dispatch titled
+Nyheter från Finland, which survives in part in clear on 85–86. Several
+paired passages mark the overlap. The numeric text continues after the
+clear ends, and the cipher's final line contains the place and date.
+
+Olof Jägerskiöld, Hovet och författningsfrågan 1760–1766, p. 149 n. 4,
+quotes the Finnish report's distinctive sentence about changing the
+form of government and identifies it as Carl Wilhelm von Düben to
+Nils Filip Gyldenstolpe, Abborrfors, January 5, 1764. The cipher date
+and place support that independent identification. The year comes from
+the historian's citation.
+
+Clear: https://sok.riksarkivet.se/bildvisning/A0073297_00085
+Clear continuation: https://sok.riksarkivet.se/bildvisning/A0073297_00086
+Cipher opening: https://sok.riksarkivet.se/bildvisning/A0073297_00087
+Cipher middle: https://sok.riksarkivet.se/bildvisning/A0073297_00088
+Cipher continuation and dateline: https://sok.riksarkivet.se/bildvisning/A0073297_00089
+Jägerskiöld, p. 149 n. 4: https://archive.org/details/IA41548004_0011/page/n178/mode/1up
+
+Manuscript anchors
+
+At 87L.01–02, the cipher aligns to the middle of the clear on 85. It
+says no effort is being made to remedy the evil. A particularly clear
+five-group run is `448 214 13 660 123` = ON DA [null] UT AN. That reads
+“onda, utan” at the same point in the Swedish sentence.
+
+At the independent middle anchor, the 86 clear reports that Ehrensvärd
+told Governor Ramsay bluntly that nothing could be accomplished without
+changing the form of government. In 88L.03–04,
+working values form the following aligned words. Bracketed values are
+provisional in this Swedish application.
+
+  134 330 552 361 311  619 448 302 667 555
+  ATT [HÄ] R   IN [GEN] TI  [N] G   VO  RE
+
+  660 554 608 610 660 123 | 123 234   449 303 660 345 555 313 361 303
+  UT  RÄ  T   TA  UT  AN    ÄN  [DRI] N   [G] UT  I   RE  GER IN  [G]
+
+The independently supported groups give “uträtta utan” exactly.
+The cipher appears to have “uti” where the clear reads “i”. This is a
+local variant under the reading above. The continued wording should
+be checked against both manuscripts before treating minor changes as
+intentional. The clear reads “att här ingenting vore att uträtta utan
+ändring i regeringssättet”.
+
+End of the clear and continuation in cipher
+
+The last clear sentence on 86R reports that Björnberg was grumbling
+about not getting the large ribbon and had taken off the lesser one.
+The bottom of 88R matches this sentence, with the anchor:
+
+  604 554 145 448 218 609 478 328 330 552 112 399 303 212 609
+  STO RA  BA  N   DE  T   OC  H   HA  R   AF  LA  G   D   T
+  “stora bandet och har aflagdt”
+
+Several cipher lines follow, then both sides of scan 89. Across the
+88R–89L turn, one passage reads “…det i min pulpet, och skal det
+aldrig mer komma på min syndiga kropp” (“…it in my writing desk, and
+it shall never again come onto my sinful body”). The wording suggests
+a wearable object, plausibly an honors ribbon in the preceding context.
+An immediately preceding sequence `570 664 554 212 330 449` reads
+approximately “svarad[e] han” (“he replied”), followed by “jag har
+inför lefvande G[u]d lagdt det” (“before the living God, I have put it”).
+That makes Björnberg the likely first-person speaker and the lesser
+ribbon the likely object. The reply wording and its exact bounds still
+need checking. The same continuation at 89L.06–07 apparently refers to
+having taken off “det mindre korset” (“the lesser cross”). The specific
+honor is likely the Order of the Sword. The following text is
+consistent with “til[l]s han blef commend[e]ur” (“until he became
+a commander”). Björnberg’s entry in the Royal Orders register records
+his admission as a Knight of the Order of the Sword on 26 September
+1748. A surname search returns no appointment as a Commander for
+Björnberg born in 1696. The register and the rank language strengthen
+the identification, though the surviving cipher lines do not name the
+order directly.
+
+  89L.07–08  619 396 223 578 | 330 449 144 401 277 |
+             TI  L   [L] S     HA  N   B   LE  F
+            183 423 449 / 218 647
+            COM ME  N     DE  [UR]
+
+The 6 March letter independently supports 277=F in the name Korff
+(`391 553 277 276`), with spelling variants in the contemporary
+clear. The title’s final group, 647, is still contextual here.
+
+Royal Orders register, Carl Björnberg (born 1696):
+https://kungligmajestatsorden.se/medaljer/importera/1748/carlbjornberg.5.3c1f00dd19f65900926b3812.html
+Register search and coverage:
+https://kungligmajestatsorden.se/sok-ordens--och-medaljforlaningar?lastName=Bj%C3%B6rnberg&isMedal=orden&page=2
+
+A subsequent passage reads approximately “alsmachtig(e) vet att jag
+derföre skal wara min konung trogen” (“the Almighty knows that I shall
+therefore remain faithful to my king”). Most letters are supported by
+established values. The code 445 in the proposed spelling KONUNG has
+the contextual value NU and still needs another Swedish occurrence.
+The following TRO GEN pair matches values derived independently from
+FÖRTROLIG and INGENTING earlier in the letter.
+
+At the end of 89R.04–05, the final numeric groups give a dateline:
+
+  108 490 281 552 578 | 218 448 | 724 | 346 455 / 130 344 345
+   AB  OR  FO   R   S |  DE   N |   5 |  JA  NU /  AR   I   I
+  “Aborfors den 5 Januarii” (Abborrfors, January 5).
+
+The exact spelling in the cipher may have one B and one R. 455 is the
+reading of the high-resolution scan where the first-pass transcription
+had 755. It gives NU independently in the French November 1765 letter.
+346 gives JA in JAG and JAMAIS. 490 gives ÖR in BJÖRNBERG in 88R, and
+724 fits the independent numeral series and Jägerskiöld's stated date.
+
+Checks
+
+Applying the established Chiffer no. 1 values and previously checked
+corrections to four cipher windows in order consistently favors the
+Swedish clear over the January and June French controls. The initial
+failure to recover French from 87–89 is explained in these windows by
+the change in language. The fifth window, at the end of 89R, falls beyond
+the surviving clear. Its dateline is now legible, with some preceding
+text still unresolved.
+
+Using only the published key on the Swedish clear, the four in-order
+windows score 60, 69, 92, and 39 under the documented fitting measure.
+The best of 24 fixed-seed key permutations for the corresponding
+windows scores −16, −15, −22, and −7. These are alignment scores, not
+counts of decoded words. The numbers and exact spans are also listed
+in crib/SWEDISH_MATCH.txt.
+
+The offset and decimal-permutation screens are retained in crib/ as
+negative checks. The previously published quotation is evidence for
+provenance. The new finding is its association with the cipher in this
+volume, including the Swedish use of Chiffer no. 1.
+
+Local supporting evidence
+
+  crib/finland-clear.txt — first transcription of the Swedish clear.
+  crib/swedish_alignment.py — the ordered comparisons.
+  crib/swedish-alignment-results.txt — Swedish and French comparison scores.
+  swedish/86R-sample.txt — independent re-transcription of the latter page.
+  crib/SWEDISH_TAIL.txt — group-by-group evidence and qualifications for
+    the continuation and dateline.
+  crib/swedish-bridge-numbers.txt — transcription of the final 88R rows
+    and all rows on scan 89. Reproduce the expanded reading with
+    `python -X utf8 crib/swedish_tail.py` from this folder.

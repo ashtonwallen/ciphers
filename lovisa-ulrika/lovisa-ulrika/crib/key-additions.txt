@@ -1,0 +1,124 @@
+Riksarkivet K 259, Chiffer n:o 1 — reused code groups in known clear letters
+
+The numbers below are transcribed in ../reference/march-cipher.txt and
+../reference/june-cipher.txt. The corresponding clear texts, supplied
+independently of the new target, are in march-verified.txt and
+june-clear.txt in the same folder. Groups are spaced to show the
+alignment. Editorial uncertainties remain in square brackets.
+
+507 = PO (confirmed)
+  June 108R.02: 107 528 507 579 = A PRO PO S, in “mal apropos”.
+  June 109L.10: 540 507 579 = QUE PO S, in “que possible”.
+  June 109L.11: 226 507 584 522 578, in “dispositions”. Other values in
+    this group remain approximate.
+  Held-out target 90R.09: 347 507 552 618 = J'AI PO R TÉ.
+  Held-out target 92L.11: 555 507 579 = RE PO S, in “mon repos”.
+
+667 = VO (confirmed)
+  March 101R.06: 357 667 635 407 374 = IL VO [U] L IT, “il vouloit”.
+  March 102L.02: 555 667 408 622 620 610 402 = RE VO LU TION TO TA LE,
+    “revolution totale”.
+  June 109L.12: 452 667 373 = NE VO IS, “je ne vois ...”.
+  Held-out target 91R.04–05: 452 507 636 667 374 = NE PO U VO IT.
+
+305 = GE (confirmed)
+  March 101R.11: 194 448 305 431 = CHA [N] GE MENT, “changement”.
+  March 102L.09: 403 257 666 581 305 485 585 650 = LES EN VI SA GE OIT
+    SO US, contemporary clear “les envisageait sous”.
+  Held-out target 90R.12: 17 556 257 452 302 406 305 = [null] RI EN NE
+    G LI GE, “rien négligé”.
+
+304 = GA, 145 = BA, 612 = TELLES (strong)
+  June 109L.02: 505 619 618 578 145 304 612 = PE TI TE S BA GA TELLES,
+    given by the clear as “petittes bagatelles” across a line break.
+    The original enlarged scan reads 145 where the published sample
+    had 195? (june-petites.jpg). The immediately following 646 436 608
+    spells UN MO T, securing the boundary after 612.
+  Held-out target 91R.01: 403 257 304 305 431 579 = LES EN GA GE MENT S,
+    “les engagements”.
+
+512 = PLUS (strong)
+  June 109L.02: 512 505 619 618 578 = PLUS PE TI TE S.
+  The preceding 375 578 538 7 141 yields JU S QU [null] AUX, so 141
+    likely supplies AUX in 'jusqu'aux'.
+  June 109L.14: 264 127 512 646? 170 552 610 361 540 = ET [ANT] PLUS
+    [?] CE R TA IN QUE, following “etant plus certain que”.
+  June 109L.16: 581 426 503 409 512 148 ... , “Sa Majesté par les plus
+    belles ...”. Some adjacent code boundaries remain approximate.
+  Held-out target 90R.04: DE PLUS SENSIBLE QUE DE.
+  Held-out target 91L.08: DE PLUS EN PLUS À ME MARQUER SES DOUTES.
+  Early 97L.07: 409 512 292 616 = LES PLUS FOR TES, reinforced by the
+    independent evidence for 292 and 409 below. The old FO was consistent
+    with an adjacent RT assignment but split the word incorrectly.
+
+581 = SA (confirmed)
+  March 101R.06: 581 194 472? 538 = SA CHA [NT] QU, “sachant qu'...”.
+  March 102L.09: 257 666 581 305 485 = EN VI SA GE OIT.
+  June 109L.02: 583 581 374 = SE SA IT, “tout se sait”.
+  Held-out target 92L.11: 347 581 204 280 242 = J'AI SA CRI FI É.
+
+619 = TI (confirmed for invariant key)
+  March 101R.09: 138 609 107 665 552 619 213 = AVOI T A VE R TI DE,
+    “avoit averti d'...”.
+  June 109L.02: 505 619 618 578 = PE TI TE S.
+  In target 92L.12 the intended word is “santé”, but the apparent 619
+    should not overturn the reference mapping. A local copying issue or
+    uncertainty between 618 and 619 is possible.
+
+617 = TI, 678 = VOUS, 511 = PL, 405 = LEURS (strong, from the November gloss)
+  The raw cipher and contemporary gloss are published separately for
+  the 15 November 1765 letter, Riksarkivet A0073297 scenes 124–126.
+  126.11: 415 184 617 455 242 107 = L'ON CON TI NU E A, “l'on continue à”.
+  126.07: 351 678 131 586 555 = JE VOUS ASS U RE, “je vous assure”.
+  124R.11–12: 615 646 511 123 620 660 = TER UN PL AN TO UT, “adopter
+    un plan tout contraire”.
+  124R.08–09: 347 668 540 405 426 578 = J'AI VU QUE LEURS MAJESTÉ S,
+    given in the gloss as “j'ai vû que L:L:M:M”.
+  The plural in the target is thus independently evidenced.
+
+170 = CE (confirmed)
+  June 108R.01 and 108R.04: 503 170 540 / 503 170 538 = PAR CE QUE / QU.
+  June 109L.14: 170 552 610 361 = CE R TA IN, “certain”.
+
+409 = LES, 114 = AFFAIRE, 141 = AUX (confirmed)
+  March 102L.01: 141 114 578 218 170 569 = AUX AFFAIRE S DE CE ROY-.
+  June 108R.08–09 and early 97L.01: 409 114 578 218 = LES AFFAIRE S DE.
+  June 109L.16: 581 426 503 409 512 = SA MAJESTÉ PAR LES PLUS.
+  June 109L.02: 538 7 141 512 = QU [NULL] AUX PLUS, in “jusqu'aux plus”.
+
+292 = FOR (confirmed)
+  March 102L.14: 196 292 609 = CHE FOR T, in “une demarche fort innocente”.
+  March 102L.10: 557 374 292 609 = RO IT FOR T, in “desireroit fort”.
+  In early 97L.07 the next code 616 therefore accounts for TES in FORTES.
+
+426 = MAJESTÉ (strong)
+  June 109L.16: 581 426 503 = SA MAJESTÉ PAR.
+  Early 97L.04: 581 426 213 occurs in the phrase “Sa Majesté d'être”.
+  Held-out target 90R.06 and 92L.14 have 405 426 followed by S. The
+    405 appears to supply LEURS, in keeping with the L range and the
+    clearly plural form MAJESTÉS, but an independent clear is still needed.
+
+676 = VOTRE; 413 = LETTRE; 726 = SEPT; 709 = FÉVR. (confirmed in phrase)
+  March 101R.02: 676 413 221 726 709 = VOTRE LETTRE DU SEPT FÉVR,
+    clear “votre lettre du 7 Fevr.”.
+  March 101R.01: 721 368 649 578 = DEUX [JOU] R S, clear “Deux jours”.
+  The separate May cipher 105R has 221 729 213 711 218 710 264 221 731
+    213 711. The clear 106R matches “du 10 [d'Avril struck] de May et du
+    22 d'Avr.”. This secures 729=DIX, 731=22, 710=MAY and 711=AVRIL.
+  The full November 1765 scan, 125R (below its cipher row 10), gives
+    401 6 733 218 170 436 373 under the gloss “le 30 de ce mois”, so
+    733 = 30. Crop nov-date-candidate.jpg shows both markings.
+  Target 90R.02 has VOTRE LETTRE DU then [732] [727] [709], indicating
+    February with the exact day unresolved. Header 90R.01 appears to have
+    CE [752 or 732] [727] [710], suggesting May. The 721=DEUX, 726=SEPT
+    and 729=DIX anchors support 727=HUIT, but the jump to 731=22 means
+    one cannot extrapolate to 732. The plaintext heading on 105R is
+    itself a two-day number (15/4 May); dual calendar dates are another
+    possibility alongside other encodings of the day.
+
+Unconfirmed
+  No certain 677 or 606 occurs in the reference transcripts searched.
+    677 = VOU remains a plausible target reading by local recurrence.
+  606 in target 92L.12 should supply U at the end of PEU. Inspect whether
+    the literal group could be 636, firmly U in the published key and
+    supported by June's “mauvais”: 421 636 664 373 = MA U VA IS.

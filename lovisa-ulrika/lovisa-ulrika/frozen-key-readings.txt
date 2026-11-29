@@ -1,0 +1,84 @@
+90-opening: 255/338 certain groups present in the reference key
+ 1 [96][70][ce?][752][727][710]ilseroitdi[275]ficile[n?]cherconte | de[678]
+ 2 [241][689]primesrlece[393]onque | [417]a[167][658?]e | [676][413] | du | [732][727][709?] | que
+ 3 ontjeviens | de | ro[150][675?] | ce | [678]retsur[678] | passes[77]enefet
+ 4 quetroitilma[130][356][611]defoseonsi[143]lequede
+ 5 me[675]so[648][174]nedeti[248]euretdepeudenzelepourle
+ 6 servi[pu?]de[405]jestesenletem[413]squejaifutout[125]
+ 7 [li?]onde | pourmepro[635][611]ncotacoment | etque | [371?][305][405]sde
+ 8 do[635?]leur | en[661]oy[125] | co[149]en | meefforts | [488]et
+ 9 e | inutiles | [24][5][63] | jai[507]rtealimperat | lesssura
+10 onces | delo[125]itkie | duroi | mo[341]ren[22] | coequiocte | de
+11 s[150]nnes | [226][507]sitions | dece[607]ter | etilon
+12 riennegli[305] | pourlapresserdelesre[118][370]
+13 er[74][5]mo[667]i | la[623]ut | cequ[14]simain[256]jaipufairepour
+14 re[419][511][ita?] | matache | [83]silamalimpheureusetour
+15 nuirore | ssaffsen[590][477]moaempechedereus[544]rcen
+16 [511?][263]ssure[ment?] | pasmafaute[70]les | promeses | que
+17 [376]eratavoitfaitesdesretsser | pour[468][190][270]samaons
+91-left: 106/129 certain groups present in the reference key
+ 1 pourutecondition | elleet[291]deesuran[647]pareterecipro
+ 2 citede[410]partdecelimpleci | reciprocite | surla[quel?]
+ 3 le | [i?][avoi?]ss[443]nefo[272]essuran[120]ces[26]a[n?]
+ 4 [206]tsofit[643][419][143]laequiocsofitsema[143]nt
+ 5 delescr[ita?]e | pe[443]dantacpreoitereli[370]de
+ 6 mo[443]sivuurici | [78]ma[370]amesuresquedi
+ 7 sappro[199]itnsieurpaneonconmesnco | it
+keys/91-right-numbers: 259/333 certain groups present in the reference key
+ 1 queloellesama[667]itlesen[304][305]mentsque[468][190]avoitcon[627]
+ 2 ctisaulimp[125][83]desceermentlon | nema[247]sota
+ 3 t[513]mesrepartrdaisntcomesun[340][267]pourkietter
+ 4 [507][639]rente[697][272]et[575]ac | [28]mesesduquellonne[507]
+ 5 u[667]itparconsequeequiocdroaucuneu[212][171][229][149]en
+ 6 [321]tuitementncher[145]que[679]messu[497][507]sesdu[203]dita
+ 7 cu[190]ci | pourlerdeenanrilfautque[674]sama[192]esque
+ 8 depuisle[143]me[46]cementdidilimperatne[419]apar
+ 9 lequede | [635][690]so[722]ansduisetceladelaettuoy
+10 eetdu[146]aute[419]s | mokieonai[459]netuavoiraucu
+11 n[109]cesaupresdeelle[46]sama[297]ideur[174]n[250][120][212]
+12 [263][155][544]apeine | mes[575][304]rde[637]ellelrs
+13 que[382]viensluireonresdmesde[674]s[63][199] | sedonn
+14 [603]toutlende[263]temjesteineturanquelle[457]sera
+15 tressaffsedes[247]laitacirceu[629]ettpour[568?]en[?]
+16 douter | mocomeiles[623]s[451]turelimpqueleacsereg
+17 le[127]un[109]cu[252]loaussipeufa[667]rantele[679][507]u
+keys/92-left-numbers: 240/315 certain groups present in the reference key
+ 1 ve[701]ffcilement[678]fi[308]rerlede[522]deconfice[549]
+ 2 doitmamo[109]corder[447]mo[268]ilpas[127]cela[149]
+ 3 en[627][602]pourmonidame[675]co[629][151]erce[542][268][130]ri
+ 4 velrsque | deuncoternmoai[ri?]ennegli[305]pour
+ 5 fairende[675]etquede | [287]autrekiedete[602]comejaito
+ 6 uours[fait?]toutceettsappelimplepersecu
+ 7 tion | mafacondepenser[575]cesuontjet[263]aus
+ 8 siinvari[108]lequelo[109]taet[245]depouruttemas
+ 9 nnzele[405]jestesresdontjeon[28][346]ma[370] | [517]donner
+10 defo[321]ondepreuvesen[419]en[667][346]nouvpart
+11 [305][127]en[647][443]si[475]nso | jaisamaafienre[507]s
+12 masamantietlepe[606]queontje[507]ssede | [623]smalo
+13 [231]ur[272]siacesperesontjedo[370]encorea[360]ut
+14 erceloledo[750]ontesresd[405]jestes[419][488][333]no
+15 [575] | ju[519][588][350][427]kieme[287][122]teecra[370][475]
+16 nde[630]uvenla[305]er[492]itede[405][483]nti[481]
+17 squjusticequede[159][269]pourro[544][258]mesrefuse
+92-right-top: 157/207 certain groups present in the reference key
+ 1 urantoutncher[185]si[678][617]lies[511]aidermacause
+ 2 conmes[340]mo[492]etienprierinst[419]le[82][678]mesper
+ 3 mettosen[co?]rede[477]server | quenin[614]tionn
+ 4 [60]a[346]ma[370]etede[507]rterdo[420]nocesdelapart
+ 5 [de?]lo[64]erat[523] | sielle[667][644][495]trais[419]mechar[310]de
+ 6 [647][500?][252]loleconoitssi[475]nkie[580]roitatresel
+ 7 [484][300]nede[413]enlomo[109]ceequiocter | mojaise[644]ele
+ 8 [206]nenfairedeaver[623]atemqueconmescette[533]va
+ 9 droitson[151]telleneon[250]li[305]raaucunlikieon
+10 [697]partoita | monde[675][419][477]li[305]deaout
+11 erencore[537]elleali[244]samapartontjeajtousno[667][370]
+92-right-end: 91/111 certain groups present in the reference key
+ 1 insde[647]faconasmossurerun[258]iersubro
+ 2 cessesu[330]it[127]auresteennparticulierdu
+ 3 foon[212]damooncoeurqueacmeures | prisessoa
+ 4 preondrepar[405]jesteen[647]conretscatureaussideli
+ 5 [167]tipu[30][378]se[472] | con[629][151]ersolidementa[404][159]he
+ 6 urett[263]et[se?]ellesamanscessepar[443]ac[321]n[212]s
+93-end: 19/29 certain groups present in the reference key
+ 1 cha[323?]ns[542][419][477][580?]denouvlepreoiter[477]ontje
+ 2 tdetousmeva[e?][742]mo[96][743]

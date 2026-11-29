@@ -1,0 +1,65 @@
+Riksarkivet K 259, A0073297, scans 85–95
+
+Follow-up: the ordered overlap between the Swedish clear 85–86 and
+cipher 87–88 is now established at separated positions. The initial
+French-key tests below compared French letters alone. Exact Swedish
+sequences and controls are in SWEDISH_MATCH.txt.
+
+The manuscript at 94–95 is a clear letter or draft dated January 30. Its
+opening is about the reception of the correspondent and the empress's
+response to the king. It mentions Orlow and Poniatowski as prospective
+sovereigns of Russia and Poland respectively, then discusses Panin and
+court perceptions of the Swedish queen. The final sentence promises a
+written account. january30.txt is a first transcription. Two personal
+names and a damaged phrase are uncertain. The supplied year 1764 relies
+on the volume and the discussion prior to Poniatowski's election that year.
+
+Compared the clear with the 87L opening, 87R/88L/88R interior and 89R
+ending under each of the published keys, and checked the 90R opening.
+Each raw output is fragmentary. In 140 interior groups from 87R/88L/88R,
+reference key A covers 92 positions vs 35 for B c04, including nulls.
+The longest direct continuous A reading shared with the January text
+from the opening/closing samples is four characters. The interior
+samples reach five, without a sustained phrase. A flexible group-order
+alignment gives broadly similar scores against an unrelated June clear.
+The known June match against its own clear scores 197 where unrelated
+January A-key tests here score between -42 and 0. This is a comparison
+of the published partial keys, not a key-free contradiction of a
+January pairing under other keys.
+
+The separate clear at 85–86 is Swedish (Nyheter från Finland, 'News
+from Finland') and scan 85 is itself annotated Chiffer n:o 1. The
+Swedish key table filed at scan 218 fails directly: it gives Saxe for
+many uses of 448, and has no entry for the very common group 212. The
+successful match uses number values from the partial Chiffer n:o 1 key,
+checked against the Swedish text of 85–86.
+
+The Swedish clear can now be dated and attributed from an independent
+printed source. Jägerskiöld (1943, p. 149 n. 4) identifies it as a letter
+of 5 January 1764 from Düben to Gyldenstolpe, written at Abborrfors
+while travelling to St Petersburg. Jägerskiöld quotes the distinctive
+phrase about nothing being possible without a change in the system of
+government, which is present on both sides of the page division on 86,
+and identifies Ehrensvärd and Ramsay, who appear in the same manuscript.
+Source: https://archive.org/details/IA41548004_0011
+Scan: https://sok.riksarkivet.se/bildvisning/A0073297_00086
+This independently identifies the plain manuscript. The first parts of
+the cipher match it, with the 89R ending still unaligned.
+
+The follow-up script `offset_audit.py` compared the updated French key
+unchanged and under uniform additions and subtractions, modular shifts,
+decimal-place permutations, per-place cyclic substitutions and two
+complements. The linguistic score compares character 3–5-grams to
+independent French documents and caps each gram at two occurrences.
+The 283 certain 87–89 groups scored 1.0131 with the fixed mapping and
+at best 1.7032 with any tested permutation or shift. The 90–93 letters
+scored 4.946 unchanged and at best 1.316 with alternate mappings; the
+independent 15 June control scored 4.407 unchanged vs. at best 1.5435.
+This is evidence against simple renumbering of the known French key.
+Neither a wholly different codebook nor a Swedish reading was tested
+exhaustively. See `offset-audit-results.txt` for scores and coverage.
+
+Reproduce with `python -X utf8 compare_clear.py`. Known June controls
+and the System B/218 keys are verbatim separate public reference copies
+from dbourdeau/cyphersolver, not locally trained keys. The rest of the
+interior scans and candidate clears outside this volume were not tested.

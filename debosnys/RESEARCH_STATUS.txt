@@ -1,0 +1,23 @@
+DEBOSNYS JAILHOUSE CIPHER - STATUS
+Work: November 18-20, 2026. Status file written: November 28, 2026.
+Status: OPEN. Negative result. No key found.
+
+SUMMARY
+Screened over 100,000 French poetry passages and 30,137 period songbook
+passages, with planted controls and withheld lines. No key survived the
+controls and holdout tests on the original. The Moore Greek ode copied on the
+reverse and the nearby Virgil line fail simple line-ending substitution tests.
+The relationship to the ciphertext remains unresolved.
+
+FILES
+debosnys\RESEARCH_STATUS.txt          full status
+debosnys\vision\                      scan audit and rhyme grid
+
+SOURCES
+https://zenodo.org/records/17414036
+https://scienceblogs.de/klausis-krypto-kolumne/files/2021/10/Plagiarism-Debosnys.pdf#page=7
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

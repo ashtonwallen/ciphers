@@ -1,0 +1,307 @@
+[
+  {
+    "code": "396",
+    "value": "l",
+    "published": "limp",
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.14",
+        "group": 3,
+        "code": "396",
+        "value": "l",
+        "left": "lir",
+        "right": "autoriteduroietd",
+        "offset": 600
+      },
+      {
+        "corpus": "March",
+        "line": "105L.08",
+        "group": 9,
+        "code": "396",
+        "value": "",
+        "left": "ecunpeudepatience",
+        "right": "lonsa",
+        "offset": 1079
+      },
+      {
+        "corpus": "May",
+        "line": "108L.01",
+        "group": 4,
+        "code": "396",
+        "value": "limp",
+        "left": "quesamajeste",
+        "right": "erat",
+        "offset": 1858
+      }
+    ],
+    "heldout": [
+      {
+        "corpus": "June",
+        "line": "108R.02",
+        "group": 9,
+        "code": "396",
+        "value": "l",
+        "left": "pasreveillerma",
+        "right": "apro",
+        "offset": 35
+      },
+      {
+        "corpus": "Early",
+        "line": "096R.05",
+        "group": 9,
+        "code": "396",
+        "value": "limp",
+        "left": "hederectifierilmaassureque",
+        "right": "erat",
+        "offset": 168
+      },
+      {
+        "corpus": "Early",
+        "line": "096R.12",
+        "group": 18,
+        "code": "396",
+        "value": "l",
+        "left": "sdoitetrediffereejusqua",
+        "right": "anneeprochainequece",
+        "offset": 510
+      },
+      {
+        "corpus": "Early",
+        "line": "097L.12",
+        "group": 11,
+        "code": "396",
+        "value": "erlimp",
+        "left": "rvuquelecielveuilleconserv",
+        "right": "eratr",
+        "offset": 1140
+      }
+    ],
+    "agreement": 2
+  },
+  {
+    "code": "541",
+    "value": "qui",
+    "published": "ett",
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.11",
+        "group": 11,
+        "code": "541",
+        "value": "qui",
+        "left": "ansaucundetour",
+        "right": "nepourroitquefairele",
+        "offset": 477
+      }
+    ],
+    "heldout": [
+      {
+        "corpus": "Early",
+        "line": "096R.11",
+        "group": 14,
+        "code": "541",
+        "value": "ettequi",
+        "left": "celaattendreladi",
+        "right": "selon",
+        "offset": 455
+      },
+      {
+        "corpus": "Early",
+        "line": "097L.01",
+        "group": 10,
+        "code": "541",
+        "value": "ogn",
+        "left": "sdepol",
+        "right": "equioccupentacetteheuretou",
+        "offset": 718
+      },
+      {
+        "corpus": "Early",
+        "line": "097L.09",
+        "group": 12,
+        "code": "541",
+        "value": "qui",
+        "left": "riteetunepanchementdecoeur",
+        "right": "neme",
+        "offset": 1034
+      }
+    ],
+    "agreement": 1
+  },
+  {
+    "code": "690",
+    "value": "x",
+    "published": null,
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.14",
+        "group": 18,
+        "code": "690",
+        "value": "x",
+        "left": "remedierau",
+        "right": "inconveni",
+        "offset": 628
+      }
+    ],
+    "heldout": [
+      {
+        "corpus": "June",
+        "line": "108R.02",
+        "group": 1,
+        "code": "690",
+        "value": "x",
+        "left": "eneveu",
+        "right": "pasreveillermal",
+        "offset": 20
+      }
+    ],
+    "agreement": 1
+  },
+  {
+    "code": "136",
+    "value": "avec",
+    "published": "ec",
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.02",
+        "group": 8,
+        "code": "136",
+        "value": "avec",
+        "left": "rir",
+        "right": "leroientoutce",
+        "offset": 80
+      },
+      {
+        "corpus": "May",
+        "line": "105R.06",
+        "group": 14,
+        "code": "136",
+        "value": "avec",
+        "left": "aisir",
+        "right": "lequeljaiapprisle",
+        "offset": 162
+      }
+    ],
+    "heldout": [],
+    "agreement": 0
+  },
+  {
+    "code": "223",
+    "value": "des",
+    "published": "s",
+    "training": [
+      {
+        "corpus": "May",
+        "line": "105R.10",
+        "group": 6,
+        "code": "223",
+        "value": "des",
+        "left": "nenparoitpasavoir",
+        "right": "ideesau",
+        "offset": 272
+      },
+      {
+        "corpus": "May",
+        "line": "107R.02",
+        "group": 17,
+        "code": "223",
+        "value": "des",
+        "left": "lement",
+        "right": "circonst",
+        "offset": 1220
+      }
+    ],
+    "heldout": [],
+    "agreement": 0
+  },
+  {
+    "code": "303",
+    "value": "g",
+    "published": null,
+    "training": [
+      {
+        "corpus": "March",
+        "line": "105L.10",
+        "group": 5,
+        "code": "303",
+        "value": "g",
+        "left": "isseramuserlon",
+        "right": "tem",
+        "offset": 1140
+      },
+      {
+        "corpus": "May",
+        "line": "106L.15",
+        "group": 2,
+        "code": "303",
+        "value": "g",
+        "left": "encorelon",
+        "right": "tem",
+        "offset": 1024
+      }
+    ],
+    "heldout": [],
+    "agreement": 0
+  },
+  {
+    "code": "506",
+    "value": "pe",
+    "published": null,
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.09",
+        "group": 16,
+        "code": "506",
+        "value": "pe",
+        "left": "quemodereesiles",
+        "right": "roitd",
+        "offset": 400
+      },
+      {
+        "corpus": "May",
+        "line": "106L.14",
+        "group": 2,
+        "code": "506",
+        "value": "pe",
+        "left": "ecelleet",
+        "right": "rsi",
+        "offset": 991
+      }
+    ],
+    "heldout": [],
+    "agreement": 0
+  },
+  {
+    "code": "630",
+    "value": "tro",
+    "published": null,
+    "training": [
+      {
+        "corpus": "March",
+        "line": "104R.08",
+        "group": 18,
+        "code": "630",
+        "value": "tro",
+        "left": "avoit",
+        "right": "uveesaussiju",
+        "offset": 367
+      },
+      {
+        "corpus": "March",
+        "line": "105L.11",
+        "group": 16,
+        "code": "630",
+        "value": "tro",
+        "left": "leroi",
+        "right": "uverasa",
+        "offset": 1199
+      }
+    ],
+    "heldout": [],
+    "agreement": 0
+  }
+]

@@ -1,0 +1,172 @@
+{
+  "104R–105L": {
+    "cipher_groups": 596,
+    "matches": {
+      "March continuation": {
+        "clear_letters": 1329,
+        "published_key": {
+          "fraction": 0.487585,
+          "letters": 648,
+          "blocks": [
+            "ntetrevicieusedetoutfaconaureste",
+            "ncequelleavoitconcudera",
+            "nepourroitquefairele",
+            "ecunpeudepatiencel",
+            "autoriteduroietd"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.554552,
+          "letters": 737,
+          "blocks": [
+            "nepourroitquefaireleplusmauvaisef",
+            "ntetrevicieusedetoutfaconaureste",
+            "monsieurpaninprotestaquerie",
+            "nceriteetsansaucundetour",
+            "ncequelleavoitconcudera"
+          ]
+        }
+      },
+      "May final text": {
+        "clear_letters": 1892,
+        "published_key": {
+          "fraction": 0.037526,
+          "letters": 71,
+          "blocks": [
+            "situation",
+            "surances",
+            "mentenco",
+            "esaussi",
+            "fairele"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.041755,
+          "letters": 79,
+          "blocks": [
+            "ssuranceslesplus",
+            "situationplus",
+            "mentenco",
+            "monsieur",
+            "esaussi"
+          ]
+        }
+      },
+      "May entries including deletions": {
+        "clear_letters": 1946,
+        "published_key": {
+          "fraction": 0.039054,
+          "letters": 76,
+          "blocks": [
+            "situation",
+            "surances",
+            "mentenco",
+            "esaussi",
+            "fairele"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.043165,
+          "letters": 84,
+          "blocks": [
+            "ssuranceslesplus",
+            "situationplus",
+            "mentenco",
+            "monsieur",
+            "esaussi"
+          ]
+        }
+      }
+    },
+    "permuted_extended_key": {
+      "trials": 200,
+      "median": 0.024078,
+      "maximum": 0.039127
+    }
+  },
+  "105R–108L": {
+    "cipher_groups": 870,
+    "matches": {
+      "March continuation": {
+        "clear_letters": 1329,
+        "published_key": {
+          "fraction": 0.045147,
+          "letters": 60,
+          "blocks": [
+            "elimperat",
+            "quelque",
+            "edetou",
+            "tantqu",
+            "quelle"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.046652,
+          "letters": 62,
+          "blocks": [
+            "deplusenplus",
+            "elimperat",
+            "affaires",
+            "quelque",
+            "issera"
+          ]
+        }
+      },
+      "May final text": {
+        "clear_letters": 1892,
+        "published_key": {
+          "fraction": 0.32611,
+          "letters": 617,
+          "blocks": [
+            "desesanciennesliaiso",
+            "iledeseflatterquelle",
+            "quesamajestelimperat",
+            "eclequeljaiapprisle",
+            "nenparoitpasavoir"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.391121,
+          "letters": 740,
+          "blocks": [
+            "poserdeplusenplusparles",
+            "cequejesaispositivement",
+            "desesanciennesliaiso",
+            "iledeseflatterquelle",
+            "quesamajestelimperat"
+          ]
+        }
+      },
+      "May entries including deletions": {
+        "clear_letters": 1946,
+        "published_key": {
+          "fraction": 0.317575,
+          "letters": 618,
+          "blocks": [
+            "desesanciennesliaiso",
+            "iledeseflatterquelle",
+            "quesamajestelimperat",
+            "eclequeljaiapprisle",
+            "nenparoitpasavoir"
+          ]
+        },
+        "extended_key": {
+          "fraction": 0.372559,
+          "letters": 725,
+          "blocks": [
+            "poserdeplusenplusparles",
+            "cequejesaispositivement",
+            "desesanciennesliaiso",
+            "iledeseflatterquelle",
+            "quesamajestelimperat"
+          ]
+        }
+      }
+    },
+    "permuted_extended_key": {
+      "trials": 200,
+      "median": 0.02167,
+      "maximum": 0.037526
+    }
+  }
+}

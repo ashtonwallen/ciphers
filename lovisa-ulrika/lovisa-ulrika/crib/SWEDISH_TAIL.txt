@@ -1,0 +1,105 @@
+Swedish continuation and encoded dateline, Riksarkivet A0073297, scans 88–89
+
+The filed Swedish clear ends at 86R with Björnberg complaining that he
+had not been given the large ribbon and had taken off the lesser one.
+This sentence falls near the bottom of the right page of scan 88.
+The cipher continues across the left and right pages of scan 89.
+
+Clear endpoint, 88R bottom rows 6–4 counting upward:
+  149 490 449 148 552 302 = BJ ÖR N BE R G
+  164 418 421 552 = BRU M MA R
+  292 218 608 330 449 = FÖR DE T HA N
+  248 272 212 609 = EJ FÅ D T
+  604 554 145 448 218 609 = STO RA BA N DE T
+  478 328 330 552 112 399 303 212 609 = OC H HA R AF LA G D T
+  218 609 435 442 233 = DE T MI [IN/N] DRE
+The last five groups plausibly say “det mindre”, where the clear
+says “dess mindre”. Spelling and some code values remain tentative.
+The fragment “stora bandet och har aflagdt” is sufficient to fix the
+end of the plain counterpart on this cipher page.
+
+Unglossed continuation, 88R last row through 89L.03:
+  218 608 344 435 449 = DE T I MI N
+  510 396 505 608 = PU L PE T
+  478 378 579 380 398 218 609 118 234 302 = OC H S KA L DE T AL DRI G
+  423 552 391 418 421 499 = ME R KO M MA PÅ
+  435 449 579 698 449 219 304 379 557 498 497 = MI N S Y N DI GA K RO P P
+“...det i min pulpet, och skal det aldrig mer komma på min syndiga kropp.”
+In English, “…it in my writing desk, and it shall never again come onto
+my sinful body.” The immediate lead-in on 88R tentatively reads as reply:
+
+  570 664 554 212 330 449 | 30 346 302 330 553 361 292 401
+  [S] VA  RA  D  HA   N  |  [?] JA  G   HA   R  IN  FÖR LE
+  276 664 442? 218 303 212 400 302 212 609 218 608
+   F  VA  [N]   DE  G   D [LA] G   D   T   DE  T
+  Likely “svarad[e] han, jag har inför lefvande G[u]d lagdt det …”
+
+The apparent “he replied” makes Björnberg the likely speaker. The lesser
+ribbon is the plausible object, given the immediately preceding reported
+complaint and action. Some connecting groups are unread, and the full
+quotation and the specific honor are still provisional. In particular,
+SVARADE and GUD require restored letters under the working mapping.
+
+The left page later gives an independent description of the insignia:
+  89L.06–07: 112 400 302 212 609 212 602 435 448 212 555 391 552 583 602
+              AF [LA] G  D   T   D  [T] MI  N   D   RE  KO  R  SE [T]
+  Likely “aflagdt d[e]t mindre korset”, 'taken off the lesser cross'.
+  This supports the object interpretation without assigning a specific
+  order or grade. The letter E in DET is restored if 212 is read as D,
+  and the recurring 602=T remains a local working value.
+
+89L.03–05 has a second strong passage:
+  423 449 302 212 = ME N G D, probably “men G[u]d”
+  118 579 421 168 378 619 302 665 609 132 = AL S MA C H TI G VE T AT
+  346 302 222 292 242 578 380 398 = JA G DER FÖR E S KA L
+  664 554 435 448 391 445 449 302 630 311 = VA RA MI N KO [NU] N G TRO GEN
+“Men G[u]d alsmachtig vet att jag derföre skal wara min konung trogen.”
+In English, “But God Almighty knows that I shall therefore remain faithful to
+my king.” The exact spelling and placement of 445 are provisional. The
+continuation contiguously spells KONUNG under the Swedish reading 445=NU,
+but the same code has a different value in the separate French witnesses.
+
+Near the end, 89R.01–03:
+  412 699 167 387 609 = M Y C KE T
+  304 397 399 449 218 = GÄ L LA N DE
+  664 552 112 118 609 307 212 609 380 449 664 448 610 578
+    = H/VA R AF AL T [GO] D T KA N VÄ N TA S
+This plausibly reads “mycket gällande ... hwaraf alt godt kan väntas”
+(“much influence ... from which all good can be expected”). Some preceding
+and intervening words remain unclear. The following group sequence reads
+FORVANTADEHINDEREMELLEN with unresolved connective or prefixes. No exact
+closing sentence or specific person is assigned.
+
+Closing dateline, 89R.04–05, visually checked on the full-resolution scan:
+  108 490 281 552 578 | 218 448 | 724 | 346 455 / 130 344 345
+   AB  OR  FO   R   S | DE   N |   5 |  JA  NU /  AR   I   I
+The apparent diplomatic spelling is “Aborfors den 5 Januarii”. The
+place normalizes to Abborrfors. The pale first digit of 455 has the same
+cross-stroke as nearby fours, whereas 7 in 724 has a horizontal top.
+The numeral sequence independently couples the entire cipher to the
+Abborrfors dispatch of 5 January 1764 identified by Jägerskiöld. The
+terminal number groups do not spell out the year, and 724=5 follows the
+anchored series 721=2, 726=7, 729=10 and the independently recorded date.
+
+Repeat checks for new values:
+  118 AL in “hatad af alla” and ALDRIG; 112 AF in the same sentence and
+    in AFLAGDT; 234 DRI in ÄNDRING and ALDRIG.
+  328 H in OCH and HVILKET; 378 H in OCH and ALSMACHTIG. The preceding
+    OC = 478. 396 L in HVILKET and PULPET; 389 KE in SÖKER, SAKER and
+    HVILKET; 380 KA in KANSKE and SKAL.
+  418 M in SAMT, BRUMMAR and KOMMA; 435 MI occurs three times in MIN.
+  490 OR/ÖR in BJÖRNBERG and ABORFORS. 346 JA in JAG and JANUARII,
+    cross-checked in the French 125R.08 JAMAIS. 455 NU in JANUARII,
+    independently in the French 126.11 CONTINUE.
+  630 TRO and 311 GEN were learned from 86/88 FÖRTROLIG and INGENTING,
+    then independently match TROGEN consecutively in 89L.05.
+
+Raw transcription: swedish-bridge-numbers.txt. Reproduce the grouped
+output with `python -X utf8 swedish_tail.py`. The provisional dictionary
+is kept separate from matching clear-backed or repeated values. Relevant
+image crops: 88-right-end.jpg, 89-left-block-1.jpg, 89L-almighty.jpg,
+89-tail-right.jpg, 89-date-high.png, and 89-date-last.png. The middle
+of 89L contains readable words but lacks a supported continuous reading.
+
+Cipher: https://sok.riksarkivet.se/bildvisning/A0073297_00089
+Independent date: https://archive.org/details/IA41548004_0011/page/149/mode/1up

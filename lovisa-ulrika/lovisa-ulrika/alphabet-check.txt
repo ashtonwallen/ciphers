@@ -1,0 +1,4 @@
+196 published numeric value initials, groups 101–704 only
+Alphabetical order agreement on pairs with different initials: 87.737%
+200 shuffled controls: median 49.734%, maximum 56.626%
+Held-out initials when the neighboring published values share an initial: 74/96

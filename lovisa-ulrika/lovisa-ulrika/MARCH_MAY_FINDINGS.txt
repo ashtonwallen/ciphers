@@ -1,0 +1,140 @@
+Two archival identifications in Lovisa Ulrika’s cipher correspondence
+Ashton Allen · 21 November 2026
+
+Archive: Riksarkivet K 259, A0073297, secret correspondence of Queen Lovisa
+Ulrika. The cipher in these documents is Chiffer no. 1, also called System A.
+
+1. The continuation of the March 6, 1764 dispatch survives in cipher
+
+The missing counterpart of the last 304 words of the contemporary clear
+is the encrypted sequence on 104R–105L. It comprises 596 number groups
+on 31 lines, followed by a Swedish plaintext postscript on 105L. The
+earlier research file for the March letter treated 104R as the start of
+a separate document and recorded this part as lacking a cipher witness.
+
+  Earlier cipher 101R–102L: ends mid-sentence in the passage about Panin
+  repeating his assurances. Contemporary clear 102R–103R continues it.
+
+  104R.01–03: the continuation opens in the same passage, with the
+  strongest assurances, cooperation with the king, and a more favorable
+  position for him. These unusual clauses occur in sequence in 103L.
+
+  104R.17 → 105L.01: the phrase about fear of a total revolution crosses
+  a physical cipher page break inside the word révolution. It occurs
+  at the corresponding location in the clear.
+
+  105L.13–14: the encrypted ending and 103R.13 both say the Empress's
+  friendship becomes useless if she takes too long to make good on her
+  promises. The last groups support “réaliser ses promesses”.
+
+The apparent 15/4 May date and “Mon cher Comte” on 104R are very pale.
+The positions, letter shapes, and unusual underwritten numeral match the
+dark heading visible on the next letter, 105R. Part of that heading is
+visible above the edge of the 104R leaf. This is show-through from the
+underlying sheet. An annotated header comparison is in
+keys/104-105-headers.jpg. A Swedish marginal note on 105L also refers
+to letters dated January 26 and February 2 and 7, consistent with the
+March dispatch's reference to a February 7 letter.
+
+104R: https://sok.riksarkivet.se/bildvisning/A0073297_00104
+105L: https://sok.riksarkivet.se/bildvisning/A0073297_00105
+Known clear ending: https://sok.riksarkivet.se/bildvisning/A0073297_00103
+Earlier assessment and full March reading:
+https://github.com/dbourdeau/cyphersolver/blob/main/targets/duben1764/sysA_1616/reading_1764-03-06.md
+
+The contemporary plaintext and part of it quoted in older scholarship
+were already available. The new result is the location and transcription
+of its encrypted counterpart, including the original page order.
+
+2. The May 4/15 cipher matches the working draft on 106R–107L
+
+The dark date and salutation on 105R begin a new dispatch. Its 870 cipher
+groups run through the sole numeric line on 108L, after which the writer
+switches to clear French. The clear after that line discusses a vacant
+position the envoy had sought and whose appointment had again been
+deferred. Its position is useful context for the cipher letter, and does
+not establish which position the separate 90R–93L dispatch concerned.
+
+The 106R draft begins by acknowledging two letters. It crosses out
+“d’Avril” after the 10th and writes “de May”. The cipher has both the
+discarded date and its replacement, in the same order:
+
+  105R.02–03
+  221 729 | 213 711 | 218 710 | 264 221 731 | 213 711
+  du  dix   d’  Avril de  May   et  du  22    d’  Avril
+
+Both appearances of `213 711` are legible. The first appears uncancelled
+in the cipher copy. The coexistence of the rejected month and its
+replacement is an unusually specific fingerprint linking 105R to the
+corrected draft on 106R. The dates also give `729=10`, `731=22`,
+`710=May`, and `711=April` in this context.
+
+107R.06–08 matches 107L.05–07, where the writer discusses Saldern and
+Stakejeff, and the line about what he knows positively. At the end,
+107L.13–14 asks Panin to state exactly what help the Empress will offer.
+The cipher continues to the single line at 108L.01, beginning with
+`540 581 426 396 17 362`, a close fit to “que Sa Majesté l'Impératrice”.
+The period before the open postscript is visible on both witnesses.
+
+105R: https://sok.riksarkivet.se/bildvisning/A0073297_00105
+106R: https://sok.riksarkivet.se/bildvisning/A0073297_00106
+107L/R: https://sok.riksarkivet.se/bildvisning/A0073297_00107
+108L: https://sok.riksarkivet.se/bildvisning/A0073297_00108
+
+In the May draft, Düben warns that Catherine’s assurances have limits
+and advises the Swedish court to conceal its party preferences. A
+separate rescript dated the day before presents Catherine's instructions
+to her own envoy: preserve the substance of the 1720 constitution, curb
+the queen's plans, and quietly explore a pension for a Swedish senator.
+The comparison is political context, not evidence that either dispatch
+was written in response to the other. Jägerskiöld used the May letter in
+his 1943 study, including the account of the two intermediaries.
+
+Catherine's rescript, Sbornik 51, pp. 332–335:
+https://archive.org/details/sbornik106obshgoog/page/332/mode/1up
+
+3. Independent comparison and effect on the 90R–93L dispatch
+
+We applied the already published key and the 25 extensions independently
+established before these two identifications. We removed spacing,
+punctuation, and accents from the candidate clears. The score counts
+the share of the clear covered by ordered exact blocks of at least five
+letters in the mechanical output, with unknown ciphers left as gaps.
+This is a matching score and not the share of readable words.
+
+                                      March clear    May final draft
+  104R–105L, published key                  48.8%             3.8%
+  104R–105L, extended key                   55.5%             4.2%
+  105R–108L, published key                   4.5%            32.6%
+  105R–108L, extended key                    4.7%            39.1%
+
+For each correct pair, 200 permutations of the same nonempty key values
+produce a maximum of 3.9% for March and 3.8% for May. The match retains
+its margin if the May draft's crossed-out words are also kept. Both
+scores exclude the newly identified month and date values. The manual
+date chain and the distinctive beginning and ending phrases are separate
+checks on the pairings.
+
+Our earlier discussion floated 710=MARCH from 709=FEBRUARY in the March
+clear. The May pair anchors `710=MAY` instead. The same 710 appears near
+the beginning of 90R. It supports May if that group is part of the
+heading's date, but 90R's exact day remains unresolved. The number codes
+after 10 do not form a simple consecutive table. The November 1765
+interlinear clear independently gives `733=30`.
+
+Reproduce this comparison from work/lovisa-ulrika:
+  python -X utf8 may/reconcile.py
+
+Supporting files
+
+  keys/104-right-full.txt and keys/105-left-full.txt — new March transcript.
+  may/clear-106R-107L.txt — May draft with visible edits marked.
+  may/prior-cipher.txt — Bryan Payne's preliminary May transcription.
+  may/105R-opening-checked.txt and may/108L-final-cipher-checked.txt —
+      local verifications and corrections at the opening and ending.
+  may/reconciliation.json — the matrix, matching blocks, and controls.
+  context/historical-context.md — bibliographic and archive provenance.
+
+The same investigation identified the language of the neighboring cipher
+on 87–89. Its established matches with the Swedish report on 85–86 and
+the dated quotation in Jägerskiöld are recorded in SWEDISH_PAIRING.txt.

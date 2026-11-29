@@ -1,0 +1,48 @@
+90-opening: 254/338 certain groups present in the reference key
+ 1 [96][70][ce?][752][727][710]ilseroitdi[275]ficile[n?]cherconte | de[678]
+ 2 [241][689]primesrlece[393]onque | [417]a[167][658?]e | [676][413] | du | [732][727][709?] | que
+ 3 ontjeviens | de | ro[150][675?] | ce | [678]retsur[678] | passes[77]enefet
+ 4 quetroitilma[130][356][611]defoseonsi[143]lequede
+ 5 me[675]so[648][174]nedeti[248]euretdepeudenzelepourle
+ 6 servi[pu?]de[405]jestesenletem[413]squejaifutout[125]
+ 7 [li?]onde | pourmepro[635][611]ncotacoment | etque | [371?][305][405]sde
+ 8 do[635?]leur | en[661]oy[125] | co[149]en | meefforts | [488]et
+ 9 e | inutiles | [24][5][63] | jai[507]rtealimperat | lesssura
+10 on[710]s | delo[125]itkie | duroi | mo[341]ren[22] | coequiocte | de
+11 s[150]nnes | [226][507]sitions | dece[607]ter | etilon
+12 riennegli[305] | pourlapresserdelesre[118][370]
+13 er[74][5]mo[667]i | la[623]ut | cequ[14]simain[256]jaipufairepour
+14 re[419][511][ita?] | matache | [83]silamalimpheureusetour
+15 nuirore | ssaffsen[590][477]moaempechedereus[544]rcen
+16 [511?][263]ssure[ment?] | pasmafaute[70]les | promeses | que
+17 [376]eratavoitfaitesdesretsser | pour[468][190][270]samaons
+91-left: 106/129 certain groups present in the reference key
+ 1 pourutecondition | elleet[291]deesuran[647]pareterecipro
+ 2 citede[410]partdecelimpleci | reciprocite | surla[quel?]
+ 3 le | [i?][avoi?]ss[443]nefo[272]essuran[120]ces[26]a[n?]
+ 4 [206]tsofit[643][419][143]laequiocsofitsema[143]nt
+ 5 delescr[ita?]e | pe[443]dantacpreoitereli[370]de
+ 6 mo[443]sivuurici | [78]ma[370]amesuresquedi
+ 7 sappro[199]itnsieurpaneonconmesnco | it
+92-right-end: 91/111 certain groups present in the reference key
+ 1 insde[647]faconasmossurerun[258]iersubro
+ 2 cessesu[330]it[127]auresteennparticulierdu
+ 3 foon[212]damooncoeurqueacmeures | prisessoa
+ 4 preondrepar[405]jesteen[647]conretscatureaussideli
+ 5 [167]tipu[30][378]se[472] | con[629][151]ersolidementa[404][159]he
+ 6 urett[263]et[se?]ellesamanscessepar[443]ac[321]n[212]s
+93-end: 19/29 certain groups present in the reference key
+ 1 cha[323?]ns[542][419][477][580?]denouvlepreoiter[477]ontje
+ 2 tdetousmeva[e?][742]mo[96][743]
+87-opening: 47/86 certain groups present in the reference key
+ 1 att[425][429]in[617]sama[603?]tsoacr[332]elpa[212]t[475]
+ 2 ondautan[648?]s[390]utermes[212]diilaong
+ 3 [212]on[46][9][251][582]svar[212]ra[497]peequioc[328]
+ 4 [150]oyere[305][559][442][212]t[23][212]n[720][130?][115?][226?]
+ 5 mast[203][227]en[212][442][721][130][330]ta[212]s[118]la[71]
+89-end: 39/63 certain groups present in the reference key
+ 1 sts | [412]oy[167][387]t | [304]lolande | [70][la?]
+ 2 vars | [118]t[307][212]t | [380]nvaontas | [487]
+ 3 [252][475]rtvaontade[332]nderemesloleon
+ 4 [371][413]ma[18][93][108][490]fors | deon | [724][346][755]
+ 5 [130]ii

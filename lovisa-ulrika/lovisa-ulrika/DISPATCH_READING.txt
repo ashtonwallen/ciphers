@@ -1,0 +1,126 @@
+The envoy's defense — a partial decipherment of Riksarkivet A0073297, 90R–93L
+Ashton Allen, 21 November 2026
+
+The number transcription covers the six written folio sides. The French
+below gives passages that can be read as prose. Brackets mark words or
+letters restored from context. An ellipsis in brackets marks a gap of
+unknown extent. The line-aligned mechanical output is in
+dispatch-aligned.txt, with the frozen reference values and the extended
+values on separate lines.
+
+1. Opening and response to criticism, 90R.01–07
+
+   Il seroit difficile, mon cher comte, de [vous exprimer le chagrin]
+   que […] votre lettre du […] févr[ier] que je viens de […]. […] de
+   plus sensible que de me [voir soupçonné] de [tiédeur] et de peu de
+   zèle pour le service de Leurs Majestés […] pour me procurer un
+   accommodement. […] Mes efforts ont été inutiles.
+
+   It would be difficult, my dear count, to [express the distress] that
+   […] your letter of […] February, which I have just […]. […] more
+   painful than to [find myself suspected] of [lukewarmness] and of too
+   little zeal in the service of Their Majesties […] to bring about
+   an accommodation. […] My efforts were in vain.
+
+   The known March 6 letter fixes `676 413 221 726 709` as “votre
+   lettre du 7 fevr.”. The new passage repeats `676 413 221` and ends
+   the date with a probable `709`. The August cipher confirms 732=20,
+   and 727 plausibly follows the numeral series as 8. Together they
+   point to 28 February for the incoming letter. The date in the
+   separate header at 90R.01 remains unresolved. At 90R.05 the
+   words “et de peu de zèle pour le” follow the extended key directly.
+   The preceding “tiédeur” and “soupçonné” have remaining syllable
+   values supplied from context. At 90R.06, `426 579` gives MAJESTÉ+S.
+   The November 1765 gloss independently confirms `405 426 578`
+   for Leurs Majestés, and the June clear confirms `426=MAJESTÉ`.
+   The August cipher supplies `488=ONT` in “m’ont toujours animé”.
+   At 90R.08–09, `488 264 / 242 361 660 357 262` reads ONT+ET+E,
+   IN+UT+IL+ES.
+
+2. Assurances and the failure of the mission, 90R.09–17
+
+   J’ai porté à l’impérat[rice] les assurances […] du roi […]. […]
+   rien négligé pour la presser […]. […] [remplir] ma tâche. Si la
+   malheureuse tournure des affaires en Suède m’a empêché de
+   réussir, ce n’est assurément pas ma faute. Les promesses que
+   [l’impératrice] avoit faites […].
+
+   I conveyed the king’s assurances […] to the empress. […] neglected
+   nothing to press her […]. […] [fulfil] my task. If the unfortunate
+   turn of affairs in Sweden prevented me from succeeding, it surely
+   is through no fault of mine. The promises that [the empress] had
+   made […].
+
+   In “m’a empêché de réussir”, the scan supports `584`, which produces
+   SI between RE+US and R. The spelling in adjacent ciphers is
+   approximately phonetic and the reference values sometimes spill
+   across word boundaries. The normalized passage follows the number
+   chains while the terms of the promises remain unresolved. The June
+   clear independently supplies `590=SUÈDE` in the phrase about the
+   French party in Sweden. At 90R.15 it follows `257=EN`.
+
+3. Doubts about sincerity and earlier commitments, 91L.06–12 and 91R.01–02
+
+   […] aussi de plus en plus à me marquer des doutes sur [la]
+   sincérité […]. […] témoignoit à ses anciens serviteurs et sa
+   prédilection visible […] le parti […]. […] qu’elle savoit les
+   engagements que notre Cour avoit contractés.
+
+   […] increasingly to express doubts to me about [the]
+   sincerity […]. […] showed to her former servants and her visible
+   preference […] the party […]. […] that she knew the commitments
+   that our court had undertaken.
+
+   The original key's 512=FO is a misalignment. The early cipher's
+   “les plus fortes” and the June cipher's “plus petites bagatelles”
+   independently establish PLUS. The new letter uses `218 512 257 512`
+   for DE+PLUS+EN+PLUS. The unresolved subjects and party identity are
+   still open. The phrase engagements is supported by June BA+GA+TELLES
+   and the March occurrences of GÉ. The March clear and the June holdout
+   establish `468=NOTRE`. The May draft confirms `190=COUR`, including
+   in “la Cour de ses anciennes liaisons”. The scan has `123` in 91L.10,
+   which gives AN+CI+EN+S in anciens. In 91R.01–02, the ending of
+   contractés includes TRA, independently confirmed for `627` in
+   trahissent in the August letter, and a TI/TÉ spelling discrepancy
+   at `619`.
+
+4. Personal cost and appeal, 92L.11–12 and 92R.01
+
+   J’ai sacrifié mon repos, ma sant[é] et le pe[u] que je possède.
+   […] Si à ces pertes je doi[s] encore a[j]outer celle […] Leurs
+   Majestés m’ont hono[ré].
+   […] Mon cher comte, si vous vouliez plaider ma cause […].
+
+   I sacrificed my peace of mind, my healt[h], and the littl[e] I
+   possess. […] If to these losses I must now add […] Their Majesties
+   have honored me […]. […] My dear count, if you would plead my case
+   […].
+
+   The earlier clear's CRI in critique and the March clear's MON in
+   mon cher comte establish the two values needed to read sacrifié mon
+   in the first sentence. The uncertain U follows PE. Code 619 reads
+   TI in dated controls and gives a spelling difficulty at santé.
+   On 92R.01 the high-resolution image reads 677, not 617. Both 677
+   and 678 are independently anchored to VOU and VOUS by the May draft.
+   The May draft gives `511=PL` in plaisir, applique and planter. The
+   November 1765 gloss also has `646 511 123` = UN+PL+AN. The groups
+   `678 677 406 262 511 117 222 421 169 650 242` read VOUS+VOU+LI+ES
+   PL+AI+DER MA CA+US+E. The transcription uses the normalized vouliez.
+   The newly matched August cipher gives M+ONT in 115.15 and HO+NO in
+   m’honorer on 112R.03. Those values recover the beginning of the
+   verb in “Leurs Majestés m’ont hono[ré]” on 92L.14–15. The first
+   sign on 92L.15 remains a disputed 575. The text before the royal
+   reference includes an unresolved group 750.
+
+Source images
+
+  90R: https://sok.riksarkivet.se/bildvisning/A0073297_00090
+  91L/R: https://sok.riksarkivet.se/bildvisning/A0073297_00091
+  92L/R: https://sok.riksarkivet.se/bildvisning/A0073297_00092
+  93L: https://sok.riksarkivet.se/bildvisning/A0073297_00093
+  May cipher: https://sok.riksarkivet.se/bildvisning/A0073297_00105
+  August cipher: https://sok.riksarkivet.se/bildvisning/A0073297_00115
+  November 1765 gloss: https://sok.riksarkivet.se/bildvisning/A0073297_00124
+
+See RESEARCH_STATUS.txt for source provenance, earlier scholarship, the
+limitations of the date hypothesis, and the complete reproduction commands.

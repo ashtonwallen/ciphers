@@ -1,0 +1,9 @@
+87–89 opening, interior, closing: 283 certain groups, 132 distinct
+  Fixed: (1.0131, 318, 'fixed')
+  Highest: [(1.7032, 330, 'offset -45, preserve 1–100'), (1.6832, 411, 'offset -74, preserve 1–100'), (1.6774, 280, 'place order (2, 1, 0), digit shifts (2, 9, 1)'), (1.665, 334, 'place order (0, 2, 1), digit shifts (9, 9, 3)')]
+90–93 (known match in adjacent letter): 588 certain groups, 227 distinct
+  Fixed: (4.946, 1008, 'fixed')
+  Highest: [(4.946, 1008, 'fixed'), (1.316, 625, 'place order (0, 2, 1), digit shifts (0, 0, 1)'), (1.3101, 637, 'offset +5, preserve 1–100'), (1.2865, 627, 'offset +5, wrap 800')]
+15 June (independent known match): 474 certain groups, 204 distinct
+  Fixed: (4.407, 803, 'fixed')
+  Highest: [(4.407, 803, 'fixed'), (1.5435, 525, 'offset +5, preserve 1–100'), (1.5184, 525, 'offset +5, wrap 800'), (1.5184, 525, 'offset +5')]

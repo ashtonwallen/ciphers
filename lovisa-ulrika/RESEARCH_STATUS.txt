@@ -1,0 +1,27 @@
+LOVISA ULRIKA CIPHER CORRESPONDENCE - STATUS
+Work: November 18-21, 2026. Status file written: November 28, 2026.
+Status: OPEN. Partial reading. Attribution and priority provisional.
+
+SUMMARY
+Aligned Swedish royal archive cipher scans to partial keys and surviving clear
+copies. Transcribed 1,655 groups across 87 lines of a French dispatch and
+tested 25 key additions or corrections against other letters. Reassembled
+Duben's August dispatch by word joins and clear-copy agreement. Recovered a
+passage beyond the clear copy of a 1764 Abborrfors letter, probably by Carl
+Bjornberg. Jagerskiold reported deciphering letters in the collection, so
+priority is unverified.
+
+FILES
+lovisa-ulrika\RESEARCH_STATUS.txt     full status and packet contents
+lovisa-ulrika\DISPATCH_READING.txt    annotated passages and translations
+lovisa-ulrika\dispatch-aligned.txt    every manuscript line and key outputs
+lovisa-ulrika\SWEDISH_PAIRING.txt, AUGUST_ORDER.txt
+lovisa-ulrika\crib\FINDINGS.txt
+
+SOURCES
+https://archive.org/details/IA41548004_0011/page/n261/mode/1up
+
+PROVENANCE
+Copied on November 28, 2026 from the November 18 Codex chat working folder
+(~\Documents\Codex\2026-11-18\x20-hi-ashton-x20-here-is-2).
+Originals remain there. LEFT_IN_CODEX.txt lists what was not copied.

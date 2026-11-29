@@ -1,0 +1,104 @@
+Same dispatch excerpts on Riksarkivet A0073297, 85–86 and 87–89
+
+Scans 85–86 preserve a Swedish account headed Nyheter från Finland
+(News from Finland). A distinctive passage across 86L and 86R quotes
+Ehrensvärd telling Ramsay that nothing could be accomplished without a
+change in the form of government. Olof Jägerskiöld quotes the same words
+and identifies its writer, recipient and dateline as C.W. von Düben to
+N.F. Gyldenstolpe, Abborrfors, 5 January 1764. See Hovet och
+författningsfrågan 1760–1766 (1943), p. 149 n. 4:
+https://archive.org/details/IA41548004_0011/page/149/mode/1up
+Clear scans: https://sok.riksarkivet.se/bildvisning/A0073297_00085
+and https://sok.riksarkivet.se/bildvisning/A0073297_00086
+
+The adjacent cipher has ordered correspondences to this Swedish text at
+separated positions. The cipher begins at a point occurring partway
+through scan 85. The cipher's ending on 89R is still unaligned, so the
+demonstrated overlap does not establish the overall document boundaries.
+Jägerskiöld does not specify which manuscript he read at p. 149 n. 4.
+The present match does not establish priority over earlier archival work.
+
+Opening, 87L.01 (17 groups) and 87L.02 (first five groups):
+  134 425 429 361 617 581 608 609 585 389 553 332 253 499 212 608 475
+  448 214 13 660 123
+  Clear 85: “att man intet sätt söker att hielpa dett onda, utan …”
+  Exact inherited fragments include ATT at the opening, IN within
+  INTET, T/T in SÄTT, SO in SÖKER, EL PA in HIELPA, and the final
+  ON DA / UT AN. SA (for SÄ) is independently known from French.
+  A hypothetical complete split requires opening-only assignments such
+  as 425/429 for M/AN, 617 for the end of INTET, and 389 for KE. It also
+  leaves ambiguity over the second ATT and group boundaries. Do not use
+  that hypothetical completion as fixed key or cite it as a literal solve.
+  The high-resolution scan reads 608 at opening position seven, where
+  the earlier first-pass sample had uncertain 603.
+
+Independent 87R interior, line 2 (first nine groups):
+  584 457 581 389 553 660 123 330 112
+   SI [NA] SA [KE] R  UT  AN [HA] [?]
+  The first seven groups match “sina saker utan”, in the longer 86L
+  phrase “att man torde gjöra sina saker utan hans tilhielp”. This
+  separately supports the proposed 389 KE in SÖKER in the opening.
+
+Interior, 88L.03 (first 17 groups):
+  609 562 608 660 581 302 609 134 330 552 361 311 619 448 302 667 555
+   T [REN] T  UT  SA   G   T ATT [HÄ] R  IN [GEN] TI [N]  G  VO  RE
+  Clear 86L: “[sam]t rent ut sagt att här ingenting vore …”
+  562 REN, 330 HÄ and 311 GEN are inferred from this match. The exact
+  split of TING around 448 should stay provisional. The published key
+  identifies 448 as ON, and that value works in the 87L.02 anchor.
+  581 SA and 667 VO came from the independent French references before
+  this Swedish comparison. The other unbracketed mappings are present
+  in the published partial key.
+
+The next line, 88L.04 (first 16 groups, independent continuation):
+  660 554 608 610 660 123 123 234 449 303 660 345 555 313 361 303
+   UT  RÄ   T  TA  UT  AN  ÄN [DRI] N  [G] UT   I  RE [GER] IN [G]
+  Clear 86R: “att uträtta utan ändring i regeringssättet”.
+  The whole six-number UTRÄTTA UTAN is inherited, with Swedish diacritics
+  restored. The cipher appears to have UTI REGERINGS–, where the clear
+  has I REGERINGS–. Treat this as a textual variant. The preceding
+  word ATT begins with 132 in the right of 88L.03. The table above
+  ends before several further groups adjoining this same phrase.
+
+88L.01 has an additional anchored fragment `499 265 609 476 664 449
+406 306 609 581 608 609`, “på ett ovanligt sätt”, in 86L before the quoted
+clause. Some Swedish code values need extrapolation. 88L.02 contains
+recognizable `584 302 292 630 406 302 255 ...`, “sig förtrolig em[ot]”.
+The spelling/codes for VIST in the same line are provisional.
+
+Reproduce the comparative local alignments with:
+  python -X utf8 swedish_alignment.py --controls 24
+
+The comparison uses the following fixed windows: 87L opening first 5
+lines (86 groups including 4 visually uncertain); 87R first 3 partial
+lines (50); 88L first 3 partial lines (47); 88R first 3 partial lines
+(43); 89R surviving final 5 lines (63). It excludes 88L.04 from the
+numeric score. The script searches for an ordered fit anywhere in each
+clear, ignoring punctuation and folding diacritics. Exact matches earn
+length-weighted rewards and each mismatch takes a modest penalty.
+The French controls are the January 30 clear and the June 15 clear. The
+literal original published key is also checked with 24 reproducible
+permutations that preserve coverage and nulls. Its expanded variant adds
+only changes established from the independent French letters. Neither
+version learns assignments from the Swedish text. These are exploratory
+scores, not calibrated probabilities. The directly anchored lines and
+their order are the main evidence.
+
+  Window            Original key   Best permuted Swedish score
+  87L opening                 60                            -16
+  87R interior                69                            -15
+  88L interior                92                            -22
+  88R interior                39                             -7
+  89R ending                   -7                            -26
+
+The free-fit 88R interior lands late in the Swedish clear at “om
+ändring af allt hvad han och hans anhang förr gjort, med ett ord hattar
+och mö…”. 89R's weak fit lands out of order near the beginning of
+85, so it supplies no positive evidence of a match at the ending.
+Use `--interior-trace` to recover the proposed source spans.
+
+Cipher sources:
+https://sok.riksarkivet.se/bildvisning/A0073297_00087
+https://sok.riksarkivet.se/bildvisning/A0073297_00088
+https://sok.riksarkivet.se/bildvisning/A0073297_00089
+The supporting image crops and `finland-clear.txt` are in this folder.

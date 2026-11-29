@@ -1,0 +1,2989 @@
+{
+  "coverage": {
+    "under_20_lines": 3447,
+    "poems": 6283,
+    "lines": 564846,
+    "windows": 445469,
+    "later_composition": 8496
+  },
+  "windows_scored": 108715,
+  "query_results": {
+    "all_glyphs": {
+      "median": 0,
+      "top": [
+        {
+          "held_out_matches": 4,
+          "held_out_known_glyphs": 8,
+          "training_repeats": 3,
+          "metadata": {
+            "title": "Fragments de comédie",
+            "author": {
+              "name": "CHÉNIER, André",
+              "born": 1762,
+              "died": 1794,
+              "country": null,
+              "viaf": "39404970",
+              "wiki": "Q295548"
+            },
+            "year_created": 1790,
+            "source": {
+              "id": "CHE_1",
+              "title": "ŒUVRES POÉTIQUES",
+              "year_published": 1899,
+              "publisher": "gallica.bnf.fr",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 64,
+          "lines": [
+            "— Mes chers amis, rougissez, rougissez,",
+            "Je vous connais, et vous serez fessés.",
+            "Pour votre bien il faut qu'on vous étrille.",
+            "Confessez-moi votre humble peccadille.",
+            "Eh bien ? partout mensonge respecté,",
+            "Fourbe adorée et bon sens insulté !",
+            "Sottise altière, et de soi-même enflée !",
+            "Raison proscrite et vérité sifflée !",
+            "Et vous absurde après cela ? non pas,",
+            "Non, je ne puis. Trop énorme est le cas.",
+            "Venez, venez. Sur votre large échine,",
+            "Je vous prépare un peu de discipline.",
+            "Aussi dit-on qu'il faut, en bon chrétien,",
+            "Bien châtier ceux-là qu'on aime bien.",
+            "Mes bien-aimés, le fouet qui va vous cuire",
+            "Vous instruira, si l'on peut vous instruire,",
+            "Si, par après, malgré mes soins pieux,",
+            "Bien corrigés, vous ne valez pas mieux,",
+            "A votre dam. Vôtre sera la honte,",
+            "Et devant dieu je n'en rendrai pas compte."
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 9,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "Les Quatre Jours d'Elciis",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1883,
+            "source": {
+              "id": "HUG_5",
+              "title": "LA LÉGENDE DES SIÈCLES",
+              "year_published": 1877,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 870,
+          "lines": [
+            "Toute la chrétienté le laisse sans appui ;",
+            "Ce livide Andronic, entre les turcs et lui,",
+            "N'a plus qu'un bras de mer de deux milles de large ;",
+            "Ce césar plie au poids du monde qui le charge ;",
+            "Du toit de son palais, il voit à l'orient",
+            "Les barbares tirer leurs sabres en riant ;",
+            "Son fils, Kyr Michaël, craint de livrer bataille.",
+            "Ici, quels chefs a-t-on ? qui ? de la valetaille.",
+            "Car vous n'obéissez qu'à plus petit que vous ;",
+            "Vous avez l'orgueil bas ayant le cœur jaloux.",
+            "Princes, l'infirmité de ce croulant empire,",
+            "C'est que toujours le moindre est choisi par le pire ;",
+            "Le cul-de-jatte est duc dans le camp des goîtreux.",
+            "Quant aux moines à casque, ils se battent entre eux,",
+            "Au lieu de s'occuper de notre délivrance.",
+            "Villiers de l'Ile-Adam, de la langue de France,",
+            "Guerroie Ugoccion, grand maître des portiers.",
+            "Une gorgone sort de tous ces bénitiers ;",
+            "Et le pape à servir des messes utilise",
+            "Azon cinq, général des troupes de l'église."
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 9,
+          "training_repeats": 7,
+          "metadata": {
+            "title": "Un Miracle De Notre-Dame",
+            "author": {
+              "name": "MENDÈS, Catulle",
+              "born": 1841,
+              "died": 1909,
+              "country": null,
+              "viaf": "34460397",
+              "wiki": "Q971215"
+            },
+            "year_created": 1876,
+            "source": {
+              "id": "MEN_1",
+              "title": "Contes Épiques",
+              "year_published": 1885,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 12,
+          "lines": [
+            "Où l'on voit la Vierge et l'enfant Jésus,",
+            "Le serpent dessous, le nimbe dessus.",
+            "« O pleine de grâce ! ô Vierge des vierges !",
+            "Mon âme à jamais sera l'un des cierges",
+            "Allumés devant votre pâle autel !",
+            "Aucun souffle issu du monde mortel",
+            "N'inclinera l'âme au ciel dirigée,",
+            "Hors de la paisible et blême rangée.",
+            "Loin du cloître obscur, disent les échos,",
+            "Dans la plaine et dans les bois musicaux",
+            "Il est des rayons, des ailes, des roses ;",
+            "Mais nous réprouvons la beauté des choses,",
+            "Car le Diable en fait, à l'occasion,",
+            "Un commencement de perdition.",
+            "Au couvent parfois les pensionnaires",
+            "Tiennent des propos extraordinaires :",
+            "Bals et fiancés sont leur entretien ;",
+            "Le Malin les trompe, et nous savons bien,",
+            "Nous qui vous gardons des âmes sans taches,",
+            "Que les démons seuls portent des moustaches."
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 9,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 3785,
+          "lines": [
+            "Filles des visions, toi, sous l'arche d'un pont,",
+            "Daphné ; toi, guettant l'œuf que la chouette pond,",
+            "Albunée, et brûlant une torche de cire ;",
+            "Toi, celle de Phrygie, épouvante d'Ancyre,",
+            "Parlant à l'astre et, pâle, écoutant s'il répond ;",
+            "Celle d'Imbrasia ; celle de l'Hellespont",
+            "Qui se dresse déesse et qui retombe hyène ;",
+            "Toi, Tiburtine ; et toi, la rauque Libyenne,",
+            "Criant : Treize ! essayant la loi du nombre impair ;",
+            "Toi dont le regard fixe inquiétait Vesper,",
+            "Larve d'Endor ; et toi, les dents blanches d'écume,",
+            "Les deux seins nus, ô folle effrayante de Cume ;",
+            "Chaldéenne, filant un invisible fil ;",
+            "Sardique a l'œil de chèvre, au tragique profil ;",
+            "Toi, maigre et toute nue au soleil, Érythrée,",
+            "D'azur et de lumière et d'horreur pénétrée ;",
+            "Toi, Persique, habitant un sépulcre détruit,",
+            "Ô face à qui parlaient les passants de la nuit",
+            "Et les échevelés qui se penchent dans l'ombre",
+            "Toi, mangeant du cresson dans ta fontaine sombre,"
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "TROISIÈME VISION",
+            "author": {
+              "name": "LAMARTINE, Alphonse",
+              "born": 1790,
+              "died": 1869,
+              "country": null,
+              "viaf": "95150108",
+              "wiki": "Q188697"
+            },
+            "year_created": 1838,
+            "source": {
+              "id": "LAM_9",
+              "title": "LA CHUTE D’UN ANGE",
+              "year_published": 2020,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 858,
+          "lines": [
+            "Puis approchant des fleurs et des fibres trempées",
+            "Des feuilles du palmier par l’hiver découpées,",
+            "Et des perles du fleuve et des grains de carmin,",
+            "Elle les lui tendait en avançant la main ;",
+            "Et, les recevant d’elle en se penchant, sa fille,",
+            "Dans l’épine au long dard qui lui servait d’aiguille,",
+            "Comme fait le pêcheur des mailles d’un filet,",
+            "Aux fibres du palmier toutes les enfilait ;",
+            "Et les glissant ensuite entre les fils d’ébène,",
+            "Si fins qu’ils frémissaient au contact d’une haleine,",
+            "Passait et repassait son aiguille à travers.",
+            "Cette trame de fleurs et ces dessins divers",
+            "Accomplissaient ainsi, des pieds à la ceinture,",
+            "Le voile aérien donné par la nature.",
+            "À mesure qu’en nœuds la vierge le tressait,",
+            "Ce tablier flottant d’éclat se nuançait :",
+            "Son aiguille avec art, parmi les roses blanches,",
+            "Associait l’azur des yeux bleus des pervenches,",
+            "Et les œufs du lotus et les boutons vermeils,",
+            "Et tous les lis des eaux, étoiles ou soleils,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "SAGESSE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1840,
+            "source": {
+              "id": "HUG_11",
+              "title": "Les Rayons et les Ombres",
+              "year_published": 1985,
+              "publisher": "abu.cnam.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 34,
+          "lines": [
+            "Et ne sait obéir, dans sa fierté divine,",
+            "L'oiseau qu'à son instinct, l'arbre qu'à sa racine !",
+            "Quoi ! l'énorme océan qui monte vers son bord,",
+            "Quoi ! l'hirondelle au sud et l'aimant vers le nord",
+            "La graine ailée allant au loin choisir sa place,",
+            "Le nuage entassé sur les îles de glace,",
+            "Qui, des cieux tout à coup traversant la hauteur,",
+            "Croule au souffle d'avril du pôle à l'équateur,",
+            "Le glacier qui descend du haut des cimes blanches,",
+            "La sève qui s'épand dans les fibres des branches,",
+            "Tous les objets créés, vers un but sérieux,",
+            "Les rayons dans les airs, les globes dans les cieux,",
+            "Les fleuves à travers les rochers et les herbes,",
+            "Vont sans se détourner de leurs chemins superbes !",
+            "L'homme a seul dévié ! – Quoi ! tout dans l'univers,",
+            "Tous les êtres, les monts, les forêts, les prés verts,",
+            "Le jour dorant le ciel, l'eau lavant les ravines,",
+            "Ont encor, comme au jour où de ses mains divines",
+            "Jéhova sur Adam imprima sa grandeur,",
+            "Toute leur innocence et toute leur candeur !"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 8,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "LE CALENDRIER DES JÉSUITES",
+            "author": {
+              "name": "CHAMFORT, Sébastien-Roch-Nicolas",
+              "born": 1741,
+              "died": 1794,
+              "country": null,
+              "viaf": "31994287",
+              "wiki": "Q347891"
+            },
+            "year_created": 1851,
+            "source": {
+              "id": "CHF_1",
+              "title": "ŒUVRES COMPLÈTES",
+              "year_published": 1825,
+              "publisher": "ÉFÉLÉ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 36,
+          "lines": [
+            "L’Inde rougit du sang de vos martyrs ;",
+            "Sur un trépied vous rendez des oracles ;",
+            "Et le payen, avide de miracles,",
+            "Les voit éclore au gré de ses désirs ;",
+            "L’avide mort, au teint livide et blême,",
+            "Lâche sa proie à votre voix suprême ;",
+            "Par vous le sang qu’elle a coagulé,",
+            "Dans les vaisseaux a de nouveau coulé ;",
+            "A l’ordre seul d’un petit thaumaturge,",
+            "L’air de vapeurs ou se charge ou se purge ;",
+            "Et vous avez à vos commandemens",
+            "Le vent, la foudre et tous les élémens.",
+            "A ce propos, on m’a fait certain conte,",
+            "Mes révérends, qu’il faut que je vous conte :",
+            "De vers Golgonde, où la terre en son sein,",
+            "De ses sablons forme la reine pierre,",
+            "Dont le poli réfléchit la lumière",
+            "En cent façons, était un jeune essain",
+            "D’Ignaciens, qui, dans l’âme indienne,",
+            "Allait, Dieu sait, plantant la foi chrétienne."
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "ÉPÎTRE CXIII",
+            "author": {
+              "name": "AROUET, François-Marie",
+              "born": 1694,
+              "died": 1778,
+              "country": null,
+              "viaf": "36925746",
+              "wiki": "Q9068"
+            },
+            "year_created": [
+              1706,
+              1778
+            ],
+            "source": {
+              "id": "VOL_4",
+              "title": "LES ÉPÎTRES",
+              "year_published": 1877,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 10,
+          "lines": [
+            "Et la retraite est pour vous une cour.",
+            "Nul intérêt ; vous régnez par l'amour :",
+            "Un tel empire est le seul qui vous flatte.",
+            "Je vis hier, sur les bords de l'Euphrate,",
+            "Gens de tout âge et de tous les pays ;",
+            "Je leur disais : « qui vous a réunis ?",
+            "— C'est Barmécide. — et toi, quel dieu propice",
+            "T'a relevé du fond du précipice ?",
+            "— C'est Barmécide. — et qui t'a décoré",
+            "De ce cordon dont je te vois paré ?",
+            "Toi, mon ami, de qui tiens-tu ta place,",
+            "Ta pension ? Qui t'a fait cette grâce ?",
+            "— C'est Barmécide. Il répandait le bien",
+            "De son calife, et prodiguait le sien. »",
+            "Et les enfants répétaient : « Barmécide ! »",
+            "Ce nom sacré sur nos lèvres réside",
+            "Comme en nos cœurs. Le calife à ce bruit,",
+            "Qui redoublait encor pendant la nuit,",
+            "Nous défendit de crier davantage.",
+            "Chacun se tut, ainsi qu'il est d'usage ;"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "CHANT PREMIER",
+            "author": {
+              "name": "AROUET, François-Marie",
+              "born": 1694,
+              "died": 1778,
+              "country": null,
+              "viaf": "36925746",
+              "wiki": "Q9068"
+            },
+            "year_created": 1723,
+            "source": {
+              "id": "VOL_3",
+              "title": "LA HENRIADE",
+              "year_published": null,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 344,
+          "lines": [
+            "Des rives du couchant aux portes de l’aurore,",
+            "De vos longs différends l’univers parle encore ;",
+            "Et je vous vois armer en faveur de Valois",
+            "Ce bras, ce même bras qu’il a craint tant de fois !",
+            "Ses malheurs, lui dit-il, ont étouffé nos haines ;",
+            "Valois était esclave ; il brise enfin ses chaînes.",
+            "Plus heureux si, toujours assuré de ma foi,",
+            "Il n’eût cherché d’appui que son courage et moi !",
+            "Mais il employa trop l’artifice et la feinte ;",
+            "Il fut mon ennemi par faiblesse et par crainte.",
+            "J’oublie enfin sa faute, en voyant son danger ;",
+            "Je l’ai vaincu, madame, et je vais le venger.",
+            "Vous pouvez, grande reine, en cette juste guerre,",
+            "Signaler à jamais le nom de l’Angleterre,",
+            "Couronner vos vertus en défendant nos droits,",
+            "Et venger avec moi la querelle des rois. »",
+            "Élisabeth alors avec impatience",
+            "Demande le récit des troubles de la France,",
+            "Veut savoir quels ressorts et quel enchaînement",
+            "Ont produit dans Paris un si grand changement."
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "Éviradnus",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1859,
+            "source": {
+              "id": "HUG_3",
+              "title": "LA LÉGENDE DES SIÈCLES",
+              "year_published": 1877,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 264,
+          "lines": [
+            "Il est temps cependant qu'un bras viril l'appuie ;",
+            "Comme l'arc-en-ciel rit entre l'ombre et la pluie,",
+            "Comme la biche joue entre le tigre et l'ours,",
+            "Elle a, la pauvre belle aux purs et chastes jours,",
+            "Deux noirs voisins qui font une noire besogne,",
+            "L'empereur d'Allemagne et le roi de Pologne.",
+            "Toute la différence entre ce sombre roi",
+            "Et ce sombre empereur, sans foi, sans Dieu, sans loi,",
+            "C'est que l'un est la griffe et que l'autre est la serre ;",
+            "Tous deux vont à la messe et disent leur rosaire,",
+            "Ils n'en passent pas moins pour avoir fait tous deux",
+            "Dans l'enfer un traité d'alliance hideux ;",
+            "On va même jusqu'à chuchoter à voix basse,",
+            "Dans la foule où la peur d'en haut tombe et s'amasse,",
+            "L'affreux texte d'un pacte entre eux et le pouvoir",
+            "Qui s'agite sous l'homme au fond du monde noir ;",
+            "Quoique l'un soit la haine et l'autre la vengeance,",
+            "Ils vivent côte à côte en bonne intelligence ;",
+            "Tous les peuples qu'on voit saigner à l'horizon",
+            "Sortent de leur tenaille et sont de leur façon ;"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 13,
+          "training_repeats": 14,
+          "metadata": {
+            "title": "LE MORT VIVANT",
+            "author": {
+              "name": "BÉRANGER, Pierre-Jean",
+              "born": 1780,
+              "died": 1857,
+              "country": null,
+              "viaf": "12319139",
+              "wiki": "Q324998"
+            },
+            "year_created": 1815,
+            "source": {
+              "id": "BER_1",
+              "title": "Chansons",
+              "year_published": 1867,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 6,
+          "lines": [
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Volnay, Pomard, Beaune, et moulin-à-vent,",
+            "Fait-on sonner votre âge en vous servant,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Des pauvres rois veut-on régler le sort,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "En fait de vin qu'on se montre savant ;",
+            "Dût-on pousser le sujet trop avant,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Faut-il aller guerroyer dans le nord,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Que, près du feu, l'un l'autre se bravant,",
+            "On trinque assis derrière un paravent,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "De beaux esprits s'annoncent-ils d'abord,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Mais, sans esprit, faut-il mettre en avant",
+            "De gais couplets qu'on répète en buvant,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Suis-je au sermon d'un bigot qui m'endort,"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 12,
+          "training_repeats": 14,
+          "metadata": {
+            "title": "LE MORT VIVANT",
+            "author": {
+              "name": "BÉRANGER, Pierre-Jean",
+              "born": 1780,
+              "died": 1857,
+              "country": null,
+              "viaf": "12319139",
+              "wiki": "Q324998"
+            },
+            "year_created": 1815,
+            "source": {
+              "id": "BER_1",
+              "title": "Chansons",
+              "year_published": 1867,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 16,
+          "lines": [
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Que, près du feu, l'un l'autre se bravant,",
+            "On trinque assis derrière un paravent,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "De beaux esprits s'annoncent-ils d'abord,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Mais, sans esprit, faut-il mettre en avant",
+            "De gais couplets qu'on répète en buvant,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Suis-je au sermon d'un bigot qui m'endort,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Que l'amitié réclame un cœur fervent,",
+            "Que dans la cave elle fonde un couvent,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Monseigneur entre, et la liberté sort,",
+            "Priez pour moi : je suis mort, je suis mort !",
+            "Mais que Thémire, à table nous trouvant,",
+            "Avec l'aï s'égaie en arrivant,",
+            "Je suis vivant, bien vivant, très vivant !",
+            "Faut-il sans boire abandonner ce bord,"
+          ],
+          "matching_rhyme_pairs": 6
+        }
+      ]
+    },
+    "dotted_x_as_null": {
+      "median": 0,
+      "top": [
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "DEUX TABLEAUX SINGULIERS DE VALDÈS LÉAL",
+            "author": {
+              "name": "GAUTIER, Théophile",
+              "born": 1811,
+              "died": 1872,
+              "country": null,
+              "viaf": "96428598",
+              "wiki": "Q183713"
+            },
+            "year_created": 1845,
+            "source": {
+              "id": "GAU_7",
+              "title": "ESPAÑA",
+              "year_published": 1890,
+              "publisher": "Project Gutenberg",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 92,
+          "lines": [
+            "Par ses gants décousus entre la mouche noire,",
+            "Et le gusano court sur ses habits de moire.",
+            "Tous ces affreux détails sont peints complaisamment,",
+            "Comme un portrait chéri tracé par un amant,",
+            "Et nul Italien rêvant de sa madone,",
+            "Dans l'outremer limpide et dans l'air qui rayonne,",
+            "Plus amoureusement n'a caressé les traits",
+            "De quelque Fornarine aux célestes attraits.",
+            "Plus loin, c'est un bravache à la moustache épaisse,",
+            "Armé de pied en cap en son étroite caisse.",
+            "La putréfaction qui lui gonfle les chairs",
+            "Au bistre de son teint a mêlé des tons verts ;",
+            "Sa tête va rouler comme une orange mûre,",
+            "Car le ver a trouvé le joint de son armure.",
+            "Hélas ! fier capitan, le maigre spadassin",
+            "A sa botte secrète et son coup assassin !",
+            "Fût-on prévôt de salle ou maître en fait d'escrime,",
+            "Dans ce duel suprême on est toujours victime.",
+            "Au dernier plan, couverts de linceuls en lambeaux,",
+            "Des morts de tout état, jadis jeunes et beaux,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "ÉPÎTRE AU ROI DE PRUSSE",
+            "author": {
+              "name": "POISLE-DESGRANGES, Joseph",
+              "born": 1823,
+              "died": 1879,
+              "country": null,
+              "viaf": "9837241",
+              "wiki": "Q3185504"
+            },
+            "year_created": 1871,
+            "source": {
+              "id": "PDE_1",
+              "title": "PENDANT L’ORAGE",
+              "year_published": 1871,
+              "publisher": "LEMERRE",
+              "place": "PARIS",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 38,
+          "lines": [
+            "Doit-elle dominer la volonté des autres ?",
+            "Monarques, vos destins sont différents des nôtres :",
+            "Nous périssons pour vous ; mais vous, grands rois, jamais",
+            "On ne vous vit péris pour sauver vos sujets !",
+            "C’est assez obéir à votre ordre suprême ;",
+            "Le cœur d’un fils vaut mieux qu’un riche diadème !",
+            "Rois, gardez vos trésors ; laissez-nous nos enfants,",
+            "Ils sont chers au vieillard comme ses chevaux blancs !",
+            "Guillaume, tu souris à ce que j’ai su dire,",
+            "Puis tu réponds ces mots : — Celui qu’il faut maudire,",
+            "Français, ce n’est pas moi, mais bien votre empereur ;",
+            "Il a voulu la guerre, et j’en ai tout l’honneur !",
+            "— L’honneur !… Ah ! je t’arrête au milieu de ta gloire :",
+            "Car quiconque vivra gardera la mémoire",
+            "De tes déloyautés et de ta trahison :",
+            "Quand le maître est dehors, tu pilles la maison !",
+            "L’empereur est à bas, il t’a rendu ses armes,",
+            "Et tu poursuis la lutte avec tes fiers gendarmes !",
+            "Nous demandions la paix, et tu répondis : — Non,",
+            "Je veux jusqu’à la mort régner par le canon !"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 3,
+          "metadata": {
+            "title": "CHANT XVI.",
+            "author": {
+              "name": "AROUET, François-Marie",
+              "born": 1694,
+              "died": 1778,
+              "country": null,
+              "viaf": "36925746",
+              "wiki": "Q9068"
+            },
+            "year_created": 1752,
+            "source": {
+              "id": "VOL_2",
+              "title": "La Pucelle d'Orléans",
+              "year_published": 1835,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 231,
+          "lines": [
+            "Austin rougit, il fuit en tapinois ;",
+            "Chacun en rit, le paradis le hue.",
+            "Tel fut hué dans les murs de Paris",
+            "Un pédant sec, à face de Thersite,",
+            "Vit délateur, insolent hypocrite,",
+            "Qui fut payé de haine et de mépris,",
+            "Quand il osa dans ses phrases vulgaires",
+            "Flétrir les arts et condamner nos frères.",
+            "Pierre à Denys donna deux beaux agnus ;",
+            "Denys les baise, et soudain l'on ordonne,",
+            "Par un arrêt signé de douze élus,",
+            "Qu'en ce grand jour les Anglais soient vaincus",
+            "Par les Français et par Charle en personne.",
+            "En ce moment la barroise amazone",
+            "Vit dans les airs, dans un nuage épais,",
+            "De son grison la figure et les traits ;",
+            "Comme un soleil, dont souvent un nuage",
+            "Reçoit l'empreinte et réfléchit l'image.",
+            "Elle cria : \" Ce jour est glorieux ;",
+            "Tout est pour nous, mon âne est dans les cieux. \""
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 6,
+          "training_repeats": 10,
+          "metadata": {
+            "title": "SEXTINE I.",
+            "author": {
+              "name": "GRAMONT, Ferdinand",
+              "born": 1815,
+              "died": 1897,
+              "country": null,
+              "viaf": "39475623",
+              "wiki": "Q18197574"
+            },
+            "year_created": 1872,
+            "source": {
+              "id": "GRA_1",
+              "title": "SEXTINES",
+              "year_published": 1872,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 0,
+          "lines": [
+            "On vous a donc bannis, hôtes du clair de lune,",
+            "On ne veut plus de vous, impalpables Esprits,",
+            "Elves, Sylphes, Follets, qui, sur la blanche dune",
+            "Ou les ronds de gazon, dansiez à l'heure brune,",
+            "Vous qui des vieux châteaux protégiez les débris",
+            "Et des grands bois profonds enchantiez les abris !",
+            "Désormais c'en est fait, vides tous ces abris !",
+            "Vainement les manoirs s'argentent sous la lune,",
+            "On n'y reverra point, explorant leurs débris,",
+            "Luire Titania, la reine des Esprits ;",
+            "Ni de son cor d'ivoire Obéron à la brune",
+            "N'ira plus éveiller les échos de la dune.",
+            "Que la tempête encor vienne assaillir la dune,",
+            "Ariel laissera sans magiques abris",
+            "Les naufragés errant sous la rafale brune.",
+            "Folâtres chevaucheurs des rayons de la lune,",
+            "Puck, Trilby, gracieux ou fantasques Esprits,",
+            "La science a réduit votre monde en débris.",
+            "Nous en avons du moins recueilli les débris.",
+            "Dans la lande ou parmi les rochers de la dune,"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 9,
+          "metadata": {
+            "title": "RELIGIONS ET RELIGION",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1880,
+            "source": {
+              "id": "HUG_21",
+              "title": "RELIGIONS ET RELIGION",
+              "year_published": 1985,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 707,
+          "lines": [
+            "Ah ! noir vivant, tu veux un Dieu ! Qu'en feras-tu ?",
+            "Auras-tu moins d'orgueil, homme, et plus de vertu ?",
+            "Embrasseras-tu l'homme ? aimeras-tu ton frère ?",
+            "Deviendras-tu flambeau ? briseras-tu la guerre,",
+            "Ce vieux glaive éternel d'où dégoutte le sang ?",
+            "Dis, jetteras-tu moins de pierres en passant",
+            "Aux penseurs, aux héros, aux martyrs, aux apôtres ?",
+            "Laisseras-tu, devant l'affliction des autres,",
+            "Entrer la pitié blanche et douce dans ton cœur ?",
+            "Seras-tu plus pensif, plus grave et moins moqueur,",
+            "Surtout pour les déchus et pour les incurables ?",
+            "Seras-tu moins hautain devant les misérables,",
+            "Plus doux pour l'insensé qu'entraînent ses penchants,",
+            "Moins grand pour les petits et meilleur aux méchants ?",
+            "Réponds, mêleras-tu, dis, un peu de tendresse,",
+            "O juste, à ta justice, ô sage, à ta sagesse ?",
+            "Feras-tu grâce au monstre en pleurs, et seras-tu",
+            "Un Abel moins altier pour Caïn abattu ?",
+            "Et, si tu n'es qu'un monstre et qu'un Caïn toi-même,",
+            "Viendras-tu t'effarer à la lueur suprême,"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "II",
+            "author": {
+              "name": "LA FONTAINE, Jean",
+              "born": 1621,
+              "died": 1695,
+              "country": null,
+              "viaf": "31998552",
+              "wiki": "Q49496"
+            },
+            "year_created": [
+              1656,
+              1696
+            ],
+            "source": {
+              "id": "LFT_4",
+              "title": "ŒUVRES DIVERSES II",
+              "year_published": 1876,
+              "publisher": "gallica.bnf.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 8,
+          "lines": [
+            "De madrigaux, d'ouvrages ayant cours.",
+            "(Cela s'entend sans manquer de deux jours",
+            "Aux termes pris, ainsi que je l'espère.)",
+            "Cette monnoie est sans doute légère,",
+            "Et maintenant peu la savent priser ;",
+            "Mais c'est un fonds qu'on ne peut épuiser.",
+            "Plût aux destins, amis de cet empire,",
+            "Que de l'épargne on en pût autant dire !",
+            "J'offre ce fonds avec affection ;",
+            "Car, après tout, quelle autre pension",
+            "Aux demi-dieux pourrait être assinée ?",
+            "Pour acquitter celle-ci chaque année,",
+            "Il me faudra quatre termes égaux.",
+            "À la Saint-Jean je promets madrigaux,",
+            "Courts et troussés, et de taille mignonne :",
+            "Longue lecture en été n'est pas bonne.",
+            "Le chef d'octobre aura son tour après ;",
+            "Ma muse alors prétend se mettre en frais :",
+            "Notre héros, si le beau temps ne change,",
+            "De menus vers aura pleine vendange."
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "En province",
+            "author": {
+              "name": "COPPÉE, François",
+              "born": 1842,
+              "died": 1908,
+              "country": null,
+              "viaf": "46759181",
+              "wiki": "Q380277"
+            },
+            "year_created": 1872,
+            "source": {
+              "id": "COP_4",
+              "title": "LES HUMBLES",
+              "year_published": 1885,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 152,
+          "lines": [
+            "Déjà leur âme était inquiète et subtile.",
+            "Ce qu'ils eussent jadis trouvé simple ou futile",
+            "Les laissait à présent très souvent timorés.",
+            "Ils se troublaient. Un jour, ils étaient demeurés,",
+            "Lui, la rougeur au front, elle, tout interdite,",
+            "En effleurant leurs doigts humides d'eau bénite,",
+            "De s'être dit tous deux à la fois : « Prenez-en.",
+            "Elle avait oublié qu'il était paysan,",
+            "Il avait oublié qu'elle était demoiselle,",
+            "Mais, bien qu'il redoublât d'humbles soins et de zèle,",
+            "Il ne lui donnait plus la main comme autrefois,",
+            "Quand il la conduisait à l'église, et sa voix",
+            "Tremblait en lui parlant de choses très vulgaires.",
+            "UN dimanche matin, — il ne s'attendait guères",
+            "Que son destin allait dater de ce jour-là, —",
+            "Ainsi qu'il en avait l'habitude, il alla",
+            "Chercher la jeune fille à l'heure accoutumée.",
+            "La porte, qu'il trouvait d'ordinaire fermée,",
+            "Malgré le froid d'hiver, s'ouvrait sinistrement.",
+            "Inquiet, il crut voir comme un pressentiment"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 7,
+          "metadata": {
+            "title": "DIXIÈME VISION",
+            "author": {
+              "name": "LAMARTINE, Alphonse",
+              "born": 1790,
+              "died": 1869,
+              "country": null,
+              "viaf": "95150108",
+              "wiki": "Q188697"
+            },
+            "year_created": 1838,
+            "source": {
+              "id": "LAM_9",
+              "title": "LA CHUTE D’UN ANGE",
+              "year_published": 2020,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 246,
+          "lines": [
+            "Il l’avait enlacée, elle aux membres de lait,",
+            "À ses membres vieillis, ainsi qu’un bracelet",
+            "Que rive à l’avant-bras la vierge de l’Asie,",
+            "Et qu’on n’arrache plus du corps qu’avec la vie.",
+            "Non que son cœur stérile aimât la tendre enfant",
+            "Que son souffle tuait tout en la réchauffant ;",
+            "Mais il avait besoin, pour mieux filer sa trame,",
+            "De se l’incorporer en se vouant son âme :",
+            "Elle était le lézard espion du serpent,",
+            "Qui devance au soleil le reptile rampant ;",
+            "Le chacal que le tigre en avant-garde lance ;",
+            "L’appât que le pêcheur sur les ondes balance ;",
+            "L’aspic au dard de feu, sur soi-même endormi,",
+            "Que sur les bords du Nil un perfide ennemi",
+            "Glisse dans la corbeille et cache sous la rose,",
+            "Pour distiller la mort à la main qui s’y pose !",
+            "Dès ses jours innocents pervertie à dessein,",
+            "Lui-même avait versé le poison dans son sein",
+            "Comme on élève une âme à la chaste innocence,",
+            "À la perversité façonnant son enfance,"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 2,
+          "training_repeats": 7,
+          "metadata": {
+            "title": "Melancholia",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1843,
+            "source": {
+              "id": "HUG_1",
+              "title": "LES CONTEMPLATIONS",
+              "year_published": 1950,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 235,
+          "lines": [
+            "Il jouait à la baisse, et montait à mesure",
+            "Que notre chute était plus profonde et plus sûre ;",
+            "Il fallait un vautour à nos morts ; il le fut ;",
+            "Il fit, travailleur âpre et toujours à l'affût,",
+            "Suer à nos malheurs des châteaux et des rentes ;",
+            "Moscou remplit ses prés de meules odorantes ;",
+            "Pour lui, Leipsick payait des chiens et des valets,",
+            "Et la Bérésina charriait un palais ;",
+            "Pour lui, pour que cet homme ait des fleurs, des charmilles,",
+            "Des parcs dans Paris même ouvrant leurs larges grilles,",
+            "Des jardins où l'on voit le cygne errer sur l'eau,",
+            "Un million joyeux sortit de Waterloo ;",
+            "Si bien que du désastre il a fait sa victoire,",
+            "Et que, pour la manger, et la tordre, et la boire,",
+            "Ce Shaylock, avec le sabre de Blucher,",
+            "A coupé sur la France une livre de chair.",
+            "Or, de vous deux, c'est toi qu'on hait, lui qu'on vénère ;",
+            "Vieillard, tu n'es qu'un gueux, et ce millionnaire,",
+            "C'est l'honnête homme. Allons, debout, et chapeau bas !",
+            "Les carrefours sont pleins de chocs et de combats."
+          ],
+          "matching_rhyme_pairs": 7
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 2,
+          "training_repeats": 7,
+          "metadata": {
+            "title": "LE JUSTICIER",
+            "author": {
+              "name": "COPPÉE, François",
+              "born": 1842,
+              "died": 1908,
+              "country": null,
+              "viaf": "46759181",
+              "wiki": "Q380277"
+            },
+            "year_created": 1869,
+            "source": {
+              "id": "COP_8",
+              "title": "POÈMES DIVERS",
+              "year_published": 1885,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 76,
+          "lines": [
+            "Du marbre qu'on allait tailler pour le tombeau ;",
+            "Ou, quand l'air plus glacé ravivait un flambeau",
+            "Et détournait ainsi sa vague rêverie,",
+            "Il regardait dans l'ombre une tapisserie",
+            "Obscure où se tordaient confus des cavaliers ;",
+            "Ou bien suivait de l'œil l'arête des piliers.",
+            "Il était seul. Parfois une flamme hardie",
+            "Sur les vitraux étroits reflétait l'incendie,",
+            "Et les cris des vassaux en liesse au dehors",
+            "Par instants arrivaient moins lointains et plus forts.",
+            "Rigide sous le froc et pareil aux fantômes,",
+            "Le moine s'était mis à réciter des psaumes",
+            "Souvent interrompus d'un lent miserere,",
+            "Quand soudain il pâlit, et son œil égaré",
+            "S'emplit d'une épouvante effroyable et niaise ;",
+            "Ses maigres doigts crispés aux deux bras de sa chaise,",
+            "Il restait là, dompté, pétrifié, béant :",
+            "Le margrave s'était dressé sur son séant,",
+            "Voilé, blanc, et faisant de grands gestes étranges",
+            "Pour se débarrasser de ses funèbres langes."
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 2,
+          "training_repeats": 7,
+          "metadata": {
+            "title": "LA REINE OMPHALE",
+            "author": {
+              "name": "BANVILLE, Théodore",
+              "born": 1823,
+              "died": 1891,
+              "country": null,
+              "viaf": "19673643",
+              "wiki": "Q312630"
+            },
+            "year_created": 1867,
+            "source": {
+              "id": "BAN_3",
+              "title": "Les Exilés",
+              "year_published": 1899,
+              "publisher": "\n              ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 78,
+          "lines": [
+            "Et sur ton sein aigu, que la blancheur décore,",
+            "Tes cheveux rougissants ont des éclats d'aurore.",
+            "Encor tout jeune enfant par le jour ébloui,",
+            "J'eus pour maître Eumolpos, et je puis, comme lui,",
+            "Célébrer la fierté charmante et le sourire",
+            "D'une déesse blonde, ayant tenu la lyre.",
+            "Mais lorsque je parus sous le regard serein",
+            "Des cieux, portant cet arc et ce glaive d'airain,",
+            "La terre gémissait, nourrice des colosses,",
+            "Sous la dent des brigands et des bêtes féroces.",
+            "Des bandits, embusqués près de chaque buisson,",
+            "Arrêtaient le passant pour en tirer rançon ;",
+            "Dans leur démence avide, ils bravaient les tonnerres",
+            "De Zeus ; tout leur cédait, et les plus sanguinaires,",
+            "Ayant jeté l'effroi dans les murs belliqueux",
+            "Des villes, emmenaient les vierges avec eux.",
+            "Les dieux même oubliaient la justice. La peste",
+            "Soufflait sinistrement son haleine funeste",
+            "Dans les marais par l'eau dormante empoisonnés ;",
+            "Mordant les arbres noirs déjà déracinés,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "Le Palanquin",
+            "author": {
+              "name": "RENAUD, Armand",
+              "born": 1836,
+              "died": 1895,
+              "country": null,
+              "viaf": "32038239",
+              "wiki": "Q677815"
+            },
+            "year_created": 1860,
+            "source": {
+              "id": "REN_2",
+              "title": "Poésies",
+              "year_published": 1896,
+              "publisher": "gallica.bnf.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 11,
+          "lines": [
+            "Dont l'œil est un jais, la lèvre un corail :",
+            "La vierge Chinoise à la jaune épaule,",
+            "Qui courbe en marchant son corps comme un saule,",
+            "Et dont un parfum sort quand on la frôle ;",
+            "La belle au sourcil plus mince qu'un fil,",
+            "Aux obliques yeux, au flûte babil,",
+            "Qui trace des vers d'un pinceau subtil.",
+            "Le porcelainier à sa beauté songe ;",
+            "Et comme la mer sous l'oiseau qui plonge,",
+            "Sans cesse sous lui son rêve s'allonge.",
+            "Il la voit d'abord, dans son jardin frais,",
+            "De l'if tailladé courant au cyprès,",
+            "Aux pêchers fleuris contant des secrets ;",
+            "Puis avec un chat jouant sur sa couche,",
+            "Puis, comme un lézard qui gobe une mouche,",
+            "Se lançant le riz par grain dans la bouche ;",
+            "Puis, à petits coups, savourant du thé",
+            "Dans le kiosque bleu dont le toit voûté",
+            "Se relève en corne à chaque côté.",
+            "Là-bas, sur la tour gigantesque et sainte,"
+          ],
+          "matching_rhyme_pairs": 6
+        }
+      ]
+    },
+    "control_a": {
+      "median": 0,
+      "top": [
+        {
+          "held_out_matches": 10,
+          "held_out_known_glyphs": 10,
+          "training_repeats": 48,
+          "metadata": {
+            "title": "L'ÉPOPÉE PRUSSIENNE",
+            "author": {
+              "name": "DIGUET, Charles",
+              "born": 1836,
+              "died": 1909,
+              "country": null,
+              "viaf": "56640599",
+              "wiki": "Q29121200"
+            },
+            "year_created": 1871,
+            "source": {
+              "id": "DIG_1",
+              "title": "L'ÉPOPÉE PRUSSIENNE",
+              "year_published": 1871,
+              "publisher": "gallica.bnf.fr",
+              "place": "PARIS",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 216,
+          "lines": [
+            "La malade. Messieurs, épargnez notre vie.",
+            "Prenez tout ce qui peut ici vous faire envie,",
+            "Mais grâce pour nous tous. Hier, pendant le combat,",
+            "Ma mère a secouru dans le champ un soldat",
+            "Qui, blessé, sans secours, allait mourir peut-être.",
+            "C'était un Bavarois, il demandait un prêtre.",
+            "— Mensonge ! Puis, d'ailleurs, c'était un Bavarois,",
+            "Répond le Prussien ; vos damnés villageois",
+            "Ne nous font point quartier, ils égorgent les nôtres !",
+            "Allons donc, chien, dehors ! Emmenez-le, vous autres ! »",
+            "La grand'mère attacha ses bras au cou du vieux",
+            "Pour le garder près d'elle. « Voudriez-vous donc mieux",
+            "Qu'on le tuât ici ? reprit le major ivre",
+            "En avalant son vin. Que sert le savoir-vivre ?",
+            "Nous voulions au dehors l'envoyer à trépas,",
+            "Pour que le bruit trop près ne vous offensât pas.",
+            "Vous l'avez donc voulu ! »… S'appuyant sur la table,",
+            "Un soldat, l’œil en feu, sur l'ordre inévitable",
+            "Du chef, vers le vieillard abaissa lentement",
+            "Le canon d'un fusil :… les deux corps lourdement,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 3,
+          "metadata": {
+            "title": "À LOUIS B…",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1835,
+            "source": {
+              "id": "HUG_14",
+              "title": "Les Chants du Crépuscule",
+              "year_published": 1950,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 108,
+          "lines": [
+            "Du clocher toujours droit, du front toujours debout,",
+            "Ce sera l'harmonie immense qui dit tout !",
+            "Tout ! les soupirs du cœur, les élans de la foule ;",
+            "Le cri de ce qui monte et de ce qui s'écroule ;",
+            "Le discours de chaque homme à chaque passion",
+            "L'adieu qu'en s'en allant chante l'illusion ;",
+            "L'espoir éteint ; la barque échouée à la grève ;",
+            "La femme qui regrette et la vierge qui rêve ;",
+            "La vertu qui se fait de ce que le malheur",
+            "A de plus douloureux, hélas ! et de meilleur ;",
+            "L'autel enveloppé d'encens et de fidèles ;",
+            "Les mères retenant les enfants auprès d'elles",
+            "La nuit qui chaque soir fait taire l'univers",
+            "Et ne laisse ici-bas la parole qu'aux mers ;",
+            "Les couchants flamboyants ; les aubes étoilées ;",
+            "Les heures de soleil et de lune mêlées ;",
+            "Et les monts et les flots proclamant à la fois",
+            "Ce grand nom qu'on retrouve au fond de toute voix ;",
+            "Et l'hymne inexpliqué qui, parmi des bruits d'ailes,",
+            "Va de l'aire de l'aigle au nid des hirondelles,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 3,
+          "metadata": {
+            "title": "LE CALENDRIER DES JÉSUITES",
+            "author": {
+              "name": "CHAMFORT, Sébastien-Roch-Nicolas",
+              "born": 1741,
+              "died": 1794,
+              "country": null,
+              "viaf": "31994287",
+              "wiki": "Q347891"
+            },
+            "year_created": 1851,
+            "source": {
+              "id": "CHF_1",
+              "title": "ŒUVRES COMPLÈTES",
+              "year_published": 1825,
+              "publisher": "ÉFÉLÉ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 48,
+          "lines": [
+            "A ce propos, on m’a fait certain conte,",
+            "Mes révérends, qu’il faut que je vous conte :",
+            "De vers Golgonde, où la terre en son sein,",
+            "De ses sablons forme la reine pierre,",
+            "Dont le poli réfléchit la lumière",
+            "En cent façons, était un jeune essain",
+            "D’Ignaciens, qui, dans l’âme indienne,",
+            "Allait, Dieu sait, plantant la foi chrétienne.",
+            "Tous les beaux fils qu’a l’Inde sur son bord,",
+            "Étaient par eux catéchisés d’abord ;",
+            "Les cordeliers qu’ils avaient pour annexe,",
+            "De leur côté baptisaient le beau sexe.",
+            "Tout allait bien ; et leur apostolat",
+            "Fructifiait, moyennant ce partage :",
+            "Si que de Dieu le nouvel héritage",
+            "Allait croissant avec beaucoup d’éclat.",
+            "Là, le démon, qu’en figure de bronze,",
+            "Fait adorer l’ignorance du bonze,",
+            "Grâces aux fils d’Ignace et de François,",
+            "Allait perdant tous les jours de ses droits."
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 2,
+          "metadata": {
+            "title": "ENNOÏA",
+            "author": {
+              "name": "LORRAIN, Jean",
+              "born": 1855,
+              "died": 1906,
+              "country": null,
+              "viaf": "31999544",
+              "wiki": "Q127984"
+            },
+            "year_created": 1882,
+            "source": {
+              "id": "LOR_1",
+              "title": "LE SANG DES DIEUX",
+              "year_published": 1920,
+              "publisher": "archive.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 124,
+          "lines": [
+            "« Et me prit par la main. »",
+            "— « C'est moi ; je l'ai trouvée",
+            "« Buvant avec la lie et l'écume des ports,",
+            "« Et l'ai prise avec moi, dit l'homme. Depuis lors",
+            "« Elle me suit, pauvre être arraché de l'abîme.",
+            "« Tour à tour adultère, innocente et victime,",
+            "« Elle fut Ennoïa, Barbelo, Prounikos.",
+            "« Elle est de tous les temps ; l'ancien dieu grec Éros,",
+            "« L'Astarté de Sidon, parfois la chasse encore.",
+            "« Hélène au temps de Troie, Homère et Stésichore",
+            "« Ont maudit sa mémoire et le héros païen",
+            "« L'avait pour concubine… A Rome un plébéien.",
+            "« Qui l'aimait, l'égorgea vivante, échevelée ;",
+            "« Et les rois sous Tarquin l'ont prise et violée",
+            "« Dans le corps de Lucrèce… Elle fut Dalila",
+            "« Qui coupait les cheveux de Samson… Attila",
+            "« Fut par elle égorgé dans la chambre de noces.",
+            "« Sous les tentes de cuir, où veillent les molosses,",
+            "« Son ombre avec Judith errait dans Israël",
+            "« Et bien des cous tranchés ont sur son bras cruel"
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "UNE VIEILLE LUNE",
+            "author": {
+              "name": "BANVILLE, Théodore",
+              "born": 1823,
+              "died": 1891,
+              "country": null,
+              "viaf": "19673643",
+              "wiki": "Q312630"
+            },
+            "year_created": 1857,
+            "source": {
+              "id": "BAN_2",
+              "title": "Odes funambulesques",
+              "year_published": 1859,
+              "publisher": "\n              ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 244,
+          "lines": [
+            "La fée azur, tenant le diable par les cornes,",
+            "Y court dans son char d'or attelé de licornes ;",
+            "L'ange y dévore en scène un cervelas ; des feux",
+            "De Bengale, des feux charmants, roses et bleus,",
+            "Embrasent de rayons cette aimable folie,",
+            "Et l'on y voit passer Rosalinde et Célie !",
+            "Eh bien ! Donc, à vos rangs, guignols et bilboquets !",
+            "Ouvrons la grande porte ! Allumons les quinquets !",
+            "Mets ton collier de strass, reine de Trébizonde !",
+            "Entrez, entrez, messieurs ! Entrez ! Suivez le monde !",
+            "Hurrah, la grosse caisse, en avant ! Patapoum !",
+            "Zizi, boumboum ! Zizi, boumboum ! Zizi, boumboum !",
+            "Venez voir colombine et le génie, ou l'hydre",
+            "en mal d'enfant ! orgeat, de la bière, du cidre !",
+            "Eh bien ! Donc, à vos rangs, guignols et bilboquets !",
+            "Ouvrons la grande porte ! Allumons les quinquets !",
+            "Mets ton collier de strass, reine de Trébizonde !",
+            "Entrez, entrez, messieurs ! Entrez ! Suivez le monde !",
+            "Hurrah, la grosse caisse, en avant ! Patapoum !",
+            "Zizi, boumboum ! Zizi, boumboum ! Zizi, boumboum !"
+          ],
+          "matching_rhyme_pairs": 5
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "[no title]",
+            "author": {
+              "name": "VERLAINE, Paul",
+              "born": 1844,
+              "died": 1896,
+              "country": null,
+              "viaf": "4937684",
+              "wiki": "Q755"
+            },
+            "year_created": 1866,
+            "source": {
+              "id": "VER_1",
+              "title": "POÈMES SATURNIENS",
+              "year_published": 1902,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 20,
+          "lines": [
+            "— Et sous tes cieux dorés et clairs, Hellas antique,",
+            "De Spartè la sévère à la rieuse Attique,",
+            "Les Aèdes, Orpheus, Alkaïos, étaient",
+            "Encore des héros altiers, et combattaient.",
+            "Homéros, s’il n’a pas, lui, manié le glaive,",
+            "Fait retentir, clameur immense qui s’élève,",
+            "Vos échos jamais las, vastes postérités,",
+            "D’Hektôr, et d’Odysseus, et d’Akhilleus chantés.",
+            "Les héros à leur tour, après les luttes vastes,",
+            "Pieux, sacrifiaient aux neuf Déesses chastes,",
+            "Et non moins que de l’art d’Arès furent épris",
+            "De l’Art dont une Palme immortelle est le prix,",
+            "Akhilleus entre tous ! Et le Laërtiade",
+            "Dompta, parole d’or qui charme et persuade,",
+            "Les esprits et les cœurs et les âmes toujours,",
+            "Ainsi qu’Orpheus domptait les tigres et les ours.",
+            "— Plus tard, vers des climats plus rudes, en des ères",
+            "Barbares, chez les Francs tumultueux, nos pères,",
+            "Est-ce que le Trouvère héroïque n’eut pas",
+            "Comme le Preux sa part auguste des combats ?"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "CHANSONS ALLEMANDES",
+            "author": {
+              "name": "MÉNARD, Louis",
+              "born": 1822,
+              "died": 1901,
+              "country": null,
+              "viaf": "73857284",
+              "wiki": "Q1399335"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "MND_1",
+              "title": "Poëmes",
+              "year_published": 1863,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 12,
+          "lines": [
+            "Petite Christel, tu sais que je t'aime,",
+            "Dit le jeune roi : prends mon diadème,",
+            "Sois ma reine, et plus de pleurs entre nous.",
+            "— Hélas ! dit Christel, dont le front se penche,",
+            "Ma couronne blanche,",
+            "Me la rendrez-vous ?",
+            "Verte est la bruyère où Lise la belle",
+            "Regarde en souriant son bien-aimé près d'elle ;",
+            "Son petit enfant l'embrasse et la suit.",
+            "Mais la terre est si froide à l'heure de minuit !",
+            "La mort pâle vient : Lise, blonde et rose,",
+            "Dans le cercueil étroit, les mains jointes, repose ;",
+            "Son époux en deuil pleure et la conduit.",
+            "Mais la terre est si froide à l'heure de minuit !",
+            "Pâle, il la conduit au froid cimetière.",
+            "Là des prêtres en noir disent une prière,",
+            "La terre la couvre ; on s'en va sans bruit.",
+            "Mais la terre est si froide à l'heure de minuit !",
+            "Elle entend de loin son enfant qui pleure :",
+            "Elle demande à Dieu de lui prêter une heure"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 5427,
+          "lines": [
+            "Hommes, l'ange a parlé d'une façon sévère ;",
+            "L'homme est l'être sacré que la terre révère ;",
+            "Mais l'arbre est quelque chose et la bête est quelqu'un ;",
+            "La pierre et son silence, et l'herbe et son parfum ;",
+            "Vivent ; l'homme, rayon, doit plaindre la poussière ;",
+            "L'être est une famille où l'homme est le grand frère",
+            "Et lui, l'âme, d'en haut, il doit, dans leurs combats,",
+            "Verser tout son azur sur les âmes d'en bas ;",
+            "L'homme, malgré sa haine et malgré sa démence,",
+            "Est le commencement de la lumière immense.",
+            "L'égalité dans l'ombre ébauche l'unité ;",
+            "L'unité, c'est le but de la route clarté.",
+            "Âme ! être, c'est aimer.",
+            "Il est.",
+            "C'est l'être extrême.",
+            "Dieu, c'est le jour sans borne et sans fin qui dit : j'aime.",
+            "Lui, l'incommensurable, il n'a point de compas ;",
+            "Il ne se venge pas, il ne pardonne pas ;",
+            "Son baiser éternel ignore la morsure ;",
+            "Et quand on dit : justice, on suppose mesure."
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 4144,
+          "lines": [
+            "A, quand il vient broyer le faux, l'abject, l'horrible,",
+            "Des apparitions de crinière terrible :",
+            "Sa promesse menace ; et pour tout ce qui doit",
+            "Tomber, mourir, finir dans le jour qui s'accroît,",
+            "Faux dieux, faux prêtres, mage impur, juge vendable,",
+            "Son rire est le rictus de l'aube formidable.",
+            "Depuis Adam, depuis Noé, de temps en temps,",
+            "Le progrès, qui poursuit ses vaincus haletants,",
+            "Qui veut qu'on soit, qu'on marche et qu'on creuse et qu'on taille,",
+            "Pousse ses légions d'azur dans la bataille,",
+            "Ses penseurs constellés, éthérés, spacieux,",
+            "Tous ses olympiens vêtus d'un pan des cieux ;",
+            "Euler le sidéral ; le splendide Épicure,",
+            "Et, comme les chouans dans la Vendée obscure,",
+            "Les hommes du passé, lourds, troublés, nébuleux,",
+            "Disent en les voyant : fuyons ! voici les bleus !",
+            "Et ces hommes divins, et ces hommes solaires",
+            "Font marcher leurs bienfaits aux pas de leurs colères.",
+            "Le bien saisit le mal et l'écrase à son tour.",
+            "Accepte l'incendie invincible du jour,"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE PETIT CHIEN ",
+            "author": {
+              "name": "LA FONTAINE, Jean",
+              "born": 1621,
+              "died": 1695,
+              "country": null,
+              "viaf": "31998552",
+              "wiki": "Q49496"
+            },
+            "year_created": [
+              1668,
+              1694
+            ],
+            "source": {
+              "id": "LFT_2",
+              "title": "CONTES ET NOUVELLES",
+              "year_published": 1863,
+              "publisher": "gallica.bnf.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 160,
+          "lines": [
+            "De ces murs, en durée égaux aux bâtiments",
+            "Dont Memphis voit le Nil laver les fondements.",
+            "La Parque est inconnue à toutes mes pareilles :",
+            "Nous opérons mille merveilles :",
+            "Malheureuses pourtant de ne pouvoir mourir,",
+            "Car nous sommes d’ailleurs capables de souffrir",
+            "Toute l’infirmité de la nature humaine.",
+            "Nous devenons serpents un jour de la semaine.",
+            "Vous souvient-il qu’en ce lieu-ci,Vous souvient-il qu’en ce lieu-ci,",
+            "Vous en tirâtes un de peine ?",
+            "C’étoit moi, qu’un manant s’en alloit assommer ;",
+            "Vous me donnâtes assistance :",
+            "Atis, je veux, pour récompense,",
+            "Vous procurer la jouissance",
+            "De celle qui vous fait aimer.",
+            "Allons-nous-en la voir : je vous donne assurance",
+            "Qu’avant qu’il soit deux jours de temps,",
+            "Vous gagnerez, par vos présents,",
+            "Argie et tous ses surveillants.",
+            "Dépensez, dissipez, donnez à tout le monde,"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 2,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "BROCÉLIANDE",
+            "author": {
+              "name": "LORRAIN, Jean",
+              "born": 1855,
+              "died": 1906,
+              "country": null,
+              "viaf": "31999544",
+              "wiki": "Q127984"
+            },
+            "year_created": 1883,
+            "source": {
+              "id": "LOR_2",
+              "title": "LA FORÊT BLEUE",
+              "year_published": 1883,
+              "publisher": "ALPHONSE LEMERRE, ÉDITEUR",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 262,
+          "lines": [
+            "Puis rien, rien que le bruit des deux pieds sur la mousse",
+            "Retombant en mesure, et de l'herbe qui pousse",
+            "Rapide, épaisse et noire, humide et froid linceul",
+            "De la dame endormie au pied du chêne aïeul.",
+            "La lune entre des pins était alors cachée.",
+            "Myrdhinn alors fit trêve et, la tête penchée,",
+            "Ayant neuf fois tourné sur lui-même, écouta,",
+            "Et dans la forêt brune un fou rire éclata,",
+            "Un rire jeune et frais, suivi d'un grand silence.",
+            "Effilant les lys bleus en pâles fers de lance,",
+            "La lune à ce moment surgit entre les pins",
+            "Et la clairière obscure et le creux des ravins",
+            "Apparurent, peuplés de blanches silhouettes",
+            "Et Myrdhinn murmura « C'est quelque cri de chouettes »",
+            "Et, comme un clair défi, le rire étrange et frais",
+            "Éclata de nouveau, mais cette fois, plus près,",
+            "« C'est quelqu'esprit des bois qui dans l'ombre erre et rôde, »",
+            "Dit le mage, et cherchant à son doigt l'émeraude",
+            "Qui le rend invisible et chasse les esprits,",
+            "Myrdhinn, vieux loup royal au piège enfin surpris,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 2,
+          "held_out_known_glyphs": 2,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "PHILOSOPHIE DES SACRES",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1872,
+            "source": {
+              "id": "HUG_9",
+              "title": "L'année terrible",
+              "year_published": 1985,
+              "publisher": "abu.cnam.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 10,
+          "lines": [
+            "Et sans lui nous serions plus à notre aise aussi.",
+            "S'il a mal digéré, le ciel est obscurci ;",
+            "Son moindre borborygme est une âpre secousse ;",
+            "On chancelle s'il crache, on s'écroule s'il tousse ;",
+            "Son ignorance fait sur la terre un brouillard.",
+            "Pourquoi ne pas laisser tranquille ce vieillard ?",
+            "S'il n'avait ni soldats, ni ducs, ni connétables,",
+            "Nous le recevrions volontiers à nos tables ;",
+            "Nos verres, sous le pampre, au soleil, en plein vent,",
+            "Choqueraient le tien, sire, et tu serais vivant.",
+            "Non, l'on t'empaille idole, et l'on te pétrifie",
+            "Sous un lourd casque à pointe, et, comme on se défie",
+            "Du roi d'en haut jaloux des rois d'en bas, on met,",
+            "Sire, un paratonnerre en cuivre à ton sommet ;",
+            "Et ton peuple est si fier qu'il t'adore ; on t'affuble",
+            "D'un manteau comme on passe au pape une chasuble,",
+            "Et te voilà tyran, et nous t'avons sur nous,",
+            "Le goût de l'homme étant de se mettre à genoux.",
+            "Tu portes désormais l'Etna comme Encelade,",
+            "Et comme Atlas le monde. O maître, sois malade,"
+          ],
+          "matching_rhyme_pairs": 9
+        }
+      ],
+      "control_rank": 1
+    },
+    "control_b": {
+      "median": 0,
+      "top": [
+        {
+          "held_out_matches": 14,
+          "held_out_known_glyphs": 14,
+          "training_repeats": 50,
+          "metadata": {
+            "title": "CHANT SECOND",
+            "author": {
+              "name": "DELILLE, Jacques",
+              "born": 1738,
+              "died": 1813,
+              "country": null,
+              "viaf": "59081234",
+              "wiki": "Q981922"
+            },
+            "year_created": 1782,
+            "source": {
+              "id": "DEL_1",
+              "title": "Les Jardins",
+              "year_published": 1782,
+              "publisher": "\n              ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 170,
+          "lines": [
+            "Qu’est devenu l’ombrage où, si belle et si tendre,",
+            "À son amant surpris et charmé de l’entendre",
+            "La Valière apprenait le secret de son cœur,",
+            "Et sans se croire aimée avouait son vainqueur ?",
+            "Tout périt, tout succombe ; au bruit de ce ravage",
+            "Voyez-vous point s’enfuir les hôtes du bocage ?",
+            "Tout ce peuple d’oiseaux fiers d’habiter ces bois,",
+            "Qui chantaient leurs amours dans l’asile des rois,",
+            "S’exilent à regret de leurs berceaux antiques.",
+            "Ces dieux, dont le ciseau peupla ces verts portiques,",
+            "D’un voile de verdure autrefois habillés,",
+            "Tous honteux aujourd’hui de se voir dépouillés,",
+            "Pleurent leur doux ombrage ; et, redoutant la vue,",
+            "Vénus même une fois s’étonna d’être nue.",
+            "Croissez, hâtez votre ombre, et repeuplez ces champs,",
+            "Vous, jeunes arbrisseaux ; et vous, arbres mourants,",
+            "Consolez-vous. Témoins de la faiblesse humaine,",
+            "Vous avez vu périr et Corneille et Turenne :",
+            "Vous comptez cent printemps, hélas ! et nos beaux jours",
+            "S’envolent les premiers, s’envolent pour toujours !"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 4,
+          "held_out_known_glyphs": 8,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "HYMNE",
+            "author": {
+              "name": "BRIZEUX, Auguste",
+              "born": 1803,
+              "died": 1858,
+              "country": null,
+              "viaf": "39374424",
+              "wiki": "Q251037"
+            },
+            "year_created": 1831,
+            "source": {
+              "id": "BRI_1",
+              "title": "Marie",
+              "year_published": 1910,
+              "publisher": "FRANTEXT",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 32,
+          "lines": [
+            "Car la liberté porte un cœur religieux,",
+            "Et dans son temple immense elle admet tous les dieux.",
+            "Statuaire, à ton marbre ! Et quand il prend la lyre,",
+            "Le poète au beau front, écoutez son délire !",
+            "Au travail ! Au travail ! Qu'on entende partout",
+            "Le bruit saint du travail et d'un peuple debout !",
+            "Que partout on entende et la scie et la lime,",
+            "La voix du travailleur qui chante et qui s'anime !",
+            "Que la fournaise flambe, et que les lourds marteaux,",
+            "Nuit et jour et sans fin, tourmentent les métaux !",
+            "Rien n'est harmonieux comme l'acier qui vibre",
+            "Et le cri de l'outil aux mains d'un homme libre ;",
+            "Au fond d'un atelier rien n'est plus noble à voir",
+            "Qu'un front tout en sueur, un visage tout noir,",
+            "Un sein large et velu que la poussière souille",
+            "Et deux robustes bras tout recouverts de houille !",
+            "Au travail ! Au travail ! à l'œuvre ! Aux ateliers !",
+            "Et vous, de la pensée habiles ouvriers,",
+            "À l'œuvre ! Travaillez tous, dans votre domaine,",
+            "La matière divine et la matière humaine !"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 7,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "CHAPITRE XXI",
+            "author": {
+              "name": "CORNEILLE, Pierre",
+              "born": 1606,
+              "died": 1684,
+              "country": null,
+              "viaf": "41838293",
+              "wiki": "Q747"
+            },
+            "year_created": 1656,
+            "source": {
+              "id": "COR_1",
+              "title": "Imitation De Jésus-Christ",
+              "year_published": 1862,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 6,
+          "lines": [
+            "Plus qu'au plus long bonheur de la pleine santé,",
+            "Plus qu'aux plus vifs attraits dont charme la beauté,",
+            "Plus qu'au plus noble éclat de l'honneur le plus rare,",
+            "Plus qu'en tout le brillant dont la gloire se pare,",
+            "Plus qu'en toute puissance, et plus qu'au plus haut rang",
+            "Où puissent élever les charges et le sang,",
+            "Plus qu'en toute science, et plus qu'en toute adresse,",
+            "Plus que dans tous les arts, plus qu'en toute richesse,",
+            "Plus qu'en toute la joie et les ravissements",
+            "Que puissent prodiguer de pleins contentements,",
+            "Plus qu'en toute louange et toute renommée,",
+            "Qu'en toute leur illustre et pompeuse fumée,",
+            "Qu'en toutes les douceurs des consolations",
+            "Qui soulagent un cœur dans ses afflictions.",
+            "Seigneur, puisqu'en toi seul ce vrai repos habite,",
+            "Fais-le-moi prendre en toi par-dessus tout mérite,",
+            "Par-dessus quoi que fasse espérer de plaisir",
+            "La plus douce promesse ou le plus cher desir,",
+            "Par-dessus tous les dons que ta main libérale",
+            "Pour enrichir une âme abondamment étale,"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 7,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "RELIGIONS ET RELIGION",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1880,
+            "source": {
+              "id": "HUG_21",
+              "title": "RELIGIONS ET RELIGION",
+              "year_published": 1985,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 972,
+          "lines": [
+            "Et des quatre chevaux d'Apollon hennissant",
+            "De joie et de fureur vers la nuit qui descend ;",
+            "Au lieu de ces palais de nuage et de flammes",
+            "Où flottent, transparents, des dieux hommes et femmes,",
+            "Où, les foudres au poing, rôdent tous ces fléaux",
+            "Que l'homme appelle Allah, Sabaoth, Fô, Théos ;",
+            "Au lieu de l'éléphant pontifical qui groupe",
+            "sur sa tête les cieux et l'enfer sur sa croupe ;",
+            "Au lieu de cette mer du désert ténébreux",
+            "Qui laisse fuir Moïse et passer les Hébreux",
+            "Entre ses flots ainsi qu'entre deux murs de verre ;",
+            "Au lieu de cette lune étrange du Calvaire,",
+            "Toute rouge du sang que Jésus a sué ;",
+            "Au lieu du faux soleil qu'arrête Josué,",
+            "Et de l'eau sur laquelle un Christ étoile marche,",
+            "Montrez aux bonzes noirs, gardant le temple et l'arche,",
+            "Quoi ? la Réalité, ce prodige inouï,",
+            "La lumière, ce vaste aspect épanoui,",
+            "La mort créant la vie, et transformant la tombe",
+            "En crèche où fait son nid l'âme, cette colombe,"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 6,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "Cadaver",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_2",
+              "title": "LES CONTEMPLATIONS",
+              "year_published": 1950,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 4,
+          "lines": [
+            "Éperdus, sanglotaient dans le deuil qui les navre,",
+            "Avez-vous regardé sourire le cadavre ?",
+            "Tout à l'heure il râlait, se tordait, étouffait ;",
+            "Maintenant il rayonne. Abîme ! qui donc fait",
+            "Cette lueur qu'a l'homme en entrant dans les ombres ?",
+            "Qu'est-ce que le sépulcre ? et d'où vient, penseurs sombres,",
+            "Cette sérénité formidable des morts ?",
+            "C'est que le secret s'ouvre et que l'être est dehors ;",
+            "C'est que l'âme — qui voit, puis brille, puis flamboie, —",
+            "Rit, et que le corps même a sa terrible joie.",
+            "La chair se dit : — Je vais être terre, et germer,",
+            "Et fleurir comme sève, et, comme fleur, aimer !",
+            "Je vais me rajeunir dans la jeunesse énorme",
+            "Du buisson, de l'eau vive, et du chêne, et de l'orme,",
+            "Et me répandre aux lacs, aux flots, aux monts, aux prés,",
+            "Aux rochers, aux splendeurs des grands couchants pourprés,",
+            "Aux ravins, aux halliers, aux brises de la nue,",
+            "Aux murmures profonds de la vie inconnue !",
+            "Je vais être oiseau, vent, cri des eaux, bruit des cieux,",
+            "Et palpitation du tout prodigieux ! —"
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 6,
+          "metadata": {
+            "title": "NOVISSIMA VERBA",
+            "author": {
+              "name": "LAMARTINE, Alphonse",
+              "born": 1790,
+              "died": 1869,
+              "country": null,
+              "viaf": "95150108",
+              "wiki": "Q188697"
+            },
+            "year_created": 1830,
+            "source": {
+              "id": "LAM_7",
+              "title": "HARMONIES POÉTIQUES ET RELIGIEUSES",
+              "year_published": 1838,
+              "publisher": "archive.org",
+              "place": "BRUXELLES",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 546,
+          "lines": [
+            "Par l'aurore attiédis les purs souffles des airs",
+            "En vagues de parfum montaient du lit des mers,",
+            "Et jusqu'à ces hauteurs apportaient par bouffées",
+            "Des flots sur les rochers les clameurs étouffées.",
+            "Des chants confus d'oiseaux, et des roucoulements,",
+            "Des cliquetis d'insecte ou des bourdonnements,",
+            "Mille bruits dont partout la solitude est pleine.",
+            "Que l'oreille retrouve et perd à chaque haleine,",
+            "Témoignages de vie et de félicité.",
+            "Qui disaient : Tout est vie, amour et volupté !",
+            "Et je n'entendais rien que ma voix et la sienne,",
+            "La sienne, écho vivant qui renvoyait la mienne ;",
+            "Et ces deux voix d'accord, vibrant à l'unisson.",
+            "Se confondaient en une et ne formaient qu'un son !",
+            "Et nos yeux descendaient d'étages en étages.",
+            "Des rochers aux forêts, des forêts aux rivages,",
+            "Du rivage à la mer, dont l'écume d'abord",
+            "D'une frange ondoyante y dessinait le bord,",
+            "Puis, étendant sans fin son bleu semé de voiles,",
+            "Semblait un second ciel tout blanchissant d'étoiles ;"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 8,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 3250,
+          "lines": [
+            "La vie est l'avenue effrayante des sphinx.",
+            "L'orgueil et-la science, yeux de paon, yeux de lynx,",
+            "Aboutissent au même avortement ; et l'homme.",
+            "Tremble, et sent des démons dans tous les dieux qu'il nomme.",
+            "Prométhée a voulu sortir de cette nuit,",
+            "Éclairer l'homme au fond du mystère introduit ;",
+            "Labourer, enseigner, civiliser, et faire",
+            "Du globe une vivante et radieuse sphère ;",
+            "Tirer du roc sauvage et des halliers épais",
+            "Les éblouissements de l'ordre et de la paix,",
+            "Défricher la forêt monstrueuse de l'être,",
+            "Et faire vivre ceux que le destin fait naître ;",
+            "Il a voulu sacrer la terre, ouvrir les yeux,",
+            "Mettre le pied de l'homme à l'échelle des cieux,",
+            "Soumettre la nature et que l'homme la mène,",
+            "Diminuer les dieux de la croissance humaine,",
+            "Couvrir les cœurs d'un pan de l'azur étoilé,",
+            "Faire du ver rampant jaillir l'esprit ailé,",
+            "Tendre une chaîne d'or entre l'arbre et la ville,",
+            "Au Tartare à jamais plonger la haine vile,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 7,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "Zim-Zizimi",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1859,
+            "source": {
+              "id": "HUG_3",
+              "title": "LA LÉGENDE DES SIÈCLES",
+              "year_published": 1877,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 208,
+          "lines": [
+            "Et sa coupole, sœur du ciel, splendide et ronde ;",
+            "Le pâtre y vient choisir des pierres pour sa fronde ;",
+            "Celui qui, le soir, passe en ce lugubre champ",
+            "Entend le bruit que fait le chacal en mâchant ;",
+            "L'ombre en ce lieu s'amasse et la nuit est là toute ;",
+            "Le voyageur, tâtant de son bâton la voûte,",
+            "Crie en vain : — Est-ce ici qu'était le dieu Bélus ?",
+            "Le sépulcre est si vieux qu'il ne s'en souvient plus.",
+            "Aménophis, Ephrée et Cherbron sont funèbres ;",
+            "Rhamsès est devenu tout noir dans les ténèbres ;",
+            "Les satrapes s'en vont dans l'ombre, ils s'en vont tous.",
+            "L'ombre n'a pas besoin de clefs ni de verrous,",
+            "L'ombre est forte. La mort est la grande geôlière ;",
+            "Elle manie un dieu d'une main familière,",
+            "Et l'enferme ; les rois sont ses noirs prisonniers ;",
+            "Elle tient les premiers, elle tient les derniers ;",
+            "Dans une gaine étroite elle a roidi leurs membres ;",
+            "Elle les a couchés dans de lugubres chambres",
+            "Entre des murs bâtis de cailloux et de chaux ;",
+            "Et, pour qu'ils restent seuls dans ces blêmes cachots,"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 6,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "IV",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1853,
+            "source": {
+              "id": "HUG_17",
+              "title": "CHÂTIMENTS",
+              "year_published": 1967,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 27,
+          "lines": [
+            "On le jette au ruisseau, dût-on salir l'égout !",
+            "— Paix, disent cent crétins ! c'est fini. Chose faite.",
+            "Le Trois-pour-cent est Dieu. Mandrin est son prophète.",
+            "Il règne. Nous avons voté ! Vox populi !",
+            "Oui, je comprends, l'opprobre est un fait accompli.",
+            "Mais qui donc a voté ? Mais qui donc tenait l'urne ?",
+            "Mais qui donc a vu clair dans ce scrutin nocturne ?",
+            "Où donc était la loi dans ce tour effronté ?",
+            "Où donc la nation ? où donc la liberté ?",
+            "Ils ont voté !",
+            "Troupeau que la peur mène paître",
+            "Entre le sacristain et le garde-champêtre,",
+            "Vous qui, pleins de terreur, voyez, pour vous manger,",
+            "Pour manger vos maisons, vos bois, votre verger,",
+            "Vos meules de luzerne et vos pommes à cidre,",
+            "S'ouvrir tous les matins les mâchoires d'une hydre ;",
+            "Braves gens qui croyez en vos foins, et mettez",
+            "De la religion dans vos propriétés ;",
+            "Ames que l'argent touche et que l'or fait dévotes ;",
+            "Maires narquois, traînant vos paysans aux votes ;"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 6,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "PHYLLIS",
+            "author": {
+              "name": "BANVILLE, Théodore",
+              "born": 1823,
+              "died": 1891,
+              "country": null,
+              "viaf": "19673643",
+              "wiki": "Q312630"
+            },
+            "year_created": 1842,
+            "source": {
+              "id": "BAN_1",
+              "title": "Les Cariatides",
+              "year_published": 1891,
+              "publisher": "\n              ",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 264,
+          "lines": [
+            "Fermez l'arène, enfants. Sur l'azur de ses voiles",
+            "Jetant de chastes lys et des milliers d'étoiles,",
+            "Voici la douce nuit qui vient, et sans effort",
+            "Sous le baiser du soir la nature s'endort.",
+            "La nature pâmée est plus jeune et plus belle",
+            "Que la vénus de marbre et la nymphe d'Apelle :",
+            "À toi donc, ô Daphnis ! La victoire et le prix",
+            "Du combat que tous deux vous avez entrepris.",
+            "Car si belle que soit une anadyomène",
+            "Sortie en marbre blanc des mains de Cléomène,",
+            "Mieux vaut la chaste enfant dont l'œil sourit au jour,",
+            "Dont le sein est de chair, et palpite d'amour !",
+            "Fermez l'arène, enfants. Sur l'azur de ses voiles",
+            "Jetant de chastes lys et des milliers d'étoiles,",
+            "Voici la douce nuit qui vient, et sans effort",
+            "Sous le baiser du soir la nature s'endort.",
+            "La nature pâmée est plus jeune et plus belle",
+            "Que la vénus de marbre et la nymphe d'Apelle :",
+            "À toi donc, ô Daphnis ! La victoire et le prix",
+            "Du combat que tous deux vous avez entrepris."
+          ],
+          "matching_rhyme_pairs": 7
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "FÉVRIER",
+            "author": {
+              "name": "ROUCHER, Jean-Antoine",
+              "born": 1745,
+              "died": 1794,
+              "country": null,
+              "viaf": "14779611",
+              "wiki": "Q2715980"
+            },
+            "year_created": 1779,
+            "source": {
+              "id": "ROU_1",
+              "title": "Les Mois",
+              "year_published": 1825,
+              "publisher": "wikisource.org",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 276,
+          "lines": [
+            "Et pour toi dans les cieux un beau jour se déploie.",
+            "AGITÉE à la fois et de crainte et de joie,",
+            "Zénis prend des hameaux les atours innocens,",
+            "Inutile parure à ses appas naissans ;",
+            "Et quittant, l’œil en pleurs, la maison paternelle,",
+            "S’avance vers le temple en pompe solemnelle.",
+            "Le myrthe orne son front, ce front plein de candeur,",
+            "Qui n’a point à rougir aux yeux de la pudeur.",
+            "Sa mère à ses côtés pleure et sourit ensemble ;",
+            "Et les jeunes bergers, que la fête rassemble,",
+            "Doucement attendris à ce tableau touchant,",
+            "Soupirent à leur tour et suspendent leur chant.",
+            "Sous les portes du temple, où la foule se presse,",
+            "Où l’amant a déjà devancé sa maîtresse,",
+            "Paroît Zénis ; son cœur, plein d’un trouble secret,",
+            "À la virginité donne un dernier regret :",
+            "Alors de nouveaux pleurs ajoutent à ses charmes,",
+            "Et ses tendres parens se plaisent à ces larmes.",
+            "CEPENDANT à l’autel, de flambeaux éclairé,",
+            "Monte, en habit de lin, le ministre sacré ;"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LIVRE DEUXIÈME",
+            "author": {
+              "name": "LAPRADE, Victor",
+              "born": 1812,
+              "died": 1883,
+              "country": null,
+              "viaf": "51790769",
+              "wiki": "Q1393498"
+            },
+            "year_created": 1841,
+            "source": {
+              "id": "LAP_3",
+              "title": "PSYCHÉ",
+              "year_published": 1878,
+              "publisher": "wikisource.org",
+              "place": "PARIS",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 660,
+          "lines": [
+            "Laisse-moi jusqu’au bout suivre ma destinée,",
+            "Et le dieu qui m’appelle et la loi d’hyménée. »",
+            "« Quel est ce dieu plus grand et cet autel plus beau,",
+            "Plus entouré de peuple, et ce culte nouveau",
+            "Devant qui pâlira l’or de nos tabernacles ?",
+            "Femme, dis-nous son nom et ses sages oracles !…",
+            "Tremble ! ton cœur entend la sombre voix du mal ;",
+            "Le dieu que nous servons est un dieu sans rival ;",
+            "Quand l’âme ose chercher, tout penser est un piège,",
+            "Et la mort punirait ta fuite sacrilège. »",
+            "« D’un époux merveilleux l’image flotte en moi,",
+            "Comme un souvenir tendre, un espoir plein d’émoi ;",
+            "De quel nom l’univers le salue et l’adore,",
+            "Quel pays voit surgir son temple, je l’ignore ;",
+            "Mais je l’aime, et, souvent, un songe à mon côté",
+            "Me le montre ; il est dieu, j’en crois à sa beauté ! »",
+            "« Non, tu nous resteras ! L’autel garde sa proie ;",
+            "Ceux qui veulent nous fuir, notre dieu les foudroie.",
+            "Que cet époux, ton dieu, si c’est un immortel,",
+            "Ose ici t’arracher, esclave, à notre autel."
+          ],
+          "matching_rhyme_pairs": 9
+        }
+      ],
+      "control_rank": 1
+    },
+    "control_c": {
+      "median": 0,
+      "top": [
+        {
+          "held_out_matches": 12,
+          "held_out_known_glyphs": 12,
+          "training_repeats": 59,
+          "metadata": {
+            "title": "A Madame ***",
+            "author": {
+              "name": "ARVERS, Félix",
+              "born": 1806,
+              "died": 1850,
+              "country": null,
+              "viaf": "46785715",
+              "wiki": "Q2444307"
+            },
+            "year_created": 1833,
+            "source": {
+              "id": "ARV_1",
+              "title": "POÉSIES",
+              "year_published": 1900,
+              "publisher": "poesies.net",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 10,
+          "lines": [
+            "Et que là, comme ici, quelque ennui voyageur",
+            "Se cramponne à votre âme, inflexible et rongeur :",
+            "Car bien souvent, un mot, un geste involontaire.",
+            "Des maux que vous souffrez a trahi le mystère,",
+            "Et j'ai vu sous ces pleurs et cet abattement",
+            "La blessure d'un cœur qui saigne longuement.",
+            "Vous avez épuisé tout ce que la nature",
+            "A permis de bonheur à l'humble créature,",
+            "Et votre pauvre cœur, lentement consumé,",
+            "S'est fait vieux en un jour, pour avoir trop aimé :",
+            "Vous seule, n'est-ce pas, vous êtes demeurée",
+            "Fidèle à cette amour que deux avaient jurée.",
+            "Et seule, jusqu'au bout, avez pieusement",
+            "Accompli votre part de ce double serment.",
+            "Consolez-vous encor ; car vous avez. Madame,",
+            "Achevé saintement votre rôle de femme ;",
+            "Vous avez ici-bas rempli la mission",
+            "Faite à l'être créé par la création.",
+            "Aimer, et puis souffrir, voilà toute la vie :",
+            "Dieu vous donna long-temps des jours dignes d'envie"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 4,
+          "held_out_known_glyphs": 7,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 5315,
+          "lines": [
+            "C'était une lumière avec deux ailes blanches ;",
+            "Et qui m'avait semblé, lorsque je l'aperçus,",
+            "Obscure, tant le ciel rayonnait au-dessus.",
+            "Cette clarté disait :",
+            "— Pas de droite et de gauche ;",
+            "Pas de haut ni de bas ; pas de glaive qui fauche ;",
+            "Pas de trône jetant dans l'ombre un vague éclair ;",
+            "Pas de lendemain, pas d'aujourd'hui, pas d'hier ;",
+            "Pas d'heure frissonnant au — vol du temps rapace ;",
+            "Point de temps ; point d'ici, point de là ; point d'espace ;",
+            "Pas d'aube et pas de soir ; pas de tiare ayant",
+            "L'astre pour escarboucle à son faîte effrayant ;",
+            "Pas de balance ; pas de sceptre, pas de globe ;",
+            "Pas de Satan caché dans les plis de la robe ;",
+            "Pas de robe ; pas d'âme à la main ; pas de mains ;",
+            "Et vengeance, pardon, justice, mots humains.",
+            "Qui que tu sois, écoute : il est.",
+            "Qu'est-il ? Renonce !",
+            "L'ombre est la question, le monde est la réponse.",
+            "Il est. C'est le vivant, le vaste épanoui !"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 4,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE BOSSU BITOR",
+            "author": {
+              "name": "CORBIÈRE, Tristan",
+              "born": 1845,
+              "died": 1875,
+              "country": null,
+              "viaf": "2468616",
+              "wiki": "Q316536"
+            },
+            "year_created": 1873,
+            "source": {
+              "id": "CRB_1",
+              "title": "LES AMOURS JAUNES",
+              "year_published": 1873,
+              "publisher": "Project Gutenberg",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 135,
+          "lines": [
+            "— Des Hollandais salés, lardés de couperose ;",
+            "— De blonds Norwégiens hercules de chlorose ;",
+            "— Des Espagnols avec leurs figures en os ;",
+            "— Des baleiniers huileux comme des cachalots ;",
+            "— D'honnêtes caboteurs bien carrés d'envergures,",
+            "Calfatés de goudron sur toutes les coutures ;",
+            "— Des Nègres blancs, avec des mulâtres lippus ;",
+            "Des Chinois, le chignon roulé sous un gibus,",
+            "Vêtus d'un frac flambant-neuf et d'un parapluie ;",
+            "— Des chauffeurs venus là pour essuyer leur suie ;",
+            "— Des Allemands chantant l'amour en orphéon,",
+            "Leur patrie et leur chope … avec accordéon ;",
+            "— Un noble Italien, jouant avec un mousse",
+            "Qui roule deux gros yeux sous sa tignasse rousse ;",
+            "— Des Grecs plats ; des Bretons à tête biscornue ;",
+            "— L'escouade d'un vaisseau russe, en grande tenue ;",
+            "— Des Gascons adorés pour leur galant bagout…",
+            "Et quelques renégats — écume du ragoût. —",
+            "Là, plus loin dans le fond sur les banquettes grasses,",
+            "Des novices légers s'affalent sur les Grâces"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 6,
+          "training_repeats": 8,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 5313,
+          "lines": [
+            "Je me précipitai vers le point grandissant,",
+            "Plus prompt que les oiseaux envolés hors des branches ;",
+            "C'était une lumière avec deux ailes blanches ;",
+            "Et qui m'avait semblé, lorsque je l'aperçus,",
+            "Obscure, tant le ciel rayonnait au-dessus.",
+            "Cette clarté disait :",
+            "— Pas de droite et de gauche ;",
+            "Pas de haut ni de bas ; pas de glaive qui fauche ;",
+            "Pas de trône jetant dans l'ombre un vague éclair ;",
+            "Pas de lendemain, pas d'aujourd'hui, pas d'hier ;",
+            "Pas d'heure frissonnant au — vol du temps rapace ;",
+            "Point de temps ; point d'ici, point de là ; point d'espace ;",
+            "Pas d'aube et pas de soir ; pas de tiare ayant",
+            "L'astre pour escarboucle à son faîte effrayant ;",
+            "Pas de balance ; pas de sceptre, pas de globe ;",
+            "Pas de Satan caché dans les plis de la robe ;",
+            "Pas de robe ; pas d'âme à la main ; pas de mains ;",
+            "Et vengeance, pardon, justice, mots humains.",
+            "Qui que tu sois, écoute : il est.",
+            "Qu'est-il ? Renonce !"
+          ],
+          "matching_rhyme_pairs": 6
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 5,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "RELIGIONS ET RELIGION",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1880,
+            "source": {
+              "id": "HUG_21",
+              "title": "RELIGIONS ET RELIGION",
+              "year_published": 1985,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 964,
+          "lines": [
+            "Fragments d'indivisible, ombres de la clarté,",
+            "Masques de l'infini pris sur l'humanité.",
+            "Leur tonnerre est un bras qui lance un dard de soufre ;",
+            "Leur cercle n'admet pas l'immensité ; leur gouffre",
+            "Est comblé d'un Odin ou d'un Adonaï.",
+            "Eh bien, penseurs, niez Olympe et Sinaï ;",
+            "Au lieu de ce vain ciel qui sur un mont s'appuie,",
+            "Et d'Éole trouant les outres de la pluie,",
+            "Et des quatre chevaux d'Apollon hennissant",
+            "De joie et de fureur vers la nuit qui descend ;",
+            "Au lieu de ces palais de nuage et de flammes",
+            "Où flottent, transparents, des dieux hommes et femmes,",
+            "Où, les foudres au poing, rôdent tous ces fléaux",
+            "Que l'homme appelle Allah, Sabaoth, Fô, Théos ;",
+            "Au lieu de l'éléphant pontifical qui groupe",
+            "sur sa tête les cieux et l'enfer sur sa croupe ;",
+            "Au lieu de cette mer du désert ténébreux",
+            "Qui laisse fuir Moïse et passer les Hébreux",
+            "Entre ses flots ainsi qu'entre deux murs de verre ;",
+            "Au lieu de cette lune étrange du Calvaire,"
+          ],
+          "matching_rhyme_pairs": 8
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LA TOUR D'IVOIRE",
+            "author": {
+              "name": "LAPRADE, Victor",
+              "born": 1812,
+              "died": 1883,
+              "country": null,
+              "viaf": "51790769",
+              "wiki": "Q1393498"
+            },
+            "year_created": 1864,
+            "source": {
+              "id": "LAP_8",
+              "title": "LES VOIX DU SILENCE",
+              "year_published": 1865,
+              "publisher": "wikisource.org",
+              "place": "PARIS",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 1099,
+          "lines": [
+            "Et circule autour d’elle en de si chauds torrents",
+            "Que la voûte et les murs deviennent transparents ;",
+            "Et le regard, sans rien qui l’arrête ou le voile,",
+            "S’étend, comme en plein ciel des sommets d’une étoile.",
+            "Pénétré jusqu’au cœur de ce jour calme et doux,",
+            "Le chevalier s’incline et fléchit les genoux",
+            "Et, sans lever les yeux sur l’éclatante image,",
+            "Se reconnaît vassal et prête son hommage.",
+            "Or, du milieu des fleurs, la fée aux doigts de lis",
+            "Tout à coup de son voile écarte les longs plis",
+            "Et la rustique enfant, l’innocente sirène,",
+            "Aussi fraîche, apparaît dans ses habits de reine.",
+            "L’amoureux reconnaît ce qu’il avait aimé :",
+            "Sur ce front, dans ces yeux, rien ne s’est transformé ;",
+            "C’est la même, et pourtant elle est plus belle encore ;",
+            "Des grâces du bonheur sa beauté se décore,",
+            "Et, dans cet appareil de l’amour triomphant,",
+            "L’ange a pu révéler ce que voilait l’enfant.",
+            "Et leurs mains se joignaient, dans une douce étreinte ;",
+            "Et le respect entre eux restait pur de la crainte ;"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 5,
+          "metadata": {
+            "title": "LE SEUIL DU GOUFFRE",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1855,
+            "source": {
+              "id": "HUG_25",
+              "title": "DIEU",
+              "year_published": 1986,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 3868,
+          "lines": [
+            "Jésus, l'âme de l'homme, et Dieu, l'âme du monde ! —",
+            "Et, l'œil au firmament, ne regardant plus rien,",
+            "Comme ivre de rayons, le monstre-aérien,",
+            "Lion par la crinière et l'ongle, aigle par l'aile ;",
+            "Chanta :",
+            "Paix, vie et gloire à la voûte éternelle !",
+            "Il est le véritable ! Il vit. Il est présent.",
+            "Comme il est l'invisible, il est l'éblouissant ;",
+            "Il a créé d'un mot la chose et le mystère,",
+            "Tout ce qu'on peut nommer et tout ce qu'il faut taire.",
+            "Quand l'homme juste meurt, il lui ferme les yeux ;",
+            "Le beau jardin Azur est plein d'esprits joyeux ;",
+            "Ils entrent à toute heure et par toutes les portes ;",
+            "Dieu fait évanouir les gonds des villes fortes ;",
+            "Entre ses doigts distraits il tord le pâle éclair ;",
+            "Le grand serpent lui semble un cheveu dans la mer.",
+            "Il est le grand poëte, il est le grand prophète.",
+            "Il est la base, il est le centre, il est le faîte ;",
+            "Il est celui qui songe, il est celui qui voit ;",
+            "Il connaît l'avenir auquel tout homme a droit,"
+          ],
+          "matching_rhyme_pairs": 7
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "RELIGIONS ET RELIGION",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1880,
+            "source": {
+              "id": "HUG_21",
+              "title": "RELIGIONS ET RELIGION",
+              "year_published": 1985,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 1661,
+          "lines": [
+            "Sur le fourmillement des lueurs et des voix,",
+            "Sur tous les horizons de l'abîme à la fois,",
+            "Sur le firmament bleu, sur l'ombre inassouvie,",
+            "Sur l'être, le déluge immense de la vie !",
+            "C'est l'éblouissement auquel le regard croit.",
+            "De ce flamboiement naît le vrai, le bien, le droit ;",
+            "Il luit mystérieux dans un tourbillon d'astres ;",
+            "Les brumes, les noirceurs, les fléaux, les désastres",
+            "Fondent à sa chaleur démesurée, en tout",
+            "En sève, en joie, en gloire, en amour, se dissout ;",
+            "S'il est des cœurs puissants, s'il est des âmes fermes,",
+            "Cela vient du torrent des souffles et des germes",
+            "Qui tombe à flots, jaillit, coule, et, de toutes parts,",
+            "Sort de ce feu vivant sur nos têtes épars.",
+            "Il est ! il est ! Regarde, âme. Il a son solstice,",
+            "La Conscience ; il a son axe, la Justice ;",
+            "Il a son équinoxe, et c'est l'Égalité ;",
+            "Il a sa vaste aurore, et c'est la Liberté.",
+            "Son rayon dore en nous ce que l'âme imagine.",
+            "Il est ! il est ! il est ! sans fin, sans origine,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "LETTRE A UNE FEMME",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1872,
+            "source": {
+              "id": "HUG_9",
+              "title": "L'année terrible",
+              "year_published": 1985,
+              "publisher": "abu.cnam.fr",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 62,
+          "lines": [
+            "Elles acceptent tout, les femmes de Paris,",
+            "Leur âtre éteint, leurs pieds par le verglas meurtris,",
+            "Au seuil noir des bouchers les attentes nocturnes,",
+            "La neige et l'ouragan vidant leurs froides urnes,",
+            "La famine, l'horreur, le combat, sans rien voir",
+            "Que la grande pairie et que le grand devoir ;",
+            "Et Juvénal au fond de l'ombre est content d'elles.",
+            "Le bombardement fait gronder nos citadelles.",
+            "Dès l'aube, le tambour parle au clairon lointain ;",
+            "La diane réveille, au vent frais du matin,",
+            "La grande ville pâle et dans l'ombre apparue ;",
+            "Une vague fanfare erre de rue en rue.",
+            "On fraternise, on rêve un succès ; nous offrons",
+            "Nos cœurs à l'espérance, à la foudre nos fronts.",
+            "La ville par la gloire et le malheur élue",
+            "Voit arriver les jours terribles et salue.",
+            "Eh bien, on aura froid ! eh bien, on aura faim !",
+            "Qu'est cela ? C'est la nuit. Et que sera la fin ?",
+            "L'aurore. Nous souffrons, mais avec certitude.",
+            "La Prusse est le cachot et Paris est Latude."
+          ],
+          "matching_rhyme_pairs": 9
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "CHAPITRE XVII",
+            "author": {
+              "name": "CORNEILLE, Pierre",
+              "born": 1606,
+              "died": 1684,
+              "country": null,
+              "viaf": "41838293",
+              "wiki": "Q747"
+            },
+            "year_created": 1656,
+            "source": {
+              "id": "COR_1",
+              "title": "Imitation De Jésus-Christ",
+              "year_published": 1862,
+              "publisher": "poesies.net",
+              "place": "Paris",
+              "corpus": "malherbe"
+            }
+          },
+          "start": 70,
+          "lines": [
+            "Que n'ai-je ainsi que lui ces hauts ravissements,",
+            "Ces desirs embrasés, et ces grands sentiments,",
+            "Afin que tout mon cœur dans un transport sublime",
+            "T'offre une plus entière et plus noble victime ?",
+            "J'ajoute donc au peu qu'il m'est permis d'avoir",
+            "Tout ce que tes dévots en peuvent concevoir,",
+            "Ces entretiens ardents, ces ferveurs extatiques",
+            "Où seul à seul toi-même avec eux tu t'expliques,",
+            "Ces lumières d'en haut qui leur ouvrent les cieux,",
+            "Ces claires visions pour qui l'âme a des yeux,",
+            "Ces amas de vertus, ces concerts de louanges,",
+            "Que les hommes sur terre et qu'au ciel tous les anges,",
+            "Que toute créature enfin pour tes bienfaits",
+            "Et te rend chaque jour, et te rendra jamais.",
+            "J'offre tous ces desirs, ces ardeurs, ces lumières,",
+            "Pour moi, pour les pécheurs commis à mes prières,",
+            "Pour nous unir ensemble et nous sacrifier",
+            "À te louer sans cesse et te glorifier.",
+            "Reçois de moi ces vœux d'allégresse infinie,",
+            "Ces desirs que partout ta bonté soit bénie,"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 3,
+          "training_repeats": 4,
+          "metadata": {
+            "title": "Les Paraboles de dom Guy",
+            "author": {
+              "name": "LECONTE DE LISLE, Charles-Marie",
+              "born": 1818,
+              "died": 1894,
+              "country": null,
+              "viaf": "64008239",
+              "wiki": "Q309704"
+            },
+            "year_created": 1862,
+            "source": {
+              "id": "LEC_1",
+              "title": "POÈMES BARBARES",
+              "year_published": 1889,
+              "publisher": "gallica.bnf.fr",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 516,
+          "lines": [
+            "L'Esprit m'a flagellé rudement en arrière",
+            "Des temps, et j'ai revu, sous Rome la guerrière,",
+            "Et le tétrarque Hérode et le vieux sanhédrin,",
+            "La cité de David liée au joug d'airain,",
+            "Josaphat, le Cédron et les saintes piscines,",
+            "Et le bois d'oliviers aux antiques racines.",
+            "Et voici que j'ai vu, par le soleil levant,",
+            "Le Temple où résidait l'arche du Dieu vivant.",
+            "Une foule, semblable à des essaims d'abeilles,",
+            "Entrait, sortait. Ceux-ci ployés sous des corbeilles",
+            "De légumes, de fruits ou de chairs en quartiers ;",
+            "Ceux-là traînant des bœufs. Gens de mille métiers,",
+            "Vendeurs de lin d'Égypte et vendeurs de ramées,",
+            "Vendeurs de graisse brute ou d'huiles parfumées,",
+            "D'étoffes et de vins de la Perse, et d'amas",
+            "De glaives et de dards fabriqués à Damas,",
+            "De piques, de cuissards, de casques et de dagues ;",
+            "Orfèvres, débitant les colliers et les bagues ;",
+            "Changeurs d'or et d'argent bien munis de faux poids,",
+            "Marchands de sel, marchands de résine et de poix ;"
+          ],
+          "matching_rhyme_pairs": 10
+        },
+        {
+          "held_out_matches": 3,
+          "held_out_known_glyphs": 4,
+          "training_repeats": 3,
+          "metadata": {
+            "title": "Le Satyre",
+            "author": {
+              "name": "HUGO, Victor",
+              "born": 1802,
+              "died": 1885,
+              "country": null,
+              "viaf": "9847974",
+              "wiki": "Q535"
+            },
+            "year_created": 1859,
+            "source": {
+              "id": "HUG_3",
+              "title": "LA LÉGENDE DES SIÈCLES",
+              "year_published": 1877,
+              "publisher": "\n              ",
+              "place": null,
+              "corpus": "malherbe"
+            }
+          },
+          "start": 222,
+          "lines": [
+            "La gaîté fut, devant ces narines camuses,",
+            "Si forte, qu'elle osa même aller jusqu'aux Muses ;",
+            "Vénus tourna son front, dont l'aube se voila,",
+            "Et dit : Qu'est-ce que c'est que cette bête-là ?",
+            "Et Diane chercha sur son dos une flèche ;",
+            "L'urne du Potamos étonné resta sèche ;",
+            "La colombe ferma ses doux yeux, et le paon",
+            "De sa roue arrogante insulta l'ægipan ;",
+            "Les déesses riaient toutes comme des femmes.",
+            "Le faune, haletant parmi ces grandes dames,",
+            "Cornu, boiteux, difforme, alla droit à Vénus ;",
+            "L'homme-chèvre ébloui regarda ses pieds nus ;",
+            "Alors on se pâma ; Mars embrassa Minerve,",
+            "Mercure prit la taille à Bellone avec verve,",
+            "La meute de Diane aboya sur l'Œta ;",
+            "Le tonnerre n'y put tenir, il éclata ;",
+            "Les immortels penchés parlaient aux immortelles ;",
+            "Vulcain dansait ; Pluton disait des choses telles",
+            "Que Momus en était presque déconcerté ;",
+            "Pour que la reine pût se tordre en liberté,"
+          ],
+          "matching_rhyme_pairs": 6
+        }
+      ],
+      "control_rank": 1
+    }
+  }
+}

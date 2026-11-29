@@ -1,0 +1,23 @@
+{
+  "136": {"value": "avec", "evidence": "March 104R.02 concourrir avec le Roi, May 105R.06 plaisir avec lequel, June 108R.10 concerte avec le Roi."},
+  "143": {"value": "b", "evidence": "March 104R.03 favorable and 105L.02 possible."},
+  "144": {"value": "b", "evidence": "March 104R.04 durable, May 106L.01 possible and June 109L.11 possible."},
+  "190": {"value": "cour", "evidence": "May 105R.09 la Cour and 105R.16 la Cour de ses anciennes liaisons."},
+  "212": {"value": "d", "evidence": "August 115.15 quand and Swedish 89L.06 aflagdt. The key can spill across consonant clusters."},
+  "223": {"value": "des", "evidence": "May 105R.10 des idées and August 115.10 des gens."},
+  "258": {"value": "ent", "evidence": "March 104–105 devient and August 115.11 abusent."},
+  "303": {"value": "g", "evidence": "March 105L.10 longtems, May 106L.15 longtemps and Swedish 88L.04 regeringssättet."},
+  "333": {"value": "ho", "evidence": "August 112R.03 419 6 333 454 555 552 versus the filed reading m'honorer on 117."},
+  "405": {"value": "leurs", "evidence": "November 1765 124R.08–09 Leurs Majestés, beside the surviving interlinear gloss."},
+  "419": {"value": "m", "evidence": "August 115.15 m'ont, supported in the undated cipher by the same value in remplir."},
+  "468": {"value": "notre", "evidence": "March 104R.15 de notre constitution and June 108R.03 sur notre correspondance."},
+  "488": {"value": "ont", "evidence": "August 115.15 m'ont, and March appréhension provides the overlapping ON value."},
+  "506": {"value": "pe", "evidence": "March 104R.09 espéroit and May 106L.14 persistera."},
+  "511": {"value": "pl", "evidence": "May plaisir, applique and planter, August 115.08 se plaindre, November 1765 124R.11–12 un plan."},
+  "590": {"value": "suede", "evidence": "June clear parti francois en Suede, with matching 257 590, and the undated 90R.15 affaires en Suede."},
+  "627": {"value": "tra", "evidence": "August 115.10–11 TRA/HI+S+SE+NT in the cipher with matching trahissent in 117."},
+  "630": {"value": "tro", "evidence": "March 104R.08 trouvé and 105L.11 trouvera, and Swedish 89L.05 trogen."},
+  "677": {"value": "vou", "evidence": "May 105R.14 vouloir and the undated 92R.01 voulies."},
+  "678": {"value": "vous", "evidence": "May 105R.04–05 Vous devés assés connoitre, November 1765 scan 126 je vous assure."},
+  "690": {"value": "x", "evidence": "March 104R.14 aux inconveniens, May 105R.02 vos deux lettres and June 108R.02 veux."}
+}

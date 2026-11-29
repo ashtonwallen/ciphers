@@ -1,0 +1,25 @@
+87L opening 86 groups: Swedish 72, January -4, June -7
+  Original key 60, best of 24 permutations -16
+87R interior 50 groups: Swedish 77, January -1, June -19
+  Original key 69, best of 24 permutations -15
+88L interior 47 groups: Swedish 128, January -17, June -26
+  Original key 92, best of 24 permutations -22
+88R interior 43 groups: Swedish 50, January -1, June 1
+  Original key 39, best of 24 permutations -7
+89R ending 63 groups: Swedish -13, January -12, June -17
+  Original key -7, best of 24 permutations -26
+
+First 17, Swedish anchor score 41: attmanintetsattsokeratthielpadett
+134:att 425:m≠None 429:an≠None 361:in 617:tet≠None 581:sa 608:t 609:t 585:so 389:ke≠ac 553:ra≠r 332:tthi≠None 253:el 499:pa 212:de≠None 608:t 475:t≠None
+
+First 22, Swedish anchor score 65: attmanintetsattsokeratthielpadettondautan
+134:att 425:m≠None 429:an≠None 361:in 617:tet≠None 581:sa 608:t 609:t 585:so 389:ke≠ac 553:ra≠r 332:tthi≠None 253:el 499:pa 212:de≠None 608:t 475:t≠None 448:on 214:da 13: 660:ut 123:an
+
+First 34, Swedish anchor score 54: attmanintetsattsokeratthielpadettondautanupmunterdermedrappe
+134:att 425:m≠None 429:an≠None 361:in 617:tet≠None 581:sa 608:t 609:t 585:so 389:ke≠ac 553:ra≠r 332:tthi≠None 253:el 499:pa 212:de≠None 608:t 475:t≠None 448:on 214:da 13: 660:ut 123:an 648?:u≠None 578:p≠s 390:mu≠None 660:nt≠ut 261:er 423:de≠mes 212:r≠None 224:me≠di 344:d≠i 399:ra≠la 448:pp≠on 302:e≠g
+
+First 51, Swedish anchor score 50: attmanintetsattsokeratthielpadettondautanupmunterdermedrappenochboijenregeralandetde
+134:att 425:m≠None 429:an≠None 361:in 617:tet≠None 581:sa 608:t 609:t 585:so 389:ke≠ac 553:ra≠r 332:tthi≠None 253:el 499:pa 212:de≠None 608:t 475:t≠None 448:on 214:da 13: 660:ut 123:an 648?:u≠None 578:p≠s 390:mu≠None 660:nt≠ut 261:er 423:de≠mes 212:r≠None 224:me≠di 344:d≠i 399:ra≠la 448:pp≠on 302:e≠g 212:n≠None 448:oc≠on 100: 46:h≠None 9:b≠None 251:o≠None 582:i≠None 578:j≠s 664:en≠va 552:r 212:e≠None 7:ge≠ 554:ra 497:l≠None 505:an≠pe 478:detd≠equioc 328:e≠None
+
+First 86, Swedish anchor score 72: attmanintetsattsokeratthielpadettondautanupmunterdermedrappenochboijenregeralandetdensteagermastacreditendendrearhatadafallao
+134:att 425:m≠None 429:an≠None 361:in 617:tet≠None 581:sa 608:t 609:t 585:so 389:ke≠ac 553:ra≠r 332:tthi≠None 253:el 499:pa 212:de≠None 608:t 475:t≠None 448:on 214:da 13: 660:ut 123:an 648?:u≠None 578:p≠s 390:mu≠None 660:nt≠ut 261:er 423:≠mes 212:≠None 224:≠di 344:≠i 399:≠la 448:≠on 302:≠g 212:≠None 448:≠on 100: 46:≠None 9:≠None 251:≠None 582:≠None 578:d≠s 664:e≠va 552:r 212:m≠None 7:ed≠ 554:ra 497:p≠None 505:pe 478:noch≠equioc 328:b≠None 150:oi≠None 699:je≠oy 242:n≠e 555:re 305:ge 559:r≠None 400:al≠ 442:an≠None 212:de≠None 609:t 7: 23:d≠None 212:e≠None 449:n 720:s≠None 130?:te≠None 115?:ag≠None 226?:er≠None 421:ma 601:st 203:acr≠None 227:edit≠None 257:en 13: 212:de≠None 442:nd≠None 721:re≠None 130:ar≠None 330:ha≠None 610:ta 212:da≠None 112:f≠s 118:al≠None 399:la 71:o≠None

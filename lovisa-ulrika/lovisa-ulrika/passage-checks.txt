@@ -1,0 +1,36 @@
+90-opening.txt:9 — Conveying something to the empress
+  Numbers: 347 507 552 618 107 396 17 362
+  Frozen key: jai[507]rtealimperat
+  Working reading: jaiportealimperat
+90-opening.txt:12 — Neglecting nothing
+  Numbers: 17 556 257 452 302 406 305
+  Frozen key: riennegli[305]
+  Working reading: rienneglige
+keys/91-right-numbers.txt:4 — He could not
+  Numbers: 452 507 636 667 374
+  Frozen key: ne[507]u[667]it
+  Working reading: nepouvoit
+  Local restorations: {'667': 'vo'}
+keys/91-right-numbers.txt:1 — The engagements
+  Numbers: 403 257 304 305 431 579
+  Frozen key: lesen[304][305]ments
+  Working reading: lesengagements
+  Local restorations: {'304': 'ga'}
+keys/92-left-numbers.txt:11 — The envoy’s sacrifice
+  Numbers: 347 581 204 280 242 445 555 507 579
+  Frozen key: jaisamaafienre[507]s
+  Working reading: jaisacrifiemonrepos
+keys/92-left-numbers.txt:12 — His health and possessions
+  Numbers: 421 581 449 619 265 402 505 606 540 352 507 579 583 218
+  Frozen key: masamantietlepe[606]queontje[507]ssede
+  Working reading: masanteetlepeuquejepossede
+  Local restorations: {'619': 'te', '606': 'u'}
+92-right-top.txt:1 — Address to the count
+  Numbers: 445 196 552 185
+  Frozen key: ncher[185]
+  Working reading: monchercomte
+92-right-top.txt:1 — Request to plead his case
+  Numbers: 511 117 222 421 169 650 242
+  Frozen key: [511]aidermacause
+  Working reading: plaidermacause
+  Local restorations: {'511': 'pl'}

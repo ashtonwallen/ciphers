@@ -1,0 +1,85 @@
+Debosnys jailhouse cipher
+2026-11-20
+
+Status
+The 20-line Monographe verse remains undeciphered. The searches below produced
+no independently supported plaintext or key. Several plausible source-text
+hypotheses can now be narrowed under explicit assumptions.
+
+Manuscript observations
+The ending pattern survives an independent review of the circulated scans. Two
+fine distinctions collapsed in the public transcription can reduce the count
+of exact matching final symbols from nine pairs to seven. The paired pattern
+remains strong either way. Oversized line-initial pictograms may be optional.
+See vision/scan-audit.md, vision/rhyme_grid.png and vision/ending_test.py.
+
+Adjacent text and candidate originals
+The reverse is labeled Greek translation and borrows from the Greek ode
+printed at the front of Thomas Moore's Odes of Anacreon, as Sektu reported in
+2017. The manuscript skips an early line and ends with a line from much later
+in the printed ode. Only one of the nine published cipher ending equalities
+is compatible with equal terminal Greek written letters on the actual reverse.
+The final 20 lines of the printed ode allow five. This tests literal readings
+with the same line breaks and a fixed mapping of written units. It does not
+exclude an adaptation, a translation or a context-dependent cipher.
+
+The Troy Daily Times described Debosnys writing in cipher on November 14,
+1882. The article attributed the claim of widespread European use to Debosnys.
+The local date and text crops are source/troy-date.png and
+source/troy-cipher-crop.png.
+
+The manuscript also copies Aeneid V.437–438. Searching all 852 consecutive
+20-line excerpts of Aeneid V under the same terminal-letter condition finds a
+maximum of five simultaneous matches out of nine, or three in the vicinity
+of the quotation. The adjacent Latin excerpt is therefore not a literal
+line-for-line reading under the tested rule.
+See source/greek_crib.py, source/latin_crib.py and their result JSON files.
+
+French poetry and songbooks
+PoeTree v1.0.0, French subset, supplies 445,469 windows from 6,283 poems with at
+least 20 lines after excluding compositions dated later than 1883. The rhyme
+and length filters admitted 108,715 distinct windows for fixed-key testing.
+The strongest real result predicts four held-out glyphs with regular syllable
+boundaries and three if dotted X is omitted. The three noise-added controls
+rank first in their respective searches with 10, 14 and 12 held-out matches.
+
+An additional test shifted phonetic boundaries to attach each syllable onset
+to the preceding rhyme. It scored 93,203 windows from the same corpus with a
+tighter rhyme filter. Neither real query scored above two held-out matches.
+The three controlled encryptions again ranked first.
+
+An independent songbook search covered 30,137 distinct windows from 587 verse
+documents. Sources include Béranger, Désaugiers, Dupont and Gagnon. Its strongest
+real hit predicted 6 of 14 known held-out symbols and lacked the paired rhymes.
+Both simulated controls ranked first, with 53/54 and 31/34 held-out matches.
+See corpus/source_manifest.json and corpus/songbook_search_results.json.
+
+English Thomas Moore
+A second targeted check covers 2,712 windows in Project Gutenberg ebook 8187.
+The best real scores are four held-out matches for spoken syllables and two
+for letter pairs. Planted controls rank first in both cases, with nine and
+33 matches. See search_moore.py and moore-results.json.
+
+Limits
+The controls validate search sensitivity for samples encoded in the tested
+formats. Candidate generation uses contiguous passages and pronunciation
+approximations. The experiments can miss originals absent from the corpora,
+collages, irregular or context-dependent encodings and segmentation errors.
+La Chanson was not screened. Public Gallica requests failed, and the third-party
+listing found for those issues requires a subscription to view the scans.
+No full archive inventory or unpublished key was located in this pass.
+
+Reproduction
+From this folder with Python 3.12 available through uv:
+  uv run --python 3.12 --with numpy --with numba -- python search_poetree.py
+  uv run --python 3.12 --with numpy --with numba -- python search_poetree.py --shift-boundaries
+  uv run --python 3.12 --with numpy --with numba --with cmudict -- python search_moore.py
+
+Relevant reference inputs are in reference/. The French zip matches the
+published Zenodo MD5 96f4a80d1b5e968c6c012c47051c27f3.
+PoeTree: https://zenodo.org/records/17414036
+French pronunciations: https://www.lexique.org/databases/Lexique383/Lexique383.tsv
+Moore: https://www.gutenberg.org/ebooks/8187
+Manuscript and public transcription: https://cyphersolver.com/debosnys.html
+Sektu's Greek attribution: https://sektu.blogspot.com/2017/06/what-debosnys-cipher-poem-isnt.html
+Latin text and numbering: https://dcc.dickinson.edu/vergil-aeneid/vergil-aeneid-v-421-460

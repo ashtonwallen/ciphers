@@ -1,0 +1,91 @@
+Düben’s dispatch of 20/31 August 1764
+Ashton Allen · 21 November 2026
+
+The date is written at the top of 111R and repeated in the Swedish
+filing note at the bottom of 116. The full dispatch continues in clear
+on 112R and 113L after its encrypted part. The sampled cipher sections
+map to the filed contemporary reading on 116–117 in this order:
+
+    112L → 114R → 115 → 112R
+
+That puts the leaves imaged on 114R and 115 between the two sides
+shown together on scan 112. The public inventory already associated
+scans 112–115 with the August dispatch. The numeric joins locate the
+intervening pages and establish their reading order.
+
+First join, 112L to 114R
+
+    112L last  … 620 660 262 409 555 526 583
+                 TO  UT  ES  LES RE  PRE SE
+    114R first  472 107 622 578 540 347 282 …
+                [NT] A  TION S  QUE J’AI [F…]
+
+The clear on 116 reads “toutes les représentations que j’ai fait pour
+procurer quelque changement à cet égard”. The join is inside
+représentations. The segment [NT] is an inferred contribution at this
+location. The cipher soon gives the long independently recognizable
+run PROCURERQUELQUECHANGEMENT.
+
+Two lines above the first join, the cipher has `740 732 [canceled
+group] 720`, where the clear spells out “mille sept cent vingt un”
+as the year of the form of government under discussion. That tests
+`732=20` independently, with 740 as 1700 and 720 as 1. The result
+sharpens the likely date of a letter quoted inside the undated
+dispatch on 90R. See context/90R-dating-checks.md and the enlarged
+number sequence in august/112L-year.jpg.
+
+Second join, 115 to 112R
+
+    115 last    … 424 539 449 212 357 107 265 242
+                   ME  [QUA] N  D  [IL] A   ET  E
+    112R first  547 622 218 591 599 552 666 170 …
+                QUES TION DE  SO  […] R  VI  CE
+
+The clear on 117 has “quand il a été question de son service” between
+a promise of continued zeal and a declaration of attachment. Earlier
+in the same window the cipher matches “ma correspondance, me réservant
+d’agir”. The two cipher sides on scan 112 therefore do not join
+directly. The manuscript number 2 is visible at the head of 112R.
+
+Before that second join, 115.10–11 matches the warning on 117 that
+people were betraying the secret and abusing the confidence of Her
+Majesty. The ciphertext gives `627 / 332 579 599 472 402 583 203 608`
+at the line break, read TRA / HI S SE NT LE SE CRE T. This anchors
+`627=TRA` independently of the undated dispatch where it appears in
+contractés. In the dated opening of the August dispatch, Düben resents
+that his correspondent forwarded the whole June 15 letter. The August
+letter therefore gives both a specific disclosure he objected to and
+a broader complaint about news leaking back to St Petersburg. It
+does not name a person whom Düben says was responsible for the leak.
+
+A film overlap on scans 110–111
+
+The bottom clear paragraph of 110R recurs with the same letterforms,
+breaks and cancellation on 111R, where it follows the August opening.
+The cipher at the top of 110R is a separate piece of evidence. Its
+first lines reappear in mirror image through the page at 111L, along
+with its intervening thank-you paragraph. The August text visible at
+the foot of 110R consequently does not, by itself, assign the numbers
+above it to August. They are excluded from the reconstructed sequence.
+See august/110R-v-111R.jpg and august/111L-zoom.jpg.
+
+Reproduction
+
+august/samples.txt transcribes the tested windows. Use
+`python -X utf8 august/check_order.py` from this directory. The second
+join yields 134 ordered letters in exact blocks of five or more with
+the key carried over from earlier letters, versus 67 when the same
+samples are concatenated by scan number. The samples establish the
+joins and selected passages. A full transcription of all August
+cipher lines has yet to be made.
+
+Manuscript and prior research
+
+  https://sok.riksarkivet.se/bildvisning/A0073297_00111
+  https://sok.riksarkivet.se/bildvisning/A0073297_00112
+  https://sok.riksarkivet.se/bildvisning/A0073297_00114
+  https://sok.riksarkivet.se/bildvisning/A0073297_00115
+  https://sok.riksarkivet.se/bildvisning/A0073297_00116
+  https://sok.riksarkivet.se/bildvisning/A0073297_00117
+  https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/INVENTORY_chiffer1.md
+  keys/AUGUST_115_SECRET.md — line-aligned support for the leak passage.

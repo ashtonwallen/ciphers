@@ -1,0 +1,206 @@
+Swedish royal cipher correspondence — partial reading, 21 November 2026
+
+The complete body transcription contains 87 manuscript lines and 1,655
+number groups across 90R–93L. Two interlinear variants on 91L are noted
+separately. The latest machine-readable version includes individual
+values corroborated using the newly paired letters. Its assignment
+counts measure numeric groups and include approximate segmentations.
+
+Packet contents
+
+  DISPATCH_READING.txt — four annotated French passages and translations.
+  dispatch-aligned.txt — every manuscript line and three key outputs.
+  dispatch-evidence.json — machine-readable lines, counts, and key evidence.
+  key-evidence.json — 25 added or corrected values with comparison sources.
+  cross-checked-key.json — supplementary values with exact witnesses.
+  alphabet-check.txt — ordering test on the published key and controls.
+  context/historical-context.md — dated documents and prior-art checks.
+
+Subsequent identifications
+
+MARCH_MAY_FINDINGS.txt records two additional archival matches and their
+verification. The cipher on 104R–105L is the previously unlocated
+continuation of the March 6 letter; the May cipher on 105R–108L matches
+the edited draft on 106R–107L. Its crossed-out April date survives in
+the cipher before the replacement month, independently identifying
+710 as MAY in that letter. That provides a better clue to the probable
+month of 90R–93L if its header uses the same date convention. The day
+remains open.
+
+SWEDISH_PAIRING.txt records a third identification. Parts of the cipher
+on 87–89 match the Swedish report on 85–86, dated January 5, 1764 from
+Jägerskiöld's citation and independently by the cipher dateline on
+89R. The cipher extends past the clear. Recovered passages concern a
+wearable decoration put in a writing desk and a vow of loyalty.
+Chiffer no. 1 serves both French and Swedish in this file.
+
+AUGUST_ORDER.txt records the cipher order of the 20/31 August letter:
+112L → 114R → 115 → 112R. The archival clear on 116–117 verifies both
+joins. A warning about leaked correspondence aligns to scan 115 and
+provides several key values independent of 90R–93L. The number groups
+for the year 1721 in August independently confirm 732=20.
+
+Target: Riksarkivet K 259, A0073297, scans 90 right through 93 left,
+in the secret correspondence of Queen Lovisa Ulrika. The manuscript
+marks the opening page Chiffer no. 1. The related research inventory
+leaves this letter untranscribed. The volume attributes the surrounding
+correspondence to C. W. von Düben, the Swedish envoy at St Petersburg,
+and names Count N. P. Gyldenstolpe as a correspondent. The exact date
+and signature of this letter remain to be established.
+
+Opening scan: https://sok.riksarkivet.se/bildvisning/A0073297_00090
+Next scan: https://sok.riksarkivet.se/bildvisning/A0073297_00091
+Public inventory: https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/INVENTORY_chiffer1.md
+
+Main result
+
+The opening defends the writer against the suggestion that he showed
+little zeal in the service of their majesties. In later passages the
+envoy discusses conveying the king's assurances and says the
+unfortunate turn of affairs had prevented his success. At 92L.11–12
+he appears to write “J'ai sacrifié mon repos, ma santé et le peu que
+je possède” (I sacrificed my peace of mind, my health, and the little
+I possess). At 92R.01 he asks Gyldenstolpe, “si vous vouliez plaider
+ma cause” (if you would plead my case). The May and August ciphers and
+the November 1765 gloss independently establish the key reading
+`511=PL`. At 91R.01–02 he says that she knew the commitments “our
+court” had undertaken. At 90R.08–09 he says that his efforts were in
+vain. See the marked uncertainties in DISPATCH_READING.txt.
+
+Scan containing these passages:
+https://sok.riksarkivet.se/bildvisning/A0073297_00092
+Biographical and diplomatic context:
+https://sok.riksarkivet.se/sbl/Presentation.aspx?id=17741
+
+Evidence for the reconstructed phrase
+
+  92L.11  347 581 204 280 242 445 555 507 579
+          j'ai sa  cri fi  é   mon re  po  s
+
+  92L.12  421 581 449 619 265 402 505 606 540 352 507 579 583 218
+          ma  sa  n   [té] et  le  pe [u] que je  po  s   sè  de
+
+  92R.01  511 117 222 421 169 650 242
+          pl  ai  der ma  cau s   e
+
+The earlier letter on 96–97 includes `204 619 540` in the passage
+“d'être critique” in its contemporary clear, which supports 204=CRI.
+The original published key's A at 204 is a loose alignment. The March
+6 opening aligns `445 196 552 185` with “mon cher comte”, supporting
+445=MON and confirming the same four groups on 92R. The code 581 reads
+SA in savoit on 91R and santé on 92L. The missing 507 reads PO in
+porté and dispositions on 90R, pouvoit on 91R, and repos and possède
+on 92L. Likewise 305 reads GÉ in engagements and négligé. The proposed
+619=TÉ and 606=U are local restorations in 92L.12. The earlier use of
+619 in critique counsels against treating TÉ as its invariant value.
+
+Comparable cipher and clear pairs:
+https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/transcr/i097g.txt
+https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/clears/L096_clear_contemporary.txt
+https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/transcr/i101d.txt
+https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/clears/L101_clear_contemporary.txt
+
+Method and first result
+
+I transcribed selected cipher lines and applied Brice Dudout's published
+partial key_c01 unchanged, which was trained on a different letter in
+the same volume. Its baseline covers 1,236 groups with text values and
+57 as nulls. Comparison with the early, March 6 and June 15 clear
+copies gives 25 extensions or changes. These add values to 37 target
+occurrences and correct existing values elsewhere. The original
+reference contains approximate letter divisions and provisional values.
+
+The published key shows a strong, imperfect alphabetical structure in
+groups 101–704. Of pairs whose published values start with different
+letters, 87.7% follow alphabetic order, compared with a maximum of
+56.6% over 200 permutations of those same labels. When both immediate
+neighbors have the same initial, their initial predicts the held-out
+value in 74 of 96 cases. This check constrains a proposed value or a
+digit reading. It is insufficient to determine a full value by itself.
+
+The opening gives “Il seroit difficile, mon cher comte, de …”, with
+an unresolved group in difficile that could be a null and a provisional
+restoration of mon. In the middle of the first page, the writer reports
+carrying assurances from the king to the empress, almost certainly
+Catherine II in the context of this correspondence. The same portion
+refers to promises previously made and to the writer's own efforts.
+The next page discusses reciprocity on the empress's part.
+
+Selected literal output from the unchanged published key:
+
+  90R, lines 9–10
+  jai[507]rtealimperat | lesssura / onces | delo[125]itkie | duroi
+
+  90R, line 11
+  s[150]nnes | [226][507]sitions | dece[607]ter
+
+  90R, lines 16–17
+  pasmafaute[70]les | promeses | que / [376]eratavoitfaitesdesretsser
+
+  91L, first two sampled lines
+  ... pareterecipro / citede[410]partdecelimpleci | reciprocite ...
+
+In 90R.09, reading 507 as PO gives J'AI PORTÉ À L'IMPÉRAT[RICE].
+In 90R.11 the same value helps read [DIS]POSITIONS, a useful local
+check on the proposal. Neither value has been inserted in the literal
+output. The following idiom likely refers to assurances of the king's
+friendship, though some groups around the word amitié remain uncertain.
+
+Checks and remaining work
+
+The nearby January 30 clear manuscript on scans 94–95 opens with the
+manner in which its author was received and closes by promising an
+account of affairs. We tested it against the sampled 90R–93L letter
+and 289 sampled groups from 87–89 under the published keys. Neither
+gave a usable direct alignment, while the June 15 control matched its
+filed clear. The 87–89 test initially left open a different key or
+language. Subsequent tests located Swedish counterparts on 85–86, as
+recorded in SWEDISH_PAIRING.txt. Fritz Arnheim's printed extract about
+Panin's assurances is from the separate March 6 letter. The corresponding
+later cipher pages are identified in MARCH_MAY_FINDINGS.txt.
+The digitized scan of Olof Jägerskiöld's 1943 study gives an important
+priority caveat. On p. 232 n. 6 he says he deciphered some letters in
+this collection and notes contemporary copies in another archive. The
+scan of his study supplies no identified reading of this exact letter
+in our search. Priority remains open. Detailed checks are in
+crib/FINDINGS.txt and context/historical-context.md.
+
+Jägerskiöld, Hovet och författningsfrågan 1760–1766, p. 232 n. 6:
+https://archive.org/details/IA41548004_0011/page/n261/mode/1up
+Stafsunds archive, vol. 29, correspondence and contemporary copies:
+https://sok.riksarkivet.se/arkiv/9x5kvncZg4Us7EP3cyEZc2
+
+The target likely cites an incoming letter of 28 February. August
+supplies 732=20, 727 fits 8 in the numeral series, and the partly
+obscured 709 is consistent with the March control's February code.
+The numbers in the header leave the date of the reply unresolved.
+See context/90R-dating-checks.md for context and archival leads.
+
+An automatic alignment pass on the March and May material produced
+57 candidate values. Applying the seven automatically repeated values
+as a set reduced the ordered exact-block score on the June control
+from 538 to 533 letters. It also reduced the score on the August
+opening from 114 to 107. Cross-checked values are listed separately
+in cross-checked-key.json with their sources. The full induction
+and test output is preserved in may/extended-alignment.json.
+
+Reproduce the full aligned output and ordering check with:
+  python -X utf8 dispatch.py --cross-checked
+  python -X utf8 dispatch.py --cross-checked --json
+  python -X utf8 alphabet_check.py
+  python -X utf8 august/check_order.py
+  python -X utf8 crib/swedish_tail.py
+
+Reproduce the passage comparisons with:
+  python -X utf8 passage_checks.py
+
+Find candidate values bounded by exact reference-key text in the other
+letters with `python -X utf8 reference_cribs.py`. A single bracketed
+suggestion is only an alignment lead. Check words against the source.
+The colleague's transcriptions and first independent readings are in
+keys/FRAGMENTS_91R_92L.md.
+
+Transcriptions use a question mark after uncertain number groups and a
+vertical bar for a visible separating stroke. The exact published key
+copy was retrieved from:
+https://raw.githubusercontent.com/dbourdeau/cyphersolver/main/targets/duben1764/dudout/system_a/key_c01.json

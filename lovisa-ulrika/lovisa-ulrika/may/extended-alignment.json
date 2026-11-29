@@ -1,0 +1,797 @@
+{
+  "induction": {
+    "109": [
+      {
+        "value": "ca",
+        "source": "May draft",
+        "group_index": 534,
+        "left_letters": 5,
+        "right_letters": 7,
+        "context": "idelicatesde[ca]chersespredi"
+      }
+    ],
+    "115": [
+      {
+        "value": "ag",
+        "source": "March continuation",
+        "group_index": 103,
+        "left_letters": 10,
+        "right_letters": 2,
+        "context": "misdefaireus[ag]eajoutantaur"
+      },
+      {
+        "value": "ag",
+        "source": "March continuation",
+        "group_index": 121,
+        "left_letters": 10,
+        "right_letters": 5,
+        "context": "leroienavoit[ag]isirondement"
+      }
+    ],
+    "118": [
+      {
+        "value": "al",
+        "source": "March continuation",
+        "group_index": 583,
+        "left_letters": 3,
+        "right_letters": 7,
+        "context": "tardetropare[al]isersesprome"
+      }
+    ],
+    "124": [
+      {
+        "value": "se",
+        "source": "March continuation",
+        "group_index": 6,
+        "left_letters": 4,
+        "right_letters": 11,
+        "context": "onlesassuran[se]slesplusfort"
+      }
+    ],
+    "138": [
+      {
+        "value": "ation",
+        "source": "May draft",
+        "group_index": 359,
+        "left_letters": 4,
+        "right_letters": 8,
+        "context": "idansunesitu[ation]plusdesirabl"
+      }
+    ],
+    "143": [
+      {
+        "value": "b",
+        "source": "March continuation",
+        "group_index": 48,
+        "left_letters": 10,
+        "right_letters": 4,
+        "context": "onplusfavora[b]leetmettreno"
+      },
+      {
+        "value": "b",
+        "source": "March continuation",
+        "group_index": 362,
+        "left_letters": 5,
+        "right_letters": 8,
+        "context": "lmetoitpossi[b]ledisantmeme"
+      }
+    ],
+    "144": [
+      {
+        "value": "b",
+        "source": "March continuation",
+        "group_index": 65,
+        "left_letters": 8,
+        "right_letters": 2,
+        "context": "solideetdura[b]lejeleremerc"
+      },
+      {
+        "value": "b",
+        "source": "March continuation",
+        "group_index": 139,
+        "left_letters": 7,
+        "right_letters": 3,
+        "context": "antlesverita[b]lesvueslesqu"
+      },
+      {
+        "value": "b",
+        "source": "May draft",
+        "group_index": 21,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "ncetressensi[b]levosdeuxlet"
+      },
+      {
+        "value": "b",
+        "source": "May draft",
+        "group_index": 264,
+        "left_letters": 8,
+        "right_letters": 2,
+        "context": "tantquepossi[b]leadetruirec"
+      },
+      {
+        "value": "ance",
+        "source": "May draft",
+        "group_index": 724,
+        "left_letters": 8,
+        "right_letters": 3,
+        "context": "moindreconfi[ance]evitedemepar"
+      }
+    ],
+    "151": [
+      {
+        "value": "bu",
+        "source": "May draft",
+        "group_index": 743,
+        "left_letters": 8,
+        "right_letters": 3,
+        "context": "xplutotattri[bu]erapoltronne"
+      }
+    ],
+    "183": [
+      {
+        "value": "co",
+        "source": "March continuation",
+        "group_index": 129,
+        "left_letters": 6,
+        "right_letters": 5,
+        "context": "irondementen[co]mmuniquantle"
+      }
+    ],
+    "190": [
+      {
+        "value": "lacour",
+        "source": "May draft",
+        "group_index": 226,
+        "left_letters": 2,
+        "right_letters": 9,
+        "context": "tdedetourner[lacour]desesancienn"
+      },
+      {
+        "value": "cours",
+        "source": "May draft",
+        "group_index": 856,
+        "left_letters": 5,
+        "right_letters": 16,
+        "context": "mentsurlesse[cours]quesamajeste"
+      }
+    ],
+    "212": [
+      {
+        "value": "d",
+        "source": "March continuation",
+        "group_index": 373,
+        "left_letters": 3,
+        "right_letters": 12,
+        "context": "quelacourper[d]deplusenplus"
+      }
+    ],
+    "213": [
+      {
+        "value": "d",
+        "source": "May draft",
+        "group_index": 588,
+        "left_letters": 3,
+        "right_letters": 10,
+        "context": "irconstances[d]autantplusqu"
+      }
+    ],
+    "219": [
+      {
+        "value": "de",
+        "source": "March continuation",
+        "group_index": 259,
+        "left_letters": 9,
+        "right_letters": 8,
+        "context": "oriteduroiet[de]remedierauxi"
+      }
+    ],
+    "226": [
+      {
+        "value": "ladis",
+        "source": "March continuation",
+        "group_index": 346,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "uejetachayde[ladis]siperautantq"
+      }
+    ],
+    "247": [
+      {
+        "value": "en",
+        "source": "May draft",
+        "group_index": 243,
+        "left_letters": 5,
+        "right_letters": 4,
+        "context": "ourlaplanter[en]suitelajemap"
+      }
+    ],
+    "258": [
+      {
+        "value": "ent",
+        "source": "March continuation",
+        "group_index": 568,
+        "left_letters": 4,
+        "right_letters": 7,
+        "context": "tricequidevi[ent]inutilesicet"
+      }
+    ],
+    "303": [
+      {
+        "value": "g",
+        "source": "March continuation",
+        "group_index": 506,
+        "left_letters": 7,
+        "right_letters": 3,
+        "context": "seramuserlon[g]temspardesbe"
+      },
+      {
+        "value": "g",
+        "source": "May draft",
+        "group_index": 491,
+        "left_letters": 7,
+        "right_letters": 3,
+        "context": "entencorelon[g]tempsdansson"
+      }
+    ],
+    "307": [
+      {
+        "value": "go",
+        "source": "May draft",
+        "group_index": 849,
+        "left_letters": 2,
+        "right_letters": 9,
+        "context": "expliquecate[go]riquementsur"
+      }
+    ],
+    "321": [
+      {
+        "value": "gra",
+        "source": "March continuation",
+        "group_index": 542,
+        "left_letters": 10,
+        "right_letters": 3,
+        "context": "ouverasaplus[gra]ndesuretedoi"
+      }
+    ],
+    "351": [
+      {
+        "value": "in",
+        "source": "May draft",
+        "group_index": 720,
+        "left_letters": 4,
+        "right_letters": 8,
+        "context": "emarquerlamo[in]dreconfiance"
+      }
+    ],
+    "360": [
+      {
+        "value": "jo",
+        "source": "May draft",
+        "group_index": 318,
+        "left_letters": 6,
+        "right_letters": 7,
+        "context": "inueaussitou[jo]ursdedonnerl"
+      }
+    ],
+    "374": [
+      {
+        "value": "i",
+        "source": "May draft",
+        "group_index": 756,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "onneriequilu[i]faittoujours"
+      }
+    ],
+    "378": [
+      {
+        "value": "k",
+        "source": "May draft",
+        "group_index": 765,
+        "left_letters": 2,
+        "right_letters": 8,
+        "context": "ujoursvoirle[k]noutdevantle"
+      }
+    ],
+    "396": [
+      {
+        "value": "l",
+        "source": "March continuation",
+        "group_index": 250,
+        "left_letters": 3,
+        "right_letters": 6,
+        "context": "cederetablir[l]autoriteduro"
+      },
+      {
+        "value": "l",
+        "source": "March continuation",
+        "group_index": 378,
+        "left_letters": 12,
+        "right_letters": 4,
+        "context": "deplusenplus[l]esperanceque"
+      }
+    ],
+    "397": [
+      {
+        "value": "l",
+        "source": "May draft",
+        "group_index": 646,
+        "left_letters": 6,
+        "right_letters": 3,
+        "context": "scroirequesa[l]dernetstakej"
+      }
+    ],
+    "405": [
+      {
+        "value": "li",
+        "source": "May draft",
+        "group_index": 802,
+        "left_letters": 2,
+        "right_letters": 8,
+        "context": "irparmillepo[li]tessessilona"
+      }
+    ],
+    "418": [
+      {
+        "value": "de",
+        "source": "May draft",
+        "group_index": 629,
+        "left_letters": 9,
+        "right_letters": 9,
+        "context": "dispositions[de]samajestelar"
+      }
+    ],
+    "429": [
+      {
+        "value": "meme",
+        "source": "March continuation",
+        "group_index": 367,
+        "left_letters": 8,
+        "right_letters": 3,
+        "context": "ssibledisant[meme]quelacourper"
+      }
+    ],
+    "430": [
+      {
+        "value": "men",
+        "source": "March continuation",
+        "group_index": 392,
+        "left_letters": 9,
+        "right_letters": 5,
+        "context": "oitconcudera[men]erpeuapeuque"
+      }
+    ],
+    "434": [
+      {
+        "value": "ment",
+        "source": "May draft",
+        "group_index": 485,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "ravraisemble[ment]encorelongte"
+      }
+    ],
+    "435": [
+      {
+        "value": "mi",
+        "source": "March continuation",
+        "group_index": 98,
+        "left_letters": 3,
+        "right_letters": 10,
+        "context": "itedontjepro[mi]sdefaireusag"
+      }
+    ],
+    "448": [
+      {
+        "value": "n",
+        "source": "March continuation",
+        "group_index": 187,
+        "left_letters": 2,
+        "right_letters": 8,
+        "context": "aveclamemesi[n]ceriteetsans"
+      }
+    ],
+    "457": [
+      {
+        "value": "nos",
+        "source": "May draft",
+        "group_index": 122,
+        "left_letters": 6,
+        "right_letters": 10,
+        "context": "urlesuccesde[nos]affaireslaco"
+      }
+    ],
+    "488": [
+      {
+        "value": "on",
+        "source": "March continuation",
+        "group_index": 340,
+        "left_letters": 8,
+        "right_letters": 7,
+        "context": "usapprehensi[on]quejetachayd"
+      }
+    ],
+    "494": [
+      {
+        "value": "ou",
+        "source": "March continuation",
+        "group_index": 533,
+        "left_letters": 7,
+        "right_letters": 5,
+        "context": "partietcelui[ou]leroitrouver"
+      }
+    ],
+    "506": [
+      {
+        "value": "pe",
+        "source": "March continuation",
+        "group_index": 169,
+        "left_letters": 8,
+        "right_letters": 4,
+        "context": "modereesiles[pe]roitdesoncot"
+      },
+      {
+        "value": "pe",
+        "source": "May draft",
+        "group_index": 473,
+        "left_letters": 8,
+        "right_letters": 3,
+        "context": "ntavecelleet[pe]rsisteravrai"
+      }
+    ],
+    "511": [
+      {
+        "value": "pl",
+        "source": "May draft",
+        "group_index": 85,
+        "left_letters": 8,
+        "right_letters": 4,
+        "context": "epasdouterdu[pl]aisiravecleq"
+      },
+      {
+        "value": "lapl",
+        "source": "May draft",
+        "group_index": 240,
+        "left_letters": 5,
+        "right_letters": 5,
+        "context": "liaisonspour[lapl]anterensuite"
+      }
+    ],
+    "528": [
+      {
+        "value": "tre",
+        "source": "May draft",
+        "group_index": 167,
+        "left_letters": 6,
+        "right_letters": 3,
+        "context": "refaitconnoi[tre]queleursmaje"
+      }
+    ],
+    "541": [
+      {
+        "value": "qui",
+        "source": "March continuation",
+        "group_index": 201,
+        "left_letters": 7,
+        "right_letters": 10,
+        "context": "saucundetour[qui]nepourroitqu"
+      }
+    ],
+    "542": [
+      {
+        "value": "qui",
+        "source": "May draft",
+        "group_index": 105,
+        "left_letters": 3,
+        "right_letters": 7,
+        "context": "onapparances[qui]sepresentent"
+      }
+    ],
+    "546": [
+      {
+        "value": "quer",
+        "source": "May draft",
+        "group_index": 717,
+        "left_letters": 7,
+        "right_letters": 4,
+        "context": "rloindememar[quer]lamoindrecon"
+      }
+    ],
+    "548": [
+      {
+        "value": "quil",
+        "source": "March continuation",
+        "group_index": 279,
+        "left_letters": 6,
+        "right_letters": 5,
+        "context": "constitution[quil]convientetre"
+      }
+    ],
+    "565": [
+      {
+        "value": "ve",
+        "source": "May draft",
+        "group_index": 337,
+        "left_letters": 10,
+        "right_letters": 3,
+        "context": "espluspositi[ve]sdelintentio"
+      }
+    ],
+    "588": [
+      {
+        "value": "pro",
+        "source": "May draft",
+        "group_index": 411,
+        "left_letters": 7,
+        "right_letters": 2,
+        "context": "lepousserace[pro]jetauncertai"
+      }
+    ],
+    "590": [
+      {
+        "value": "que",
+        "source": "May draft",
+        "group_index": 733,
+        "left_letters": 5,
+        "right_letters": 4,
+        "context": "demeparlerce[que]jeveuxplutot"
+      }
+    ],
+    "595": [
+      {
+        "value": "sur",
+        "source": "March continuation",
+        "group_index": 545,
+        "left_letters": 3,
+        "right_letters": 7,
+        "context": "saplusgrande[sur]etedoitetrep"
+      },
+      {
+        "value": "sur",
+        "source": "May draft",
+        "group_index": 853,
+        "left_letters": 9,
+        "right_letters": 5,
+        "context": "egoriquement[sur]lessecoursqu"
+      }
+    ],
+    "599": [
+      {
+        "value": "le",
+        "source": "March continuation",
+        "group_index": 134,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "communiquant[le]sveritablesv"
+      }
+    ],
+    "602": [
+      {
+        "value": "ste",
+        "source": "May draft",
+        "group_index": 499,
+        "left_letters": 8,
+        "right_letters": 2,
+        "context": "ssonanciensi[ste]mevousjugesd"
+      }
+    ],
+    "603": [
+      {
+        "value": "sti",
+        "source": "March continuation",
+        "group_index": 275,
+        "left_letters": 3,
+        "right_letters": 6,
+        "context": "nsdenotrecon[sti]tutionquilco"
+      }
+    ],
+    "627": [
+      {
+        "value": "autra",
+        "source": "March continuation",
+        "group_index": 298,
+        "left_letters": 7,
+        "right_letters": 6,
+        "context": "faconaureste[autra]versdecesass"
+      }
+    ],
+    "630": [
+      {
+        "value": "tro",
+        "source": "March continuation",
+        "group_index": 152,
+        "left_letters": 5,
+        "right_letters": 7,
+        "context": "icememeavoit[tro]uveesaussiju"
+      },
+      {
+        "value": "tro",
+        "source": "March continuation",
+        "group_index": 536,
+        "left_letters": 5,
+        "right_letters": 7,
+        "context": "celuiouleroi[tro]uverasaplusg"
+      }
+    ],
+    "648": [
+      {
+        "value": "up",
+        "source": "March continuation",
+        "group_index": 78,
+        "left_letters": 4,
+        "right_letters": 9,
+        "context": "rcioisbeauco[up]delaconfiden"
+      }
+    ],
+    "654": [
+      {
+        "value": "ra",
+        "source": "March continuation",
+        "group_index": 381,
+        "left_letters": 4,
+        "right_letters": 9,
+        "context": "senpluslespe[ra]ncequelleavo"
+      }
+    ],
+    "663": [
+      {
+        "value": "vu",
+        "source": "March continuation",
+        "group_index": 141,
+        "left_letters": 3,
+        "right_letters": 12,
+        "context": "esveritables[vu]eslesquelles"
+      }
+    ],
+    "679": [
+      {
+        "value": "vous",
+        "source": "March continuation",
+        "group_index": 488,
+        "left_letters": 2,
+        "right_letters": 9,
+        "context": "senteniretje[vous]prometsdenep"
+      }
+    ],
+    "690": [
+      {
+        "value": "x",
+        "source": "March continuation",
+        "group_index": 265,
+        "left_letters": 8,
+        "right_letters": 8,
+        "context": "deremedierau[x]inconveniens"
+      }
+    ],
+    "701": [
+      {
+        "value": "s",
+        "source": "May draft",
+        "group_index": 66,
+        "left_letters": 3,
+        "right_letters": 9,
+        "context": "ousdevesasse[s]connoitremes"
+      }
+    ]
+  },
+  "promoted_before_june": {
+    "143": "b",
+    "115": "ag",
+    "630": "tro",
+    "506": "pe",
+    "396": "l",
+    "303": "g",
+    "595": "sur"
+  },
+  "june_value_checks": {
+    "351": [
+      {
+        "value": "je",
+        "source": "June holdout",
+        "group_index": 6,
+        "left_letters": 10,
+        "right_letters": 5,
+        "context": "rimoparceque[je]neveuxpasrev"
+      },
+      {
+        "value": "je",
+        "source": "June holdout",
+        "group_index": 454,
+        "left_letters": 6,
+        "right_letters": 6,
+        "context": "ssequantamoi[je]nevoisalumen"
+      }
+    ],
+    "690": [
+      {
+        "value": "x",
+        "source": "June holdout",
+        "group_index": 10,
+        "left_letters": 5,
+        "right_letters": 7,
+        "context": "cequejeneveu[x]pasreveiller"
+      }
+    ],
+    "396": [
+      {
+        "value": "l",
+        "source": "June holdout",
+        "group_index": 18,
+        "left_letters": 9,
+        "right_letters": 7,
+        "context": "sreveillerma[l]aproposlatte"
+      }
+    ],
+    "397": [
+      {
+        "value": "l",
+        "source": "June holdout",
+        "group_index": 23,
+        "left_letters": 7,
+        "right_letters": 3,
+        "context": "ermalapropos[l]attentiondum"
+      },
+      {
+        "value": "l",
+        "source": "June holdout",
+        "group_index": 477,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "peutavoirdai[l]leursetantpl"
+      }
+    ],
+    "494": [
+      {
+        "value": "ou",
+        "source": "June holdout",
+        "group_index": 148,
+        "left_letters": 6,
+        "right_letters": 9,
+        "context": "metrompefort[ou]elleconcerte"
+      }
+    ],
+    "590": [
+      {
+        "value": "suede",
+        "source": "June holdout",
+        "group_index": 172,
+        "left_letters": 2,
+        "right_letters": 7,
+        "context": "tifrancoisen[suede]parcequelleo"
+      }
+    ],
+    "144": [
+      {
+        "value": "b",
+        "source": "June holdout",
+        "group_index": 431,
+        "left_letters": 8,
+        "right_letters": 4,
+        "context": "tantquepossi[b]ledentreteni"
+      }
+    ]
+  },
+  "june_before": {
+    "fraction": 0.367235,
+    "letters": 538,
+    "blocks": [
+      "lumentpasquellesressourceslonpeutavoir",
+      "unautrecoteetquetousce",
+      "doispaslecacherellen",
+      "samajesteparlesplus",
+      "jusquauxpluspetit"
+    ]
+  },
+  "june_after": {
+    "fraction": 0.363823,
+    "letters": 533,
+    "blocks": [
+      "lumentpasquellesressourceslonpeutavoir",
+      "pasreveillermalaproposl",
+      "unautrecoteetquetousce",
+      "doispaslecacherellen",
+      "samajesteparlesplus"
+    ]
+  }
+}
