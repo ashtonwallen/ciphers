@@ -1,0 +1,185 @@
+# Progress log
+
+Each pipeline stage appends a timestamped line. `python run_all.py` resumes from whatever is already on disk.
+
+- 2026-11-05 (manual, before 09:46) project set up in existing uv scaffold (numpy, requests, pillow)
+- 2026-11-05 (manual, before 09:46) transcriptions: 3 sources parsed, discrepancies settled against the 1885 scan (data/transcriptions.md)
+- 2026-11-05 (manual, before 09:46) B2 reproduced: 759/763 with the calibrated pamphlet Declaration (results/b2_reproduction.json)
+- 2026-11-05 (manual, before 09:46) Gillogly check done (results/gillogly.json)
+- 2026-11-05 (manual, before 09:46) results/criteria.md written; no corpus text has been scored against B1/B3 yet
+- 2026-11-05 (manual, before 09:46) sha256(results/criteria.md) = 9097dbab794427f858cbd1302db3611812a6826862f63c6d7ea19fb662871428
+- 2026-11-05 09:46 criteria.md amendment A1 (rigid statistic kept; PC2 split into 0/2 slips); sha256 = f5cff970417645b1b976a8e63e2794016c9a2775cdeeaaf57cd8e4f25257b6bc
+- 2026-11-05 09:46:56 search start: 0 texts already done, 14 workers
+- 2026-11-05 10:00:57 search progress: 100 new texts in 841s
+- 2026-11-05 10:06:46 search start: 0 texts already done, 8 workers
+- 2026-11-05 10:08:16 search finished: 60 new texts this run, 60 total
+- 2026-11-05 10:08:26 search start: 60 texts already done, 12 workers
+- 2026-11-05 10:10:35 search finished: 80 new texts this run, 140 total
+- 2026-11-05 10:10 criteria.md amendment A2 (K=4, faster scoring; 127-text K=8 partial run discarded unread); sha256 = 34e685f8545302a3fbf887cb829815bb7b50498fa2534ea37cfdcf21d4fade39
+- 2026-11-05 10:11:09 search start: 140 texts already done, 10 workers
+- 2026-11-05 10:11:31 search finished: 10 new texts this run, 150 total
+- 2026-11-05 10:11:39 search start: 150 texts already done, 10 workers
+- 2026-11-05 10:14:05 search progress: 100 new texts in 145s
+- 2026-11-05 10:16:27 search progress: 200 new texts in 287s
+- 2026-11-05 10:18:37 search progress: 300 new texts in 418s
+- 2026-11-05 10:20:54 search progress: 400 new texts in 555s
+- 2026-11-05 10:23:18 search progress: 500 new texts in 698s
+- 2026-11-05 10:26:03 search progress: 600 new texts in 864s
+- 2026-11-05 10:28:25 search progress: 700 new texts in 1005s
+- 2026-11-05 10:30:49 search progress: 800 new texts in 1150s
+- 2026-11-05 10:33:10 search progress: 900 new texts in 1291s
+- 2026-11-05 10:35:34 search progress: 1000 new texts in 1434s
+- 2026-11-05 10:37:51 search progress: 1100 new texts in 1572s
+- 2026-11-05 10:40:29 search progress: 1200 new texts in 1730s
+- 2026-11-05 10:42:56 search progress: 1300 new texts in 1876s
+- 2026-11-05 10:45:17 search progress: 1400 new texts in 2017s
+- 2026-11-05 10:47:31 search progress: 1500 new texts in 2152s
+- 2026-11-05 10:49:12 search progress: 1600 new texts in 2253s
+- 2026-11-05 10:50:59 search progress: 1700 new texts in 2359s
+- 2026-11-05 10:53:08 search progress: 1800 new texts in 2489s
+- 2026-11-05 10:54:57 search progress: 1900 new texts in 2598s
+- 2026-11-05 10:57:33 search progress: 2000 new texts in 2754s
+- 2026-11-05 11:00:18 search progress: 2100 new texts in 2918s
+- 2026-11-05 11:02:57 search progress: 2200 new texts in 3078s
+- 2026-11-05 11:05:33 search progress: 2300 new texts in 3234s
+- 2026-11-05 11:07:59 search progress: 2400 new texts in 3380s
+- 2026-11-05 11:10:15 search progress: 2500 new texts in 3516s
+- 2026-11-05 11:12:28 search progress: 2600 new texts in 3648s
+- 2026-11-05 11:14:49 search progress: 2700 new texts in 3790s
+- 2026-11-05 11:17:23 search progress: 2800 new texts in 3944s
+- 2026-11-05 11:19:32 search progress: 2900 new texts in 4073s
+- 2026-11-05 11:21:36 search progress: 3000 new texts in 4196s
+- 2026-11-05 11:23:46 search progress: 3100 new texts in 4327s
+- 2026-11-05 11:25:54 search progress: 3200 new texts in 4455s
+- 2026-11-05 11:28:10 search progress: 3300 new texts in 4591s
+- 2026-11-05 11:30:25 search progress: 3400 new texts in 4725s
+- 2026-11-05 11:32:35 search progress: 3500 new texts in 4856s
+- 2026-11-05 11:34:54 search progress: 3600 new texts in 4994s
+- 2026-11-05 11:37:07 search progress: 3700 new texts in 5128s
+- 2026-11-05 11:39:26 search progress: 3800 new texts in 5266s
+- 2026-11-05 11:41:37 search progress: 3900 new texts in 5398s
+- 2026-11-05 11:43:40 search progress: 4000 new texts in 5521s
+- 2026-11-05 11:45:59 search progress: 4100 new texts in 5659s
+- 2026-11-05 11:48:17 search progress: 4200 new texts in 5798s
+- 2026-11-05 11:50:30 search progress: 4300 new texts in 5930s
+- 2026-11-05 11:52:43 search progress: 4400 new texts in 6064s
+- 2026-11-05 11:55:08 search progress: 4500 new texts in 6209s
+- 2026-11-05 11:57:23 search progress: 4600 new texts in 6344s
+- 2026-11-05 11:59:38 search progress: 4700 new texts in 6479s
+- 2026-11-05 12:01:59 search progress: 4800 new texts in 6620s
+- 2026-11-05 12:04:23 search progress: 4900 new texts in 6764s
+- 2026-11-05 12:06:53 search progress: 5000 new texts in 6914s
+- 2026-11-05 12:09:15 search progress: 5100 new texts in 7055s
+- 2026-11-05 12:11:33 search progress: 5200 new texts in 7193s
+- 2026-11-05 12:13:44 search progress: 5300 new texts in 7325s
+- 2026-11-05 12:15:52 search progress: 5400 new texts in 7453s
+- 2026-11-05 12:18:05 search progress: 5500 new texts in 7586s
+- 2026-11-05 12:20:10 search progress: 5600 new texts in 7710s
+- 2026-11-05 12:22:24 search progress: 5700 new texts in 7845s
+- 2026-11-05 12:24:27 search progress: 5800 new texts in 7967s
+- 2026-11-05 12:26:27 search progress: 5900 new texts in 8088s
+- 2026-11-05 12:28:34 search progress: 6000 new texts in 8215s
+- 2026-11-05 12:30:37 search progress: 6100 new texts in 8338s
+- 2026-11-05 12:32:47 search progress: 6200 new texts in 8468s
+- 2026-11-05 12:34:54 search progress: 6300 new texts in 8594s
+- 2026-11-05 12:36:57 search progress: 6400 new texts in 8717s
+- 2026-11-05 12:39:12 search progress: 6500 new texts in 8853s
+- 2026-11-05 12:41:27 search progress: 6600 new texts in 8988s
+- 2026-11-05 12:43:31 search progress: 6700 new texts in 9112s
+- 2026-11-05 12:45:40 search progress: 6800 new texts in 9240s
+- 2026-11-05 12:47:36 search progress: 6900 new texts in 9357s
+- 2026-11-05 12:48:26 search progress: 7000 new texts in 9407s
+- 2026-11-05 12:48:55 search progress: 7100 new texts in 9435s
+- 2026-11-05 12:49:30 search progress: 7200 new texts in 9471s
+- 2026-11-05 12:49:50 search finished: 7241 new texts this run, 7391 total
+- 2026-11-05 12:53:43 stage analyze done in 14s
+- 2026-11-05 12:53:43 stage report done in 0s
+- 2026-11-05 (manual) profile.json (3 encoder models), injection.json (600 synthetic ciphers) and the search were run as individual stages outside run_all.py; their outputs are the files run_all.py now skips
+- 2026-11-05 (manual) result: B1 and B3 no unit above tau; B2 control passes (11 units above tau, all copies of the Declaration)
+- 2026-11-05 19:40:13 amendment A3 added to criteria.md (secondary 90%-known-letters run), sha256 91161e79a9bceab2
+- 2026-11-05 19:41:02 search start (search_known90, min known letters 90%): 0 texts already done, 14 workers
+- 2026-11-05 19:43:09 search progress: 100 new texts in 126s
+- 2026-11-05 19:45:09 search progress: 200 new texts in 247s
+- 2026-11-05 19:47:27 search progress: 300 new texts in 385s
+- 2026-11-05 19:49:20 search progress: 400 new texts in 498s
+- 2026-11-05 19:51:31 search progress: 500 new texts in 629s
+- 2026-11-05 19:53:44 search progress: 600 new texts in 762s
+- 2026-11-05 19:54:31 stage injection_known90 done in 798s (run alongside the secondary search)
+- 2026-11-05 19:55:50 search progress: 700 new texts in 888s
+- 2026-11-05 19:57:58 search progress: 800 new texts in 1016s
+- 2026-11-05 19:59:54 search progress: 900 new texts in 1132s
+- 2026-11-05 20:02:08 search progress: 1000 new texts in 1266s
+- 2026-11-05 20:04:09 search progress: 1100 new texts in 1387s
+- 2026-11-05 20:06:13 search progress: 1200 new texts in 1511s
+- 2026-11-05 20:08:23 search progress: 1300 new texts in 1641s
+- 2026-11-05 20:10:29 search progress: 1400 new texts in 1767s
+- 2026-11-05 20:12:33 search progress: 1500 new texts in 1891s
+- 2026-11-05 20:14:25 search progress: 1600 new texts in 2003s
+- 2026-11-05 20:16:14 search progress: 1700 new texts in 2112s
+- 2026-11-05 20:17:12 search progress: 1800 new texts in 2170s
+- 2026-11-05 20:19:15 search progress: 1900 new texts in 2293s
+- 2026-11-05 20:20:38 search progress: 2000 new texts in 2376s
+- 2026-11-05 20:22:42 search progress: 2100 new texts in 2500s
+- 2026-11-05 20:24:49 search progress: 2200 new texts in 2627s
+- 2026-11-05 20:27:03 search progress: 2300 new texts in 2761s
+- 2026-11-05 20:29:11 search progress: 2400 new texts in 2889s
+- 2026-11-05 20:31:12 search progress: 2500 new texts in 3010s
+- 2026-11-05 20:33:21 search progress: 2600 new texts in 3139s
+- 2026-11-05 20:35:25 search progress: 2700 new texts in 3263s
+- 2026-11-05 20:37:29 search progress: 2800 new texts in 3387s
+- 2026-11-05 20:39:38 search progress: 2900 new texts in 3516s
+- 2026-11-05 20:41:48 search progress: 3000 new texts in 3646s
+- 2026-11-05 20:43:48 search progress: 3100 new texts in 3766s
+- 2026-11-05 20:45:34 search progress: 3200 new texts in 3872s
+- 2026-11-05 20:47:34 search progress: 3300 new texts in 3992s
+- 2026-11-05 20:49:30 search progress: 3400 new texts in 4108s
+- 2026-11-05 20:51:37 search progress: 3500 new texts in 4235s
+- 2026-11-05 20:53:44 search progress: 3600 new texts in 4361s
+- 2026-11-05 20:55:42 search progress: 3700 new texts in 4480s
+- 2026-11-05 20:57:59 search progress: 3800 new texts in 4617s
+- 2026-11-05 21:00:09 search progress: 3900 new texts in 4747s
+- 2026-11-05 21:02:23 search progress: 4000 new texts in 4881s
+- 2026-11-05 21:04:36 search progress: 4100 new texts in 5014s
+- 2026-11-05 21:06:55 search progress: 4200 new texts in 5152s
+- 2026-11-05 21:09:14 search progress: 4300 new texts in 5289s
+- 2026-11-05 21:12:01 search progress: 4400 new texts in 5417s
+- 2026-11-05 21:13:26 search progress: 4500 new texts in 5544s
+- 2026-11-05 21:15:37 search progress: 4600 new texts in 5675s
+- 2026-11-05 21:17:39 search progress: 4700 new texts in 5797s
+- 2026-11-05 21:19:44 search progress: 4800 new texts in 5922s
+- 2026-11-05 21:21:46 search progress: 4900 new texts in 6044s
+- 2026-11-05 21:23:51 search progress: 5000 new texts in 6169s
+- 2026-11-05 21:25:50 search progress: 5100 new texts in 6288s
+- 2026-11-05 21:27:55 search progress: 5200 new texts in 6413s
+- 2026-11-05 21:29:56 search progress: 5300 new texts in 6534s
+- 2026-11-05 21:32:00 search progress: 5400 new texts in 6658s
+- 2026-11-05 21:33:53 search progress: 5500 new texts in 6771s
+- 2026-11-05 21:35:53 search progress: 5600 new texts in 6891s
+- 2026-11-05 21:37:48 search progress: 5700 new texts in 7005s
+- 2026-11-05 21:39:47 search progress: 5800 new texts in 7125s
+- 2026-11-05 21:41:52 search progress: 5900 new texts in 7250s
+- 2026-11-05 21:43:45 search progress: 6000 new texts in 7363s
+- 2026-11-05 21:45:43 search progress: 6100 new texts in 7481s
+- 2026-11-05 21:47:37 search progress: 6200 new texts in 7595s
+- 2026-11-05 21:49:33 search progress: 6300 new texts in 7711s
+- 2026-11-05 21:51:33 search progress: 6400 new texts in 7831s
+- 2026-11-05 21:53:24 search progress: 6500 new texts in 7942s
+- 2026-11-05 21:55:26 search progress: 6600 new texts in 8064s
+- 2026-11-05 21:57:31 search progress: 6700 new texts in 8189s
+- 2026-11-05 21:59:34 search progress: 6800 new texts in 8311s
+- 2026-11-05 22:01:34 search progress: 6900 new texts in 8432s
+- 2026-11-05 22:03:29 search progress: 7000 new texts in 8547s
+- 2026-11-05 22:04:39 search progress: 7100 new texts in 8617s
+- 2026-11-05 22:05:22 search progress: 7200 new texts in 8660s
+- 2026-11-05 22:05:53 search progress: 7300 new texts in 8691s
+- 2026-11-05 22:06:25 search finished (search_known90): 7391 new texts this run, 7391 total
+- 2026-11-05 22:06:25 stage search_known90 done in 8723s
+- 2026-11-05 22:06:52 stage analyze done in 27s
+- 2026-11-05 22:06:52 stage report done in 0s
+- 2026-11-05 22:10:49 stage analyze done in 22s
+- 2026-11-05 22:11:06 stage confirm_known90 done in 17s
+- 2026-11-05 22:11:06 stage report done in 0s
+- 2026-11-05 22:12:09 stage analyze done in 22s
+- 2026-11-05 22:12:26 stage confirm_known90 done in 17s
+- 2026-11-05 22:12:26 stage report done in 0s
+- 2026-11-05 22:12:53 (manual) secondary result: B1 nothing above tau 7.23; B3 1 and B2 2 non-Declaration units above tau, all single-offset units that fail the 200-shuffle confirmation (z_200 0.9-2.4); 2-slip power 55% (B1-like), 81% (B3-like)

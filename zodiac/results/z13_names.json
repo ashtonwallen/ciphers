@@ -1,0 +1,359 @@
+{
+ "pattern_groups_1based": [
+  [
+   1,
+   12
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   5,
+   7,
+   9
+  ],
+  [
+   8,
+   13
+  ]
+ ],
+ "first_last": {
+  "combinations_of_length_13": 78089588,
+  "homophonic_fits": 21,
+  "strict_fits": 3,
+  "share_of_combos_fitting": 2.689218951955541e-07,
+  "frequency_weighted_share_fitting": 3.598444664273587e-08,
+  "top_by_commonness": [
+   "CHASTITY TRACY",
+   "ADRIANA HARRAH",
+   "RAELENE SEVERS",
+   "RAELENE SEGERS",
+   "EDDIE RESENDES",
+   "EARLE DESERRES",
+   "ELSIE HENEISEN",
+   "ESSIE HENEISEN",
+   "NEOMA MAGALONG",
+   "OSSIE HENERSON",
+   "NAOMA MAGALONG",
+   "THERESE HERETH",
+   "IMOGENE REVOIR",
+   "IMOGENE DEVOID",
+   "EARLENE REHRER",
+   "EARLENE NERREN",
+   "EARLENE SERRES",
+   "FLORENE FENOFF",
+   "SHAWANA HABASH",
+   "RAELENE SEBERS",
+   "LURLENE SEARLS"
+  ],
+  "strict_top": [
+   "CHASTITY TRACY",
+   "IMOGENE REVOIR",
+   "IMOGENE DEVOID"
+  ]
+ },
+ "first_initial_last": {
+  "homophonic_fits": 296,
+  "examples": [
+   "ESTHERE REITER",
+   "ASHLEYE MECHAM",
+   "ESTHERE REUTER",
+   "SHANNONE NEASE",
+   "ESTHERE RESTER",
+   "CASSIEI HIRSCH",
+   "EILEENE SEALES",
+   "EILEENE RESLER",
+   "ELLAA VANALLEN",
+   "ADRIANA HARRAH",
+   "ADRIANAM ABRAM",
+   "CHASTITYT LACY",
+   "ELLIOTO ROLLER",
+   "EULAA VANALLEN",
+   "MERCEDESE ARMS",
+   "ISRAELE NEGRIN",
+   "ASHLEEE MECHAM",
+   "ELINORO ROZIER",
+   "ELIJAHA RAPIER",
+   "ELLIOTO SOULES",
+   "ELLIOTO YOKLEY",
+   "TYESHAH SHEETS",
+   "TIESHAH SHEETS",
+   "ELINORO ROSIER",
+   "EARLENET EHRET"
+  ]
+ },
+ "first_middle_last_top1500": {
+  "homophonic_fits": 3057,
+  "examples": [
+   "ELLAALAN ALLEN",
+   "EULAALAN ALLEN",
+   "ALLENANN NOLAN",
+   "ANNSARA HANNAH",
+   "STEVEPETE WEST",
+   "AMYHELENE RYAN",
+   "ANNDANA HANNAH",
+   "ANNAANA HANNAH",
+   "MARYLULA LERMA",
+   "MARYLOLA LERMA",
+   "ALLANANN NOLAN",
+   "ANNTARA HANNAH",
+   "ELLENANN NOLEN",
+   "ANGELALYLE GAY",
+   "ANNEANA HANNAH",
+   "MARYLILA LERMA",
+   "ANNAADA HANNAH",
+   "ADRIANANA TRAN",
+   "MARYLELA LERMA",
+   "DENISESUSAN DU",
+   "DONNAPAT ARNDT",
+   "MARKLULA LERMA",
+   "MARKLOLA LERMA",
+   "RHODASARAH ORR",
+   "ANNKARA HANNAH"
+  ]
+ },
+ "english": {
+  "two_word_fits_top20k": 19,
+  "two_word_examples": [
+   "ALIVE VENETIAN",
+   "ASIDE VENETIAN",
+   "ALICE VENETIAN",
+   "ANIME VENETIAN",
+   "ALIKE VENETIAN",
+   "ARISE VENETIAN",
+   "AMINO COLONIAL",
+   "ANITA CANADIAN",
+   "ABIDE VENETIAN",
+   "AGILE VENETIAN",
+   "EXTRAS ADAPTED",
+   "ACHIEVE LETHAL",
+   "ATHLETE LETHAL",
+   "LEBANON ENABLE",
+   "PRAISES ESCAPE",
+   "OBSCENE NELSON",
+   "FESTIVITIES FT",
+   "HOSTILITIES HT",
+   "EXTRAVAGANT EG"
+  ],
+  "three_word_fits_top3k": 334,
+  "three_word_examples": [
+   "ASIAA CANADIAN",
+   "TOLDEYE HEALTH",
+   "TELLEYE HEALTH",
+   "UNITEDE MEDIUM",
+   "TCAUSES ESTATE",
+   "TALKEYE HEALTH",
+   "TURNPOP SPORTS",
+   "NEAREYE DEMAND",
+   "TERMPOP SPORTS",
+   "PCAUSES ESCAPE",
+   "CHIEFOF AFRICA",
+   "CHIEFIF AFRICA",
+   "EARTHOH SHARES",
+   "EARTHAH SHARES",
+   "SPENTIT STRESS",
+   "SPENTAT STRESS",
+   "SPENTST STRESS",
+   "SPENTET STRESS",
+   "SPENTFT STRESS",
+   "PLANSIS ESCAPE",
+   "PLANSAS ESCAPE",
+   "PLANSUS ESCAPE",
+   "PLANSVS ESCAPE",
+   "PLANSMS ESCAPE",
+   "TEAMSIS ESTATE",
+   "TEAMSAS ESTATE",
+   "TEAMSUS ESTATE",
+   "TEAMSVS ESTATE",
+   "TEAMSMS ESTATE",
+   "UNITEYE MEDIUM",
+   "SWEETIT STRESS",
+   "SWEETAT STRESS",
+   "SWEETST STRESS",
+   "SWEETET STRESS",
+   "SWEETFT STRESS",
+   "PLAYSIS ESCAPE",
+   "PLAYSAS ESCAPE",
+   "PLAYSUS ESCAPE",
+   "PLAYSVS ESCAPE",
+   "PLAYSMS ESCAPE",
+   "ESTATET STATES",
+   "TILLEYE HEALTH",
+   "EVILEYE SERIES",
+   "TEAUSES ESTATE",
+   "USEFULU MUSEUM",
+   "RAINNON ENTIRE",
+   "RAINMOM EMPIRE",
+   "TALKEDE HEALTH",
+   "DONSOLO SOUNDS",
+   "TALLEYE HEALTH",
+   "THATSIS ESTATE",
+   "THATSAS ESTATE",
+   "THATSUS ESTATE",
+   "THATSVS ESTATE",
+   "THATSMS ESTATE",
+   "DANSOLO SOUNDS",
+   "ERICEYE SERIES",
+   "MYESTATE THEME",
+   "SOESTATE THESE",
+   "MEESTATE THEME"
+  ]
+ },
+ "candidates": [
+  {
+   "name": "Arthur Leigh Allen",
+   "letters": 16,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Leigh Allen",
+   "letters": 10,
+   "fits": false,
+   "strict": false,
+   "note": "suspect, the name he went by"
+  },
+  {
+   "name": "Arthur Allen",
+   "letters": 11,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Richard Gaikowski",
+   "letters": 16,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Dick Gaikowski",
+   "letters": 13,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Gaikowski",
+   "letters": 9,
+   "fits": false,
+   "strict": false,
+   "note": "suspect surname"
+  },
+  {
+   "name": "Gary Poste",
+   "letters": 9,
+   "fits": false,
+   "strict": false,
+   "note": "Case Breakers suspect"
+  },
+  {
+   "name": "Gary Francis Poste",
+   "letters": 16,
+   "fits": false,
+   "strict": false,
+   "note": "Case Breakers suspect"
+  },
+  {
+   "name": "Lawrence Kane",
+   "letters": 12,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Lawrence Kaye",
+   "letters": 12,
+   "fits": false,
+   "strict": false,
+   "note": "Kane's other surname spelling"
+  },
+  {
+   "name": "Larry Kane",
+   "letters": 9,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Earl Van Best",
+   "letters": 11,
+   "fits": false,
+   "strict": false,
+   "note": "suspect (Stewart book)"
+  },
+  {
+   "name": "Earl Van Best Jr",
+   "letters": 13,
+   "fits": false,
+   "strict": false,
+   "note": "suspect (Stewart book)"
+  },
+  {
+   "name": "Ross Sullivan",
+   "letters": 12,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Rick Marshall",
+   "letters": 12,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Richard Marshall",
+   "letters": 15,
+   "fits": false,
+   "strict": false,
+   "note": "suspect"
+  },
+  {
+   "name": "Jack Tarrance",
+   "letters": 12,
+   "fits": false,
+   "strict": false,
+   "note": "suspect named by his stepson"
+  },
+  {
+   "name": "Marvin Merrill",
+   "letters": 13,
+   "fits": false,
+   "strict": false,
+   "note": "Alex Baber 2025 claimed Z13 solution"
+  },
+  {
+   "name": "Marvin Margolis",
+   "letters": 14,
+   "fits": false,
+   "strict": false,
+   "note": "Baber's suspect's birth name"
+  },
+  {
+   "name": "Paul Doerr",
+   "letters": 9,
+   "fits": false,
+   "strict": false,
+   "note": "suspect (2022 book)"
+  },
+  {
+   "name": "Louis Myers",
+   "letters": 10,
+   "fits": false,
+   "strict": false,
+   "note": "suspect (deathbed-confession story)"
+  },
+  {
+   "name": "Alfred E Neuman",
+   "letters": 13,
+   "fits": false,
+   "strict": false,
+   "note": "folk solution (Mad magazine)"
+  }
+ ]
+}

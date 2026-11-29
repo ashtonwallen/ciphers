@@ -1,0 +1,184 @@
+{
+  "baseline_corpus_words": 1568770,
+  "readings": {
+    "main (W,W primary)": {
+      "n_letters": 44,
+      "lines": [
+        "WRGOABABD",
+        "WTBIMPANETP",
+        "MLIABOAIAQC",
+        "ITTMTSAMSTGAB"
+      ],
+      "log10L": {
+        "uniform": -62.25882731071599,
+        "letters": -60.56626273368307,
+        "initials": -55.013724972053524,
+        "initial_bigram": -54.31987848204359,
+        "initials[KJV Bible]": -56.14075967421102,
+        "initials[Poetry anthologies]": -54.89484617379853,
+        "initials[Shakespeare]": -54.78788875910308
+      },
+      "log10_LR": {
+        "initials_vs_letters": 5.552537761629544,
+        "initials_vs_uniform": 7.24510233866247,
+        "letters_vs_uniform": 1.6925645770329254,
+        "bigram_vs_unigram_initials": 0.6938464900099319
+      }
+    },
+    "main (M,M variant)": {
+      "n_letters": 44,
+      "lines": [
+        "MRGOABABD",
+        "MTBIMPANETP",
+        "MLIABOAIAQC",
+        "ITTMTSAMSTGAB"
+      ],
+      "log10L": {
+        "uniform": -62.25882731071599,
+        "letters": -60.53723493740349,
+        "initials": -55.50129526101627,
+        "initial_bigram": -54.9083256092876,
+        "initials[KJV Bible]": -56.54704522463038,
+        "initials[Poetry anthologies]": -55.213747956843,
+        "initials[Shakespeare]": -54.8553048857418
+      },
+      "log10_LR": {
+        "initials_vs_letters": 5.035939676387223,
+        "initials_vs_uniform": 6.757532049699726,
+        "letters_vs_uniform": 1.7215923733125038,
+        "bigram_vs_unigram_initials": 0.5929696517286658
+      }
+    },
+    "full incl. struck line": {
+      "n_letters": 50,
+      "lines": [
+        "WRGOABABD",
+        "MLIAOI",
+        "WTBIMPANETP",
+        "MLIABOAIAQC",
+        "ITTMTSAMSTGAB"
+      ],
+      "log10L": {
+        "uniform": -70.7486673985409,
+        "letters": -68.11879638201378,
+        "initials": -62.54342073087763,
+        "initial_bigram": -62.0804886088537,
+        "initials[KJV Bible]": -63.72710232432239,
+        "initials[Poetry anthologies]": -62.37887763768818,
+        "initials[Shakespeare]": -62.157457263049984
+      },
+      "log10_LR": {
+        "initials_vs_letters": 5.575375651136156,
+        "initials_vs_uniform": 8.205246667663275,
+        "letters_vs_uniform": 2.629871016527119,
+        "bigram_vs_unigram_initials": 0.4629321220239291
+      }
+    }
+  },
+  "null_LR_initials_vs_letters": {
+    "code": 5.552537761629544,
+    "letters_generated": {
+      "mean": -5.285750139387496,
+      "p95": -1.4659068402170867,
+      "pct_below_code": 100.0
+    },
+    "initials_generated": {
+      "mean": 4.279056597925682,
+      "p2_5": 0.7964327567324724,
+      "p97_5": 7.503092565337799,
+      "pct_below_code": 76.81
+    }
+  },
+  "reproduced_initials_better": true,
+  "null_LR_bigram_vs_unigram": {
+    "code": 0.6938464900099319,
+    "pct_of_bigram_generated_below_code": 59.4,
+    "pct_of_shuffled_unigram_below_code": 96.1,
+    "bigram_generated_mean": 0.5328590683167383,
+    "unigram_generated_mean": -0.5157930967473205
+  },
+  "code_counts": {
+    "A": 8,
+    "B": 5,
+    "C": 1,
+    "D": 1,
+    "E": 1,
+    "F": 0,
+    "G": 2,
+    "H": 0,
+    "I": 4,
+    "J": 0,
+    "K": 0,
+    "L": 1,
+    "M": 4,
+    "N": 1,
+    "O": 2,
+    "P": 2,
+    "Q": 1,
+    "R": 1,
+    "S": 2,
+    "T": 6,
+    "U": 0,
+    "V": 0,
+    "W": 2,
+    "X": 0,
+    "Y": 0,
+    "Z": 0
+  },
+  "expected_counts_initials": {
+    "A": 4.74,
+    "B": 2.04,
+    "C": 1.79,
+    "D": 1.32,
+    "E": 0.88,
+    "F": 1.81,
+    "G": 0.95,
+    "H": 3.1,
+    "I": 2.84,
+    "J": 0.2,
+    "K": 0.26,
+    "L": 1.12,
+    "M": 1.8,
+    "N": 0.89,
+    "O": 2.76,
+    "P": 1.17,
+    "Q": 0.1,
+    "R": 1.03,
+    "S": 3.35,
+    "T": 7.23,
+    "U": 0.54,
+    "V": 0.3,
+    "W": 3.16,
+    "X": 0.01,
+    "Y": 0.59,
+    "Z": 0.01
+  },
+  "expected_counts_letters": {
+    "A": 3.53,
+    "B": 0.67,
+    "C": 1.09,
+    "D": 1.99,
+    "E": 5.62,
+    "F": 0.98,
+    "G": 0.99,
+    "H": 2.79,
+    "I": 2.96,
+    "J": 0.06,
+    "K": 0.37,
+    "L": 1.86,
+    "M": 1.1,
+    "N": 2.92,
+    "O": 3.21,
+    "P": 0.77,
+    "Q": 0.04,
+    "R": 2.64,
+    "S": 2.71,
+    "T": 4.09,
+    "U": 1.23,
+    "V": 0.39,
+    "W": 1.07,
+    "X": 0.06,
+    "Y": 0.8,
+    "Z": 0.05
+  }
+}

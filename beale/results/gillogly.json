@@ -1,0 +1,549 @@
+{
+ "B1|beale_calibrated": {
+  "key": "beale_calibrated",
+  "decoded": "sbs?etfa?gcdottucwwtwtaaisdbtidtt?wtabaabadaaabbcdeffiflkigpeamnpwchoooallpmotamanhabbbccccddeaosdstontftatpocacbcddeletpftbthiffehuubtjtttihpaoaosataott?mnmptaaarbopjdtt??tsbcoidafacpnrbabcdefghiijklmmnohppowtaombblsoesaoosispctaolbtflhtoasgowtenclcassaastatolhtawgfeaafbacattwhbttaaoetsafaasbstciarcabtotottdonhwtstehitoatstwttsofdastaahsiwcpcwtotlinieeittdattpiufaerfabptcttoidnattoatsti??atnatwnwttocwtotpatsotebttrahbtogtwcdrolitiahlwaas?bostafaewcm?otowltowcctewtafoaawettttothrisuethacuao?poihrmsstrasnitpctiowftf",
+  "n_shuffle": 100000,
+  "stats": {
+   "R0": {
+    "R": 17,
+    "start": 187,
+    "window": "abcdefghiijklmmno",
+    "numbers": [
+     147,
+     436,
+     195,
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106
+    ],
+    "null_mean": 6.22104,
+    "null_p99": 9.0,
+    "null_max": 12,
+    "shuffle_p": 9.99990000099999e-06,
+    "shuffle_ge": 0,
+    "iid_union_bound_p": 5.397121452656222e-08
+   },
+   "R1": {
+    "R": 20,
+    "start": 187,
+    "window": "abcdefghiijklmmnohpp",
+    "numbers": [
+     147,
+     436,
+     195,
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106,
+     301,
+     13,
+     408
+    ],
+    "null_mean": 9.30269,
+    "null_p99": 12.0,
+    "null_max": 17,
+    "shuffle_p": 9.99990000099999e-06,
+    "shuffle_ge": 0,
+    "iid_union_bound_p": 5.64835688578647e-07
+   },
+   "R2": {
+    "R": 22,
+    "start": 187,
+    "window": "abcdefghiijklmmnohppow",
+    "numbers": [
+     147,
+     436,
+     195,
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106,
+     301,
+     13,
+     408,
+     680,
+     93
+    ],
+    "null_mean": 12.08838,
+    "null_p99": 16.0,
+    "null_max": 20,
+    "shuffle_p": 9.99990000099999e-06,
+    "shuffle_ge": 0,
+    "iid_union_bound_p": 8.853725455534226e-06
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 4,
+   "iid_expected": 0.9282815818889446,
+   "poisson_p_ge": 0.014902194112256573,
+   "shuffle_mean": 0.4556,
+   "shuffle_max": 4,
+   "shuffle_p": 0.0005998800239952009
+  }
+ },
+ "B3|beale_calibrated": {
+  "key": "beale_calibrated",
+  "decoded": "aichreiharhtosttdaadlataocttawtpaeewdttboafrmadhdnfoebotaabmpsotamaiatsboeiinrantaleehmtaogitseaasrwthoeabttreaaccttdcgaatrtwtpdiphbeofoaetobtdmmatwsaccstttebawasttaaanhrttjboltdcatsotnottncteanbtiofsatagiswrfathaoawtwptthattelisolswtcohattwoeeawpaolhfwraatawitaohocgdrtfemfbasaaatecoctaraenttarotmtboahftonaeattmtwbstuigsboawlhsgctdckpedbcscwtcgrocrtowmtsftbstmuetttotbedaeteatrtoadtttotstiwphtpootfwbrtndwwscjbwheragbtlgetutattrelbptatwrgawpmgsttgittwtdjftthctwtlcgertscctmttoroorpswdtbtloetaaittpdsattrctbitagqoaacbctdmtotttrbwstsoohstwthroecaeootewwafslwwecrcmitoowtrehosnewtndrcsiitrflbcowntbotslttaaeattfobwhrgod",
+  "n_shuffle": 10000,
+  "stats": {
+   "R0": {
+    "R": 7,
+    "start": 149,
+    "window": "accsttt",
+    "numbers": [
+     27,
+     21,
+     84,
+     35,
+     54,
+     109,
+     128
+    ],
+    "null_mean": 6.5435,
+    "null_p99": 9.0,
+    "null_max": 15,
+    "shuffle_p": 0.45885411458854114,
+    "shuffle_ge": 4588,
+    "iid_union_bound_p": 0.8018218208704418
+   },
+   "R1": {
+    "R": 9,
+    "start": 53,
+    "window": "botaabmps",
+    "numbers": [
+     18,
+     136,
+     68,
+     317,
+     28,
+     90,
+     82,
+     304,
+     71
+    ],
+    "null_mean": 9.7355,
+    "null_p99": 13.0,
+    "null_max": 18,
+    "shuffle_p": 0.908009199080092,
+    "shuffle_ge": 9080,
+    "iid_union_bound_p": 1.0
+   },
+   "R2": {
+    "R": 12,
+    "start": 160,
+    "window": "asttaaanhrtt",
+    "numbers": [
+     81,
+     217,
+     64,
+     55,
+     83,
+     116,
+     251,
+     269,
+     311,
+     96,
+     54,
+     32
+    ],
+    "null_mean": 12.6484,
+    "null_p99": 16.0,
+    "null_max": 23,
+    "shuffle_p": 0.8378162183781622,
+    "shuffle_ge": 8378,
+    "iid_union_bound_p": 1.0
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 0,
+   "iid_expected": 1.2988216646919302,
+   "poisson_p_ge": 1,
+   "shuffle_mean": 0.7484,
+   "shuffle_max": 5,
+   "shuffle_p": 1.0
+  }
+ },
+ "B2|beale_calibrated": {
+  "key": "beale_calibrated",
+  "decoded": "ihavedepositedinthecountyofbedfordaboutfourmilesfrombufordsinanexcavationorvaultsixfeetbelowthesurfaceofthegroundthefollowingarticlesbelongingjointlytothepartieswhosenamesaregiveninnumberthreeherewiththefirstdepositconsistcdoftenhundredandfourteenpoundsofgoldandthirtyeighthundredandtwelvepoundsofsilverdepositednoveighteennineteenthesecondwasmadedeceighteentwentyoneandconsistedofnineteenhundredandsevenpoundsofgoldandtwelvehundredandeightyeightofsilveralsojewelsobtainedinstlouisinexchangetosavetransportationandvaluedatthirteenrhousanddollarstheaboveissecurelypackedinironpotswithironcoversthevaultisroughlylinedwithstoneandthevesselsrestonsolidstoneandarecoveredwithotherspapernumberonedescribesthcexactlocalityofthevarltsothatnodifficultywillbehadinfindingit",
+  "n_shuffle": 10000,
+  "stats": {
+   "R0": {
+    "R": 6,
+    "start": 202,
+    "window": "efirst",
+    "numbers": [
+     575,
+     122,
+     154,
+     248,
+     110,
+     61
+    ],
+    "null_mean": 6.3428,
+    "null_p99": 9.0,
+    "null_max": 11,
+    "shuffle_p": 0.8846115388461154,
+    "shuffle_ge": 8846,
+    "iid_union_bound_p": 1.0
+   },
+   "R1": {
+    "R": 9,
+    "start": 202,
+    "window": "efirstdep",
+    "numbers": [
+     575,
+     122,
+     154,
+     248,
+     110,
+     61,
+     52,
+     33,
+     30
+    ],
+    "null_mean": 9.5015,
+    "null_p99": 12.0,
+    "null_max": 16,
+    "shuffle_p": 0.8767123287671232,
+    "shuffle_ge": 8767,
+    "iid_union_bound_p": 1.0
+   },
+   "R2": {
+    "R": 12,
+    "start": 352,
+    "window": "ghteentwenty",
+    "numbers": [
+     270,
+     20,
+     39,
+     7,
+     33,
+     44,
+     22,
+     40,
+     7,
+     10,
+     3,
+     811
+    ],
+    "null_mean": 12.3775,
+    "null_p99": 16.0,
+    "null_max": 20,
+    "shuffle_p": 0.7866213378662134,
+    "shuffle_ge": 7866,
+    "iid_union_bound_p": 1.0
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 0,
+   "iid_expected": 0.8981248558567739,
+   "poisson_p_ge": 1,
+   "shuffle_mean": 0.584,
+   "shuffle_max": 6,
+   "shuffle_p": 1.0
+  }
+ },
+ "B1|gutenberg_mechanical": {
+  "key": "gutenberg_mechanical",
+  "decoded": "scs?etfa?gcdottucwitwtaaiwdbiidtt?wtfatbbctaaabwctltfiflkilpeaabpwchotoaptpmoralanhaabbccacddeaosdsfhntftatpocacbcddluerifpbthifoehuubtatttihpaoalsatawttomoapaaaaraapjdrt??tsbcocdaaacpnrbabfdefghiijklmmnohppcwtaamablsoessoimispftaotbtfthtoaoghwtenmlcaasaattarofttawgfesauwarlttahhttasoathafaascstaijrcabtotvtwdcnhwtsteoihoatstwttsoifsstaaspiwcpcwsottipiesittdattpiufslrfabptchaaitnattoststp??atdatwoattncwtompatsotecttfwobsogfwcdrolitibhtwaah?bwstafaewcd?obowltoimctewtafoaittttttoshristettecuso?tlihrlwstrasnitpcbwleftu",
+  "n_shuffle": 100000,
+  "stats": {
+   "R0": {
+    "R": 14,
+    "start": 190,
+    "window": "defghiijklmmno",
+    "numbers": [
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106
+    ],
+    "null_mean": 6.22161,
+    "null_p99": 9.0,
+    "null_max": 12,
+    "shuffle_p": 9.99990000099999e-06,
+    "shuffle_ge": 0,
+    "iid_union_bound_p": 7.448960350476636e-06
+   },
+   "R1": {
+    "R": 17,
+    "start": 187,
+    "window": "abfdefghiijklmmno",
+    "numbers": [
+     147,
+     436,
+     195,
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106
+    ],
+    "null_mean": 9.30262,
+    "null_p99": 12.0,
+    "null_max": 18,
+    "shuffle_p": 2.999970000299997e-05,
+    "shuffle_ge": 2,
+    "iid_union_bound_p": 5.074519814627655e-05
+   },
+   "R2": {
+    "R": 20,
+    "start": 187,
+    "window": "abfdefghiijklmmnohpp",
+    "numbers": [
+     147,
+     436,
+     195,
+     320,
+     37,
+     122,
+     113,
+     6,
+     140,
+     8,
+     120,
+     305,
+     42,
+     58,
+     461,
+     44,
+     106,
+     301,
+     13,
+     408
+    ],
+    "null_mean": 12.09861,
+    "null_p99": 16.0,
+    "null_max": 20,
+    "shuffle_p": 2.999970000299997e-05,
+    "shuffle_ge": 2,
+    "iid_union_bound_p": 0.00013560275643570565
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 3,
+   "iid_expected": 0.9097636288941414,
+   "poisson_p_ge": 0.06447418788484827,
+   "shuffle_mean": 0.4516,
+   "shuffle_max": 4,
+   "shuffle_p": 0.009998000399920015
+  }
+ },
+ "B3|gutenberg_mechanical": {
+  "key": "gutenberg_mechanical",
+  "decoded": "aichreiharhtosttdaadlataocttawtpseewdttboafrmathdnfoebotaabmpsobtlaiatsboeiinrantaleehmtaogitmeaasrethoeabttreaaccttdcgaatrtwtidiphbeofoasfobtdmmatwtaccstttebawatttaaanhrttjbolrtcarsotnottncteanbtiooaetagiswrfathuoawtwptthattetisolswtcohatteoeeawpaolhltrtetawisbohocgdrtfemfbasaaatecoctaraenttarotlscotsftonaeattaswbstuigmboewtptlatdckofdbcscwtcgrocrmewmtsftbwtmuatttosbedaeteatrtosdtttotwtitphbpvotfwbrtndwwscjbwherbgbtlgttuettwralbitatwrgawpmgpttgittwtdjftthcswtlcgertstatmoaoroorptwdtbtloetaaittpdaerarctbitaaotuecbctdmtotttrbdmtwoohstdthrafcmenoatwwafslwwecrcmitaedtrehosnewtndrctiibaoachointbotalttaaeostfcbwhbala",
+  "n_shuffle": 10000,
+  "stats": {
+   "R0": {
+    "R": 7,
+    "start": 149,
+    "window": "accsttt",
+    "numbers": [
+     27,
+     21,
+     84,
+     35,
+     54,
+     109,
+     128
+    ],
+    "null_mean": 6.5381,
+    "null_p99": 9.0,
+    "null_max": 14,
+    "shuffle_p": 0.44915508449155084,
+    "shuffle_ge": 4491,
+    "iid_union_bound_p": 0.7880526937935147
+   },
+   "R1": {
+    "R": 10,
+    "start": 599,
+    "window": "alttaaeost",
+    "numbers": [
+     181,
+     101,
+     39,
+     86,
+     103,
+     116,
+     138,
+     164,
+     212,
+     218
+    ],
+    "null_mean": 9.7345,
+    "null_p99": 13.0,
+    "null_max": 16,
+    "shuffle_p": 0.5356464353564644,
+    "shuffle_ge": 5356,
+    "iid_union_bound_p": 1.0
+   },
+   "R2": {
+    "R": 13,
+    "start": 596,
+    "window": "botalttaaeost",
+    "numbers": [
+     18,
+     46,
+     137,
+     181,
+     101,
+     39,
+     86,
+     103,
+     116,
+     138,
+     164,
+     212,
+     218
+    ],
+    "null_mean": 12.6365,
+    "null_p99": 16.0,
+    "null_max": 21,
+    "shuffle_p": 0.49395060493950604,
+    "shuffle_ge": 4939,
+    "iid_union_bound_p": 1.0
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 1,
+   "iid_expected": 1.274309354191562,
+   "poisson_p_ge": 0.720375977293181,
+   "shuffle_mean": 0.7512,
+   "shuffle_max": 5,
+   "shuffle_p": 0.5378924215156968
+  }
+ },
+ "B2|gutenberg_mechanical": {
+  "key": "gutenberg_mechanical",
+  "decoded": "iharedeposctedinthecopntfolbedoortaboutfourmilesfrombulordsinanehcarationorraultsihfestbelowthesurlacsofthsgtoundthsfotlowingarticissbeaongingjoiptlftothepartfeswhoslnamfsategireoinnumberthrflhatewiththafirstdepositcootistcdoftenhpodredandloprteenpouttrofgoldaodtsirtfeightsupdtedandtweirepoundsofsilrerdepositednoreighteennineteenthesecondwaoabdsdecfighteentwentfonlbntaonsistadohninetflnhutdredandserenpoundsoogoldbodtwelrehundtedaodeightfeightofsilreraisoaewelsobtainedinsttouitinehchangetosbrstransportationaodraluetasthirteeorhousanddollarstheaboreissecutflfpacksdinitonpotswitswroocorerstheraultisrougslflinedwttsstoneandtheresselrrestonsolidstoneandarecorsrfdwishothatspapernuaberonedescrialrthcahaatlocalitfootsararltoothatnodifoicultfwillcesadtofindingit",
+  "n_shuffle": 10000,
+  "stats": {
+   "R0": {
+    "R": 6,
+    "start": 202,
+    "window": "afirst",
+    "numbers": [
+     575,
+     122,
+     154,
+     248,
+     110,
+     61
+    ],
+    "null_mean": 6.3547,
+    "null_p99": 9.0,
+    "null_max": 13,
+    "shuffle_p": 0.8918108189181082,
+    "shuffle_ge": 8918,
+    "iid_union_bound_p": 1.0
+   },
+   "R1": {
+    "R": 10,
+    "start": 238,
+    "window": "dloprteenp",
+    "numbers": [
+     63,
+     196,
+     12,
+     239,
+     112,
+     3,
+     49,
+     79,
+     353,
+     105
+    ],
+    "null_mean": 9.5086,
+    "null_p99": 12.0,
+    "null_max": 17,
+    "shuffle_p": 0.44085591440855915,
+    "shuffle_ge": 4408,
+    "iid_union_bound_p": 0.9089698925942169
+   },
+   "R2": {
+    "R": 12,
+    "start": 236,
+    "window": "andloprteenp",
+    "numbers": [
+     51,
+     44,
+     63,
+     196,
+     12,
+     239,
+     112,
+     3,
+     49,
+     79,
+     353,
+     105
+    ],
+    "null_mean": 12.3678,
+    "null_p99": 16.0,
+    "null_max": 20,
+    "shuffle_p": 0.7822217778222178,
+    "shuffle_ge": 7822,
+    "iid_union_bound_p": 1.0
+   }
+  },
+  "windows_len10_k1": {
+   "observed": 1,
+   "iid_expected": 0.919819665847994,
+   "poisson_p_ge": 0.6014090858417636,
+   "shuffle_mean": 0.5706,
+   "shuffle_max": 5,
+   "shuffle_p": 0.4403119376124775
+  }
+ }
+}

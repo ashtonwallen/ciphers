@@ -1,0 +1,105 @@
+{
+ "sequences": {
+  "Resistor colour code (RMA, 1920s)": {
+   "letters": "BBROYGBVGW",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.3595
+  },
+  "Spectrum / rainbow (ROYGBIV)": {
+   "letters": "ROYGBIV",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.2835,
+   "null_mean": 1.2925
+  },
+  "Planets in order (9, after 1930)": {
+   "letters": "MVEMJSUNP",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.151
+  },
+  "Treble staff lines (Every Good Boy...)": {
+   "letters": "EGBDF",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.1815,
+   "null_mean": 1.186
+  },
+  "Treble staff spaces": {
+   "letters": "FACE",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.378
+  },
+  "Order of sharps": {
+   "letters": "FCGDAEB",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.3655,
+   "null_mean": 1.3835
+  },
+  "Order of flats": {
+   "letters": "BEADGCF",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.393
+  },
+  "Cranial nerves (On Old Olympus...)": {
+   "letters": "OOOTTAFVGVAH",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.9555,
+   "null_mean": 2.217
+  },
+  "Taxonomic ranks": {
+   "letters": "KPCOFGS",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.3235,
+   "null_mean": 1.3365
+  },
+  "Great Lakes (HOMES)": {
+   "letters": "HOMES",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.3735
+  },
+  "Reactance (ELI the ICE man)": {
+   "letters": "ELIICE",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.3635,
+   "null_mean": 1.3795
+  },
+  "Navigation buoyage (Red Right Returning)": {
+   "letters": "RRR",
+   "longest_run_matched": 1,
+   "p_null_ge": 0.7065,
+   "null_mean": 0.733
+  },
+  "Phonetic alphabet RAF 1924-42 (Ace Beer Charlie...)": {
+   "letters": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.859,
+   "null_mean": 1.915
+  },
+  "Cardinal compass points clockwise": {
+   "letters": "NESW",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.3075,
+   "null_mean": 1.3165
+  },
+  "Thirty-two compass points (initial letters)": {
+   "letters": "NNNNNNEEEEEEESSSSSSSSSSSWWWWWWWWWN",
+   "longest_run_matched": 2,
+   "p_null_ge": 0.5955,
+   "null_mean": 1.676
+  },
+  "Notes of the major scale (sol-fa)": {
+   "letters": "DRMFSLTD",
+   "longest_run_matched": 1,
+   "p_null_ge": 1.0,
+   "null_mean": 1.616
+  }
+ },
+ "structural": {
+  "Horse-racing bet notation": "Contemporary SP/tote records and bookmakers' tickets give stakes and odds as numerals (e.g. 5/2, 10/-) and race/horse numbers as digits. The code has no digits, fractions or currency marks. An all-letter scheme (horse-name initials) cannot be tested without a 1948 race card corpus, which is not available as open data.",
+  "Telegraphic codes (commercial code books, Q-codes)": "Commercial code words are pronounceable 5-letter groups (e.g. ABC/Bentley's) and Q-codes are 3-letter groups starting with Q. The code's lines are 6-13 letters with no fixed grouping. Its single Q is followed by C, which is not a valid Q-code start (QA-QU). Neither fits.",
+  "Nautical shorthand (signal flags, log abbreviations)": "International Code signal hoists are 1-4 letter groups. Log abbreviations mix letters and numbers (courses, bearings). No grouping or numerals are present."
+ }
+}

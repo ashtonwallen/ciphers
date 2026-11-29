@@ -1,0 +1,106 @@
+{
+ "sites": {
+  "Lake Herman Rd (Dec 1968)": {
+   "true_bearing": 319.37,
+   "magnetic_bearing": 302.62,
+   "magnetic_bearing_radians": 5.282,
+   "miles": 19.42,
+   "map_inches": 3.03
+  },
+  "Blue Rock Springs (Jul 1969)": {
+   "true_bearing": 318.46,
+   "magnetic_bearing": 301.71,
+   "magnetic_bearing_radians": 5.266,
+   "miles": 23.05,
+   "map_inches": 3.6
+  },
+  "Lake Berryessa (Sep 1969)": {
+   "true_bearing": 339.83,
+   "magnetic_bearing": 323.08,
+   "magnetic_bearing_radians": 5.639,
+   "miles": 50.26,
+   "map_inches": 7.85
+  },
+  "Presidio Heights (Oct 1969)": {
+   "true_bearing": 258.0,
+   "magnetic_bearing": 241.25,
+   "magnetic_bearing_radians": 4.211,
+   "miles": 30.25,
+   "map_inches": 4.73
+  },
+  "Kathleen Johns, Hwy 132 (Mar 1970)": {
+   "true_bearing": 116.18,
+   "magnetic_bearing": 99.43,
+   "magnetic_bearing_radians": 1.735,
+   "miles": 39.28,
+   "map_inches": 6.14
+  }
+ },
+ "pairs": [
+  {
+   "a": "Blue Rock Springs (Jul 1969)",
+   "b": "Presidio Heights (Oct 1969)",
+   "angle_deg": 60.46,
+   "off_1rad_deg": 3.16
+  },
+  {
+   "a": "Lake Herman Rd (Dec 1968)",
+   "b": "Presidio Heights (Oct 1969)",
+   "angle_deg": 61.37,
+   "off_1rad_deg": 4.07
+  },
+  {
+   "a": "Lake Berryessa (Sep 1969)",
+   "b": "Presidio Heights (Oct 1969)",
+   "angle_deg": 81.83,
+   "off_1rad_deg": 24.53
+  },
+  {
+   "a": "Blue Rock Springs (Jul 1969)",
+   "b": "Lake Berryessa (Sep 1969)",
+   "angle_deg": 21.37,
+   "off_1rad_deg": 35.93
+  },
+  {
+   "a": "Lake Herman Rd (Dec 1968)",
+   "b": "Lake Berryessa (Sep 1969)",
+   "angle_deg": 20.46,
+   "off_1rad_deg": 36.84
+  },
+  {
+   "a": "Lake Herman Rd (Dec 1968)",
+   "b": "Blue Rock Springs (Jul 1969)",
+   "angle_deg": 0.91,
+   "off_1rad_deg": 56.39
+  },
+  {
+   "a": "Lake Berryessa (Sep 1969)",
+   "b": "Kathleen Johns, Hwy 132 (Mar 1970)",
+   "angle_deg": 136.35,
+   "off_1rad_deg": 79.05
+  },
+  {
+   "a": "Presidio Heights (Oct 1969)",
+   "b": "Kathleen Johns, Hwy 132 (Mar 1970)",
+   "angle_deg": 141.82,
+   "off_1rad_deg": 84.52
+  },
+  {
+   "a": "Lake Herman Rd (Dec 1968)",
+   "b": "Kathleen Johns, Hwy 132 (Mar 1970)",
+   "angle_deg": 156.81,
+   "off_1rad_deg": 99.51
+  },
+  {
+   "a": "Blue Rock Springs (Jul 1969)",
+   "b": "Kathleen Johns, Hwy 132 (Mar 1970)",
+   "angle_deg": 157.72,
+   "off_1rad_deg": 100.42
+  }
+ ],
+ "closest_pair_off_1rad_deg": 3.16,
+ "p_random_sites_pair_this_close": 0.313955,
+ "closest_magnetic_bearing_to_whole_radian_deg": 12.07,
+ "p_random_sites_magnetic_this_close": 0.92781,
+ "note": "coordinates approximate (+-1 km); null draws bearings uniformly over the observed sector +-20 deg"
+}

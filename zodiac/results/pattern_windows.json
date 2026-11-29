@@ -1,0 +1,105 @@
+{
+ "Z13 homophonic": {
+  "windows": 28237242,
+  "fits": 26,
+  "distinct_fits": 18,
+  "word_aligned_fits": 3,
+  "distinct_word_aligned": 2,
+  "rate": 9.207698117259468e-07,
+  "examples_word_aligned": [
+   "IIIIIIIIIIIII",
+   "ONTHEDEFEATOF"
+  ]
+ },
+ "Z13 strict": {
+  "windows": 28237242,
+  "fits": 2,
+  "distinct_fits": 2,
+  "word_aligned_fits": 1,
+  "distinct_word_aligned": 1,
+  "rate": 7.082844705584207e-08,
+  "examples_word_aligned": [
+   "ONTHEDEFEATOF"
+  ]
+ },
+ "Z13 homophonic+Z408key": {
+  "windows": 28237242,
+  "fits": 0,
+  "distinct_fits": 0,
+  "word_aligned_fits": 0,
+  "distinct_word_aligned": 0,
+  "rate": 0.0,
+  "examples_word_aligned": []
+ },
+ "Z13 homophonic+Z340key": {
+  "windows": 28237242,
+  "fits": 0,
+  "distinct_fits": 0,
+  "word_aligned_fits": 0,
+  "distinct_word_aligned": 0,
+  "rate": 0.0,
+  "examples_word_aligned": []
+ },
+ "Z32 homophonic": {
+  "windows": 28237223,
+  "fits": 8143,
+  "distinct_fits": 7548,
+  "word_aligned_fits": 431,
+  "distinct_word_aligned": 394,
+  "rate": 0.0002883782162289826,
+  "examples_word_aligned": [
+   "ABSALOMOABSALOMMYSONMYSONANDJOAB",
+   "ACQUAINTANCEWITHTHERIVALSACTIVSC",
+   "ADAYTHATJONATHANTHESONOFSAULSAID",
+   "ADEMONHEREANANGELTHEREORMANISBID",
+   "AFEWSECONDSTHEREWASNOTONEALIVEOF",
+   "AFIFTEENFOOTLEAPWECLEAREDAPILEOF",
+   "ALOOKINGGLASSIFTHATHERBREATHWILL",
+   "AMATCHADRIANTHOUGHTHISISLANDSEEM",
+   "ANCHORATTHYTHRONEANDTRUSTALONEIN",
+   "ANDASTHEVIOLETSBOWTHEIRHEADSWHEN",
+   "ANDBROUGHTITTOKINGSOLOMONANDWHEN",
+   "ANDDOORSOFINNOCENTSMALLTRADESMEN",
+   "ANDFAINTINGIMISTRUSTTHYGRACETHEN",
+   "ANDFELLERSFALLWHATIMIGHTHAVEBEEN",
+   "ANDGODAPPEAREDUNTOJACOBAGAINWHEN",
+   "ANDHARSHLYBUTRIGHTTHEREISALLIOWN",
+   "ANDINHABORBYTHERIVEROFGOZANANDIN",
+   "ANDINTELLIGENTBEYONDHISYEARSOFAN",
+   "ANDINTHESEVENTHDAYTHERESHALLBEAN",
+   "ANDISITONLYSAIDOFMANHISPEACEISIN",
+   "ANDITGIVETHLIGHTUNTOALLTHATAREIN",
+   "ANDLOSEHISOWNSOULORWHATSHALLAMAN",
+   "ANDNOEYEHADSEENMEISHOULDHAVEBEEN",
+   "ANDONTHESEVENTHDAYSHALLBEASOLEMN",
+   "ANDOUTOFTHECITIESWHICHHEHADTAKEN"
+  ]
+ },
+ "Z32 strict": {
+  "windows": 28237223,
+  "fits": 0,
+  "distinct_fits": 0,
+  "word_aligned_fits": 0,
+  "distinct_word_aligned": 0,
+  "rate": 0.0,
+  "examples_word_aligned": []
+ },
+ "Z32 homophonic+Z408key": {
+  "windows": 28237223,
+  "fits": 0,
+  "distinct_fits": 0,
+  "word_aligned_fits": 0,
+  "distinct_word_aligned": 0,
+  "rate": 0.0,
+  "examples_word_aligned": []
+ },
+ "Z32 homophonic+Z340key": {
+  "windows": 28237223,
+  "fits": 0,
+  "distinct_fits": 0,
+  "word_aligned_fits": 0,
+  "distinct_word_aligned": 0,
+  "rate": 0.0,
+  "examples_word_aligned": []
+ }
+}

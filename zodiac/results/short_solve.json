@@ -1,0 +1,2771 @@
+{
+ "summary": {
+  "Z13": {
+   "real_best": -32.5794153213501,
+   "null_min": -36.05072853317273,
+   "null_median": -33.612514482688965,
+   "null_max": -30.32043098087317,
+   "real_percentile_in_null": 0.775,
+   "distinct_best_answers_over_8_seeds": 1,
+   "answers": [
+    "OFTHEREMENTOM"
+   ]
+  },
+  "Z32": {
+   "real_best": -102.67816565717106,
+   "null_min": -105.61684777374342,
+   "null_median": -103.36121831231716,
+   "null_max": -101.18424623161968,
+   "real_percentile_in_null": 0.625,
+   "distinct_best_answers_over_8_seeds": 8,
+   "answers": [
+    "DOFTHERTHEREMENTHESTHESANDTHINGO",
+    "ELSOFTHEREANDTHEMANDINGTHERTHECL",
+    "EWASANDTHEPLANDINTHESOFTHERINGSW",
+    "FORTHEREDINTHESANDALLINGOFTHERSO",
+    "OWINGANDTHEREATHESOFTHERSOFTHEYW",
+    "SINTHECOUNDTHEREDTHANDTHESOFTHEI",
+    "SOFTHEREANDTHEMANDOFTHERESHALLYO",
+    "TINTHERESOFTHERETHEREDANDTHELOWI"
+   ]
+  }
+ },
+ "runs": [
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 0,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -32.94,
+     "OFTHEHERESTOR"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -34.9,
+     "WHENTSTOTHEWO"
+    ],
+    [
+     -35.34,
+     "ETHENANINTHEI"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 1,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -36.71,
+     "RNEATSTOTHERO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 2,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -34.88,
+     "ISTHERELESTIL"
+    ],
+    [
+     -34.9,
+     "WHENTSTOTHEWO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 3,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -32.79,
+     "OFTHERESENTOS"
+    ],
+    [
+     -32.94,
+     "OFTHEHERESTOR"
+    ],
+    [
+     -34.9,
+     "WHENTSTOTHEWO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 4,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -34.22,
+     "ODTHEHERESTOR"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -35.32,
+     "OOTHEHERESTOR"
+    ],
+    [
+     -37.06,
+     "EATHEREVENTEV"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 5,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -36.11,
+     "ETHEEVERETHER"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 6,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -35.56,
+     "CREATHTOTHECO"
+    ],
+    [
+     -36.65,
+     "SCENTITHTHESH"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z13",
+   "seed": 7,
+   "best": -32.5794153213501,
+   "plain": "OFTHEREMENTOM",
+   "top": [
+    [
+     -32.58,
+     "OFTHEREMENTOM"
+    ],
+    [
+     -32.94,
+     "OFTHEHERESTOR"
+    ],
+    [
+     -34.71,
+     "RMENTSTOTHERO"
+    ],
+    [
+     -36.4,
+     "DINGTOTHTANDH"
+    ],
+    [
+     -36.81,
+     "NTOHERESECONS"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 0,
+   "best": -102.67816565717106,
+   "plain": "OWINGANDTHEREATHESOFTHERSOFTHEYW",
+   "top": [
+    [
+     -102.68,
+     "OWINGANDTHEREATHESOFTHERSOFTHEYW"
+    ],
+    [
+     -104.12,
+     "EOFTHEREDINTHESOFTHEREDTHESTHEMO"
+    ],
+    [
+     -104.63,
+     "EOFTHEARANDTHESTHEREDWITHESANDCO"
+    ],
+    [
+     -105.86,
+     "AYINGTHESHALLTHERTHERTHESANDSOFY"
+    ],
+    [
+     -106.36,
+     "SOFTHEDTHECOMENTHEAREDTHESTINGSO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 1,
+   "best": -103.73285141695911,
+   "plain": "ELSOFTHEREANDTHEMANDINGTHERTHECL",
+   "top": [
+    [
+     -103.73,
+     "ELSOFTHEREANDTHEMANDINGTHERTHECL"
+    ],
+    [
+     -104.51,
+     "HOFTHERINTHEREWASANDSANDTHETHELO"
+    ],
+    [
+     -105.23,
+     "TIVERANDTHEREASTHESOFTHESTHEREWI"
+    ],
+    [
+     -105.38,
+     "HAVEREANDWITHESOFTHESTHETHERINGA"
+    ],
+    [
+     -105.61,
+     "FALLYINGTHEPRINGTHESTHESOFTHEREA"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 2,
+   "best": -102.74036008974795,
+   "plain": "SOFTHEREANDTHEMANDOFTHERESHALLYO",
+   "top": [
+    [
+     -102.74,
+     "SOFTHEREANDTHEMANDOFTHERESHALLYO"
+    ],
+    [
+     -105.09,
+     "SWITHTHESTHENTHEMANDTHERESOFALLW"
+    ],
+    [
+     -105.23,
+     "RINTHESWITHERESTHANDTHEFORTHEMAI"
+    ],
+    [
+     -105.26,
+     "ANDTHELOVERTHESTHINGTHEREATHOUSN"
+    ],
+    [
+     -106.23,
+     "SINTOTHERETHETHEROFALLTHESANDTHI"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 3,
+   "best": -103.6727683501878,
+   "plain": "DOFTHERTHEREMENTHESTHESANDTHINGO",
+   "top": [
+    [
+     -103.67,
+     "DOFTHERTHEREMENTHESTHESANDTHINGO"
+    ],
+    [
+     -104.51,
+     "RSWITHERESOFTHEREANDTHELORDINGAS"
+    ],
+    [
+     -105.63,
+     "ELCOMETHEARTHETHERINGOFTHESANDBL"
+    ],
+    [
+     -106.3,
+     "DINTHEANDTHEREASTOFTHELORDINGSWI"
+    ],
+    [
+     -106.55,
+     "TOYOURSEOFTHEREDTHELANDINTHERECO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 4,
+   "best": -103.25695744383168,
+   "plain": "TINTHERESOFTHERETHEREDANDTHELOWI",
+   "top": [
+    [
+     -103.26,
+     "TINTHERESOFTHERETHEREDANDTHELOWI"
+    ],
+    [
+     -104.29,
+     "EMANDINGSOFTHINTHEREDTHERETHECOM"
+    ],
+    [
+     -104.29,
+     "HAVESTHERESOFTHANDTHECONTHERINGA"
+    ],
+    [
+     -106.15,
+     "NYOURTHERTHESTANDTHETHESANDSOFMY"
+    ],
+    [
+     -106.38,
+     "TOFTHEARINGTHEREDTHESWITHTHERESO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 5,
+   "best": -104.45280968871728,
+   "plain": "FORTHEREDINTHESANDALLINGOFTHERSO",
+   "top": [
+    [
+     -104.45,
+     "FORTHEREDINTHESANDALLINGOFTHERSO"
+    ],
+    [
+     -104.61,
+     "EOFTHEREDINTHERETHANDTHEREYOURSO"
+    ],
+    [
+     -104.74,
+     "OWNTHERESOFTHEREDTHERINGSOFTHEYW"
+    ],
+    [
+     -105.22,
+     "TOTHESANDTHERSTHATTHECOMETHEREFO"
+    ],
+    [
+     -105.3,
+     "TOFTHEREATHEREDINTHEREDINTHESUPO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 6,
+   "best": -103.00439552135492,
+   "plain": "SINTHECOUNDTHEREDTHANDTHESOFTHEI",
+   "top": [
+    [
+     -103.0,
+     "SINTHECOUNDTHEREDTHANDTHESOFTHEI"
+    ],
+    [
+     -105.45,
+     "OFTHEARTHEREDANDTHESTHISCOUNTHEF"
+    ],
+    [
+     -105.5,
+     "ORETHESHALLTHEDWITHOUSANDOFTHEPR"
+    ],
+    [
+     -106.03,
+     "TIMESANDTHESTANDWITHECOUNTOTHERI"
+    ],
+    [
+     -106.44,
+     "HOFTHINGTHESWITHTHETHERETHESANDO"
+    ]
+   ]
+  },
+  {
+   "kind": "real",
+   "cipher": "Z32",
+   "seed": 7,
+   "best": -103.90668797560875,
+   "plain": "EWASANDTHEPLANDINTHESOFTHERINGSW",
+   "top": [
+    [
+     -103.91,
+     "EWASANDTHEPLANDINTHESOFTHERINGSW"
+    ],
+    [
+     -104.56,
+     "SOFTHEREDINTHEARTHEWASTHESTINGTO"
+    ],
+    [
+     -105.25,
+     "NINTHESOFTHEREASTHEDTHECONTHEPRI"
+    ],
+    [
+     -105.29,
+     "INGTHEREFORTHEREDTHEANDSWITHEMAN"
+    ],
+    [
+     -106.28,
+     "HINGWASTANDTHATHESOFTHERTHECOULI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 100,
+   "best": -36.05072853317273,
+   "plain": "ETHEETTHATAND",
+   "top": [
+    [
+     -36.05,
+     "ETHEETTHATAND"
+    ],
+    [
+     -36.4,
+     "ERSEETTHEREAD"
+    ],
+    [
+     -36.59,
+     "ERSEETTHEREDA"
+    ],
+    [
+     -37.64,
+     "SRESSTTHEREAD"
+    ],
+    [
+     -38.23,
+     "EAREESSINANDT"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 101,
+   "best": -32.85807854169218,
+   "plain": "NTHETRANDTHAT",
+   "top": [
+    [
+     -32.86,
+     "NTHETRANDTHAT"
+    ],
+    [
+     -34.2,
+     "DHESHANDTHENH"
+    ],
+    [
+     -34.37,
+     "STHATHESETHET"
+    ],
+    [
+     -34.53,
+     "TDANDINTHEAND"
+    ],
+    [
+     -34.77,
+     "TANDARETHINEA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 102,
+   "best": -34.30650517692578,
+   "plain": "NNOTTHETHEREH",
+   "top": [
+    [
+     -34.31,
+     "NNOTTHETHEREH"
+    ],
+    [
+     -34.73,
+     "SSWEETHEARTHA"
+    ],
+    [
+     -35.38,
+     "SSWEETHERETHR"
+    ],
+    [
+     -35.52,
+     "TTHEETHERETHR"
+    ],
+    [
+     -36.43,
+     "LLESSINSTHENT"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 103,
+   "best": -31.58974257227584,
+   "plain": "ASANDTHETHAND",
+   "top": [
+    [
+     -31.59,
+     "ASANDTHETHAND"
+    ],
+    [
+     -32.31,
+     "TOTHENDANDTHE"
+    ],
+    [
+     -32.73,
+     "EVERSTHATHERS"
+    ],
+    [
+     -32.75,
+     "EREWITHATHEDI"
+    ],
+    [
+     -32.84,
+     "EVERETHATHERE"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 104,
+   "best": -34.12198555933651,
+   "plain": "ATETHESTTHERE",
+   "top": [
+    [
+     -34.12,
+     "ATETHESTTHERE"
+    ],
+    [
+     -34.23,
+     "MEANDTHEEDAST"
+    ],
+    [
+     -34.55,
+     "REDINTHEENDST"
+    ],
+    [
+     -34.71,
+     "NTOTHESTTHOSE"
+    ],
+    [
+     -34.9,
+     "LEDINTHEENDST"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 105,
+   "best": -33.69093790766402,
+   "plain": "THEDTHEEANDAL",
+   "top": [
+    [
+     -33.69,
+     "THEDTHEEANDAL"
+    ],
+    [
+     -33.7,
+     "THENTHEEDANDS"
+    ],
+    [
+     -34.71,
+     "EDTHESTTOTHOU"
+    ],
+    [
+     -34.73,
+     "HATTHATTHETHE"
+    ],
+    [
+     -34.86,
+     "TREATHEETHATI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 106,
+   "best": -35.14759442558301,
+   "plain": "GHTHEETHESTOS",
+   "top": [
+    [
+     -35.15,
+     "GHTHEETHESTOS"
+    ],
+    [
+     -35.18,
+     "GHTHEETHENTIN"
+    ],
+    [
+     -35.44,
+     "HATALLTHESTOS"
+    ],
+    [
+     -37.4,
+     "OSESTTERTHECH"
+    ],
+    [
+     -37.51,
+     "ARERSSEDTHECH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 107,
+   "best": -31.58594480272933,
+   "plain": "ETANDANDTHEST",
+   "top": [
+    [
+     -31.59,
+     "ETANDANDTHEST"
+    ],
+    [
+     -31.64,
+     "NSTHETHESANDS"
+    ],
+    [
+     -32.63,
+     "NTHESHESTANDT"
+    ],
+    [
+     -33.85,
+     "HSANDANDSTHES"
+    ],
+    [
+     -33.89,
+     "RHISTINTHEREH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 108,
+   "best": -30.32043098087317,
+   "plain": "ANDTHERETHATA",
+   "top": [
+    [
+     -30.32,
+     "ANDTHERETHATA"
+    ],
+    [
+     -30.37,
+     "EOFTHERETHERE"
+    ],
+    [
+     -32.89,
+     "NDTHETOTHENIN"
+    ],
+    [
+     -35.44,
+     "NTHEAREREANDN"
+    ],
+    [
+     -36.15,
+     "HAVETHTHETHEH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 109,
+   "best": -32.362925428072714,
+   "plain": "EDTHENTHEDAND",
+   "top": [
+    [
+     -32.36,
+     "EDTHENTHEDAND"
+    ],
+    [
+     -33.2,
+     "INTHEATHINGAN"
+    ],
+    [
+     -33.5,
+     "THERESENTHESH"
+    ],
+    [
+     -33.5,
+     "HEARTHATHESHE"
+    ],
+    [
+     -33.79,
+     "NDSTHESANDRED"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 110,
+   "best": -32.411167533365926,
+   "plain": "HANDTHETHENAB",
+   "top": [
+    [
+     -32.41,
+     "HANDTHETHENAB"
+    ],
+    [
+     -32.78,
+     "EASTHETHERSAN"
+    ],
+    [
+     -32.92,
+     "ENOTHETHECONS"
+    ],
+    [
+     -33.41,
+     "THERETHETHEHA"
+    ],
+    [
+     -34.2,
+     "TREANTINTHERS"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 111,
+   "best": -32.857381105422974,
+   "plain": "STANTHEREASTO",
+   "top": [
+    [
+     -32.86,
+     "STANTHEREASTO"
+    ],
+    [
+     -33.75,
+     "HETHERNINTHES"
+    ],
+    [
+     -33.79,
+     "HETHERESETHEM"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 112,
+   "best": -34.993155002593994,
+   "plain": "STSTOTHEHANDO",
+   "top": [
+    [
+     -34.99,
+     "STSTOTHEHANDO"
+    ],
+    [
+     -35.06,
+     "HEHEREASANDTR"
+    ],
+    [
+     -35.33,
+     "THTHEHASANDLE"
+    ],
+    [
+     -35.33,
+     "HEHERESTSANDR"
+    ],
+    [
+     -35.56,
+     "HEHERENANDTHR"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 113,
+   "best": -32.71888795611068,
+   "plain": "GHTHENINTHEIR",
+   "top": [
+    [
+     -32.72,
+     "GHTHENINTHEIR"
+    ],
+    [
+     -33.57,
+     "NTSTHERESTORI"
+    ],
+    [
+     -33.99,
+     "REHENTOTHESOF"
+    ],
+    [
+     -34.23,
+     "REHENTOTHECOM"
+    ],
+    [
+     -36.36,
+     "PEHEDTOTHELOR"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 114,
+   "best": -33.471629769770345,
+   "plain": "NDTHEALLTHEEN",
+   "top": [
+    [
+     -33.47,
+     "NDTHEALLTHEEN"
+    ],
+    [
+     -33.89,
+     "INTHEALLTHEEI"
+    ],
+    [
+     -34.93,
+     "OTHELESSHALLO"
+    ],
+    [
+     -35.14,
+     "OTHERATTHERRO"
+    ],
+    [
+     -35.64,
+     "OMANTHEEARTTO"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 115,
+   "best": -33.5920524597168,
+   "plain": "DOTHESTANDSAT",
+   "top": [
+    [
+     -33.59,
+     "DOTHESTANDSAT"
+    ],
+    [
+     -34.19,
+     "NDTHESTIONSIT"
+    ],
+    [
+     -34.31,
+     "THESTHERETHRE"
+    ],
+    [
+     -34.32,
+     "HTANDEARTHERA"
+    ],
+    [
+     -34.38,
+     "HINGSANDTHADN"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 116,
+   "best": -33.32336783409119,
+   "plain": "TTHEREHESANDN",
+   "top": [
+    [
+     -33.32,
+     "TTHEREHESANDN"
+    ],
+    [
+     -34.16,
+     "TTHEREHELANDN"
+    ],
+    [
+     -34.57,
+     "SSINANINTHERE"
+    ],
+    [
+     -35.78,
+     "NNOTSTOTHERER"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 117,
+   "best": -33.30899691581726,
+   "plain": "SHOUSETHESTAN",
+   "top": [
+    [
+     -33.31,
+     "SHOUSETHESTAN"
+    ],
+    [
+     -33.5,
+     "RTHEREATERAND"
+    ],
+    [
+     -33.64,
+     "ENTHEDANDEARS"
+    ],
+    [
+     -33.71,
+     "SHOUSETHESTIL"
+    ],
+    [
+     -34.79,
+     "SANDSTHATSHIP"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 118,
+   "best": -33.816099405288696,
+   "plain": "HTANDTHENERSH",
+   "top": [
+    [
+     -33.82,
+     "HTANDTHENERSH"
+    ],
+    [
+     -34.28,
+     "SEDTHESITINGS"
+    ],
+    [
+     -34.43,
+     "SEFORESTOTHES"
+    ],
+    [
+     -34.55,
+     "REDTHERITINGR"
+    ],
+    [
+     -35.05,
+     "NECOMENTOTHAN"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 119,
+   "best": -34.17627022018445,
+   "plain": "REARTHERETOTH",
+   "top": [
+    [
+     -34.18,
+     "REARTHERETOTH"
+    ],
+    [
+     -35.22,
+     "TASTTHATHEREH"
+    ],
+    [
+     -35.39,
+     "AHEARTHANDEDT"
+    ],
+    [
+     -35.76,
+     "ERBEFORETHEHO"
+    ],
+    [
+     -35.97,
+     "ETHERATEDTOTA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 120,
+   "best": -33.80043314571387,
+   "plain": "RHEARETHINTHE",
+   "top": [
+    [
+     -33.8,
+     "RHEARETHINTHE"
+    ],
+    [
+     -33.99,
+     "EETHETHESTHAT"
+    ],
+    [
+     -34.0,
+     "NETINTHESTHAT"
+    ],
+    [
+     -35.06,
+     "ETIMEINTHANDI"
+    ],
+    [
+     -35.08,
+     "TTHETHATHEARH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 121,
+   "best": -34.105398628616456,
+   "plain": "RSTATTHETHERE",
+   "top": [
+    [
+     -34.11,
+     "RSTATTHETHERE"
+    ],
+    [
+     -34.97,
+     "ISHALLETHATIT"
+    ],
+    [
+     -35.02,
+     "RDTHEEMETHERE"
+    ],
+    [
+     -35.16,
+     "DWASTTHEAREDE"
+    ],
+    [
+     -36.06,
+     "OFTHEEARTEROR"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 122,
+   "best": -33.612514482688965,
+   "plain": "TEDTHESTANDSS",
+   "top": [
+    [
+     -33.61,
+     "TEDTHESTANDSS"
+    ],
+    [
+     -33.93,
+     "HDEANDTHERETT"
+    ],
+    [
+     -34.16,
+     "NTHESTANDTHAA"
+    ],
+    [
+     -34.99,
+     "NDTHEDONESTOO"
+    ],
+    [
+     -35.21,
+     "ETTERTHEWITHH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 123,
+   "best": -35.0251646529517,
+   "plain": "NTHERETHEESSE",
+   "top": [
+    [
+     -35.03,
+     "NTHERETHEESSE"
+    ],
+    [
+     -35.09,
+     "NDWITHEWHILLI"
+    ],
+    [
+     -35.25,
+     "SHEARTHETALLA"
+    ],
+    [
+     -35.31,
+     "ISHAVETHEALLA"
+    ],
+    [
+     -35.37,
+     "NDSATHESHALLA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 124,
+   "best": -33.730286598205566,
+   "plain": "IONOFTHEREHET",
+   "top": [
+    [
+     -33.73,
+     "IONOFTHEREHET"
+    ],
+    [
+     -34.36,
+     "NTOTHEREWEREE"
+    ],
+    [
+     -34.41,
+     "VISINTHEREHET"
+    ],
+    [
+     -36.45,
+     "RNINTHESUSESH"
+    ],
+    [
+     -37.06,
+     "HTSTHEREWEREE"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 125,
+   "best": -35.19566653842932,
+   "plain": "DEATHATTEREDI",
+   "top": [
+    [
+     -35.2,
+     "DEATHATTEREDI"
+    ],
+    [
+     -35.56,
+     "DEATHATTEREDF"
+    ],
+    [
+     -35.76,
+     "OHANDATTHEHOL"
+    ],
+    [
+     -35.8,
+     "NEATHATTERENO"
+    ],
+    [
+     -35.92,
+     "SETHATHHERESO"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 126,
+   "best": -31.721731636428956,
+   "plain": "NTHERTHETHERS",
+   "top": [
+    [
+     -31.72,
+     "NTHERTHETHERS"
+    ],
+    [
+     -32.47,
+     "RTHESTHETHESP"
+    ],
+    [
+     -32.84,
+     "ATHERTHETHERB"
+    ],
+    [
+     -33.59,
+     "MENTHENTERTHA"
+    ],
+    [
+     -33.9,
+     "THESTHESHOUTA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 127,
+   "best": -34.895315647125244,
+   "plain": "ASTILLITTHERS",
+   "top": [
+    [
+     -34.9,
+     "ASTILLITTHERS"
+    ],
+    [
+     -37.31,
+     "FORETTERRINGO"
+    ],
+    [
+     -37.66,
+     "IMSELLESSANDM"
+    ],
+    [
+     -38.66,
+     "THESEESEEANDH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 128,
+   "best": -31.749225051371297,
+   "plain": "SSTHANDTHESEA",
+   "top": [
+    [
+     -31.75,
+     "SSTHANDTHESEA"
+    ],
+    [
+     -33.63,
+     "SSTHEINTHESEE"
+    ],
+    [
+     -34.09,
+     "OONTHEANDTOTH"
+    ],
+    [
+     -34.24,
+     "SSTINTOTHESEN"
+    ],
+    [
+     -34.76,
+     "TTHEINTHESTSI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 129,
+   "best": -34.00458860397339,
+   "plain": "UTTHESHANDSAT",
+   "top": [
+    [
+     -34.0,
+     "UTTHESHANDSAT"
+    ],
+    [
+     -35.21,
+     "ATTHESHERESET"
+    ],
+    [
+     -35.53,
+     "ULLONEOFTHEFL"
+    ],
+    [
+     -35.63,
+     "FOOTHETHEREHO"
+    ],
+    [
+     -35.64,
+     "ILLANEARTHERL"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 130,
+   "best": -34.40728312962858,
+   "plain": "THHEREDINTHEE",
+   "top": [
+    [
+     -34.41,
+     "THHEREDINTHEE"
+    ],
+    [
+     -34.64,
+     "REENINTHERESS"
+    ],
+    [
+     -34.78,
+     "STTHEHERESTOO"
+    ],
+    [
+     -34.96,
+     "ESSONOFTHESEE"
+    ],
+    [
+     -35.9,
+     "ESSOFORTHESTT"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 131,
+   "best": -33.85346156590788,
+   "plain": "TWITHTHERETIM",
+   "top": [
+    [
+     -33.85,
+     "TWITHTHERETIM"
+    ],
+    [
+     -34.94,
+     "EARETOTHTHERS"
+    ],
+    [
+     -35.5,
+     "HATHERETOTHTH"
+    ],
+    [
+     -36.48,
+     "HHEHERETOTHES"
+    ],
+    [
+     -36.82,
+     "HLEHERETOTHEC"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 132,
+   "best": -35.20667606824247,
+   "plain": "ORTHTHATTERED",
+   "top": [
+    [
+     -35.21,
+     "ORTHTHATTERED"
+    ],
+    [
+     -35.49,
+     "METHTHATTHEHO"
+    ],
+    [
+     -35.93,
+     "WASTETHEENAND"
+    ],
+    [
+     -36.44,
+     "MEDITISTTHEHA"
+    ],
+    [
+     -36.46,
+     "NTHEREARRITIS"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 133,
+   "best": -33.826076494407715,
+   "plain": "RHETHATHEREDI",
+   "top": [
+    [
+     -33.83,
+     "RHETHATHEREDI"
+    ],
+    [
+     -34.19,
+     "RHETHATHEREDF"
+    ],
+    [
+     -34.21,
+     "ETHATHATHEHOL"
+    ],
+    [
+     -34.59,
+     "RHETHATHEREWA"
+    ],
+    [
+     -35.33,
+     "RIETINTHEREAD"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 134,
+   "best": -33.486684799194336,
+   "plain": "ISINTOTHESOFO",
+   "top": [
+    [
+     -33.49,
+     "ISINTOTHESOFO"
+    ],
+    [
+     -33.87,
+     "TOTHEREDFORAR"
+    ],
+    [
+     -35.24,
+     "AHANDEDSTHERE"
+    ],
+    [
+     -35.26,
+     "EHEINANDTHATA"
+    ],
+    [
+     -36.66,
+     "ITINEHEARTHEH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 135,
+   "best": -34.60651014919287,
+   "plain": "THTHERSESOFTH",
+   "top": [
+    [
+     -34.61,
+     "THTHERSESOFTH"
+    ],
+    [
+     -35.06,
+     "ISISTHATANDIN"
+    ],
+    [
+     -35.14,
+     "RERETHATANDRO"
+    ],
+    [
+     -35.57,
+     "STSTHATHTHESO"
+    ],
+    [
+     -35.58,
+     "HEHEARNANDTHE"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 136,
+   "best": -33.48121976852417,
+   "plain": "WERERANDTHEDA",
+   "top": [
+    [
+     -33.48,
+     "WERERANDTHEDA"
+    ],
+    [
+     -34.17,
+     "ITHTHETHERTHE"
+    ],
+    [
+     -35.01,
+     "THEHEAREDTHEA"
+    ],
+    [
+     -35.02,
+     "ITHTHETHISTHE"
+    ],
+    [
+     -35.94,
+     "DHEHEAVENTHEA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 137,
+   "best": -33.385574879582805,
+   "plain": "TOTHANDTHEETA",
+   "top": [
+    [
+     -33.39,
+     "TOTHANDTHEETA"
+    ],
+    [
+     -34.58,
+     "TYTHANDTHEETA"
+    ],
+    [
+     -34.94,
+     "ESANDTHENTTED"
+    ],
+    [
+     -35.71,
+     "ETHANDREALLEN"
+    ],
+    [
+     -35.74,
+     "ESTANDHEALLEN"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 138,
+   "best": -31.870071636390747,
+   "plain": "RTANDTHEREATE",
+   "top": [
+    [
+     -31.87,
+     "RTANDTHEREATE"
+    ],
+    [
+     -33.01,
+     "STANDTHESEATE"
+    ],
+    [
+     -33.05,
+     "RTAINTHEREATE"
+    ],
+    [
+     -33.16,
+     "EDEANDTHEREDR"
+    ],
+    [
+     -33.43,
+     "DEHEREANDTHET"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z13",
+   "seed": 139,
+   "best": -31.843328462791504,
+   "plain": "FATHETHANDTHE",
+   "top": [
+    [
+     -31.84,
+     "FATHETHANDTHE"
+    ],
+    [
+     -32.2,
+     "RETHATHEWITHA"
+    ],
+    [
+     -33.27,
+     "EDANDANDTHATD"
+    ],
+    [
+     -33.69,
+     "STANDANTHEARD"
+    ],
+    [
+     -33.81,
+     "ATINGINTHEIRG"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 100,
+   "best": -103.41365078116883,
+   "plain": "SOFTHERETHEREINTHESTHETHEREDANDW",
+   "top": [
+    [
+     -103.41,
+     "SOFTHERETHEREINTHESTHETHEREDANDW"
+    ],
+    [
+     -104.45,
+     "OUNTOTHETHERETHESTHEREWITHESANDB"
+    ],
+    [
+     -105.2,
+     "INTOTHEARTHANDTHESTHEARTHEREANDF"
+    ],
+    [
+     -105.64,
+     "LYTHESTERINGINGTHERTHESOFTHEANDW"
+    ],
+    [
+     -105.87,
+     "YFORTHENOFTHESANDSINANDTHESTHERW"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 101,
+   "best": -103.24601920512538,
+   "plain": "EOFTHEWITHEREANDTHEREDTHESTANDIN",
+   "top": [
+    [
+     -103.25,
+     "EOFTHEWITHEREANDTHEREDTHESTANDIN"
+    ],
+    [
+     -103.55,
+     "OMANDTHEINTHESTHERESOFTHEPRINGAN"
+    ],
+    [
+     -104.55,
+     "ANDTHECONTHINGOFTHEWASTHELOVERSE"
+    ],
+    [
+     -105.6,
+     "FMANDTHEWITHOULDERSOFTHESTERINGI"
+    ],
+    [
+     -105.8,
+     "RETHANDTHOUGHTHESTHEREDTHEWHICHI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 102,
+   "best": -103.4540638282144,
+   "plain": "MPLEANDFORETHEMANDTHERESANDTHEWI",
+   "top": [
+    [
+     -103.45,
+     "MPLEANDFORETHEMANDTHERESANDTHEWI"
+    ],
+    [
+     -104.48,
+     "HATHEPLANDTHETHERSOFTHERETHERING"
+    ],
+    [
+     -104.85,
+     "TOFTHANDINTHESTHEFORTHERESTHECOM"
+    ],
+    [
+     -105.49,
+     "DANDTHOFTHEMANDTHEARETHEWITHOURC"
+    ],
+    [
+     -105.97,
+     "HATHEFORTHERETHETHEREANDTHEANDSI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 103,
+   "best": -104.42850042823207,
+   "plain": "LANDINGISTHERESTANDTHETHESOFTHEW",
+   "top": [
+    [
+     -104.43,
+     "LANDINGISTHERESTANDTHETHESOFTHEW"
+    ],
+    [
+     -105.18,
+     "LANDINGINTHEREARTHESTHESANDANDOF"
+    ],
+    [
+     -105.52,
+     "DTHEREARETHERESANDTHEOFTHEMANDWI"
+    ],
+    [
+     -105.8,
+     "NDTHISSINTHERETHERESOFTHENTHELOV"
+    ],
+    [
+     -106.12,
+     "OFTHETHEREDITINGTHESANDFORETHELP"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 104,
+   "best": -101.48076794827824,
+   "plain": "YOFTHEREANDWITHERETHESOFTHESANDW",
+   "top": [
+    [
+     -101.48,
+     "YOFTHEREANDWITHERETHESOFTHESANDW"
+    ],
+    [
+     -102.79,
+     "WILLINTHESANDOFTHERETHEREDTHESAN"
+    ],
+    [
+     -103.0,
+     "KINGANDTHESANDTHERTHETHESTHEREWA"
+    ],
+    [
+     -103.34,
+     "WILLINTHESTOFTHEMANDSANDTHERESTO"
+    ],
+    [
+     -104.53,
+     "MGOINTHERESANDTHEREANDTHETHEREWA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 105,
+   "best": -102.9299718500991,
+   "plain": "LDINGANDTHERETHANDTHERESOFTHERSH",
+   "top": [
+    [
+     -102.93,
+     "LDINGANDTHERETHANDTHERESOFTHERSH"
+    ],
+    [
+     -104.59,
+     "FTHERETHEYOUREANDTHEINTOTHESANDS"
+    ],
+    [
+     -105.38,
+     "FTHEANDINGTHANDINTHESOFTHERTHEMT"
+    ],
+    [
+     -106.7,
+     "RSCOMENTHEWITHTHESTHEFORANDINGLI"
+    ],
+    [
+     -107.14,
+     "FROMEWITHINGTHESPRESTHATTHESANDS"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 106,
+   "best": -104.13245866133389,
+   "plain": "YOFTHENTHEREANDINGTOTHEREASTHERE",
+   "top": [
+    [
+     -104.13,
+     "YOFTHENTHEREANDINGTOTHEREASTHERE"
+    ],
+    [
+     -104.31,
+     "BEFORTHEMANDSANDTHESTHERESTHESUS"
+    ],
+    [
+     -104.91,
+     "MANDTHEREDINGOFTHESTHENINGTHERER"
+    ],
+    [
+     -105.45,
+     "UBLESSOFTHESTOTHEDINTHERETHEMANA"
+    ],
+    [
+     -105.72,
+     "FORTHEINTHEREANDTHESIGHTHELOVERE"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 107,
+   "best": -104.99199163559885,
+   "plain": "NYOURSANDTHESHALLEANDTHERINGANDW",
+   "top": [
+    [
+     -104.99,
+     "NYOURSANDTHESHALLEANDTHERINGANDW"
+    ],
+    [
+     -105.31,
+     "HALLINTHESTHERTHOUSEOFTHEREANDMY"
+    ],
+    [
+     -105.38,
+     "HEKINGTHEREFORTINGTHERESANDTHEYW"
+    ],
+    [
+     -106.09,
+     "THATHERTHESTHERINGSTHESOFTHEWORD"
+    ],
+    [
+     -106.15,
+     "ANDINTHANDTOFTHESTHERETHEREFORTH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 108,
+   "best": -103.28473105622456,
+   "plain": "TOURSINTHEREDTHESANDTHESANDTHEYW",
+   "top": [
+    [
+     -103.28,
+     "TOURSINTHEREDTHESANDTHESANDTHEYW"
+    ],
+    [
+     -103.71,
+     "DANDTHEREFORTHESTHATHTHESANDTHEC"
+    ],
+    [
+     -103.76,
+     "OUNDTHERINGTHERETHEREANDINTOTHES"
+    ],
+    [
+     -103.97,
+     "ECOMENTHESOFTHERELIGHTANDTHEREBU"
+    ],
+    [
+     -104.75,
+     "ETHESOFTHEANDTHESTINTHERETHEPROV"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 109,
+   "best": -103.5011914534785,
+   "plain": "LOVEANDINTHERESTHEREFORTHEREANDW",
+   "top": [
+    [
+     -103.5,
+     "LOVEANDINTHERESTHEREFORTHEREANDW"
+    ],
+    [
+     -104.08,
+     "MUCHANDANDTHEREINGTHESOFTHEHEREW"
+    ],
+    [
+     -105.32,
+     "SOFTHEREDINGTHESTINGTHEREATANDBL"
+    ],
+    [
+     -105.78,
+     "GLANDSTHERESOFTHERESTANDSTOTHEMI"
+    ],
+    [
+     -105.92,
+     "ALCOMEANDSINTHEREDINTHOUGHTHEREB"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 110,
+   "best": -102.31033380795674,
+   "plain": "LOVETHERESTHEMANDTHEREANDTHESOFP",
+   "top": [
+    [
+     -102.31,
+     "LOVETHERESTHEMANDTHEREANDTHESOFP"
+    ],
+    [
+     -103.3,
+     "PRINGOFTHECONTHESANDINTHEREVERYM"
+    ],
+    [
+     -104.36,
+     "COUREANDTHEARTHEPRINGSOFTHESHALL"
+    ],
+    [
+     -104.73,
+     "PLANDINGANDINTHESOFTHERTHESANDFA"
+    ],
+    [
+     -104.77,
+     "JUSTANDTHEINTHESOFTHERETHANDERSM"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 111,
+   "best": -104.43790699485194,
+   "plain": "ATANDTHELLINGSTHESTHEREANDTHECOM",
+   "top": [
+    [
+     -104.44,
+     "ATANDTHELLINGSTHESTHEREANDTHECOM"
+    ],
+    [
+     -105.05,
+     "HTHEMORESSINTHEREOFTHESANDTHEREW"
+    ],
+    [
+     -105.38,
+     "CECONTHELLOFTHEREANDWITHTHERINGS"
+    ],
+    [
+     -105.4,
+     "ONOTHERESSINGAINTHERETHEMANDTHEL"
+    ],
+    [
+     -106.05,
+     "ISINTHEREETHEREOFTHESOFTHESTANDM"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 112,
+   "best": -102.48717682033202,
+   "plain": "OMENTHERETHESOFTHESANDINANDTHEYW",
+   "top": [
+    [
+     -102.49,
+     "OMENTHERETHESOFTHESANDINANDTHEYW"
+    ],
+    [
+     -102.89,
+     "LISTHESANDTHEGROUNTOFTHEMANDTHEP"
+    ],
+    [
+     -103.26,
+     "DTHESTHINTHESANDANDTHERESOFTHEPL"
+    ],
+    [
+     -104.42,
+     "FTHENTHEREANDTHOURETHINGTHESANDW"
+    ],
+    [
+     -105.44,
+     "NDTHESTHEREDTHATHESTOFTHENTHELIK"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 113,
+   "best": -104.99604206989139,
+   "plain": "YWITHANDTHEREINTHESSOFTHESTOFTHE",
+   "top": [
+    [
+     -105.0,
+     "YWITHANDTHEREINTHESSOFTHESTOFTHE"
+    ],
+    [
+     -105.06,
+     "YWITHERETHEREINTHELLTHESANDFORMA"
+    ],
+    [
+     -105.37,
+     "YANDTHERESTOTHEMANDDINTHESHALLBE"
+    ],
+    [
+     -105.84,
+     "GSOFTHELOVERETHERESSINTHEREANDBE"
+    ],
+    [
+     -106.63,
+     "FTHERECOMETOTHEREALLTHANDTHEREAD"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 114,
+   "best": -103.52973380793506,
+   "plain": "SETHESANDTHETHERSOFTHEREANDTHELL",
+   "top": [
+    [
+     -103.53,
+     "SETHESANDTHETHERSOFTHEREANDTHELL"
+    ],
+    [
+     -103.82,
+     "ANDTHATSOFTHERINGOFTHERETHESWILL"
+    ],
+    [
+     -105.34,
+     "SOTHESHALLANDTHEREINGANDTHERTHEE"
+    ],
+    [
+     -106.16,
+     "EINTHEREARTHESTANDWILLANDTHESTOO"
+    ],
+    [
+     -106.66,
+     "NANDINGTHANDTHEYOURSTOTHETHERESS"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 115,
+   "best": -102.24639549960071,
+   "plain": "CKINGSOFTHERESHALLTHEREANDTHERET",
+   "top": [
+    [
+     -102.25,
+     "CKINGSOFTHERESHALLTHEREANDTHERET"
+    ],
+    [
+     -103.12,
+     "OFTHEREANDTHERESANDTHELOWITHEREN"
+    ],
+    [
+     -103.14,
+     "GLANDTHECOMENTHESOFTHEREDINTHENC"
+    ],
+    [
+     -106.69,
+     "UTTHEWITHEREDWILLANDTHERESTHANDH"
+    ],
+    [
+     -106.7,
+     "UNDTHESTHEWERESTILLINGANDTHEFORH"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 116,
+   "best": -102.56968433817835,
+   "plain": "KINGANDSTHERANDTHETHESOFTHERECOM",
+   "top": [
+    [
+     -102.57,
+     "KINGANDSTHERANDTHETHESOFTHERECOM"
+    ],
+    [
+     -103.14,
+     "BYTHERANDANDTHEWASTOFTHESANDINGC"
+    ],
+    [
+     -103.85,
+     "PARTHESINTHECOULDTHERSANDTHEFORM"
+    ],
+    [
+     -104.15,
+     "SPLACEANDTHELINGSOFTHEREDTHEFORM"
+    ],
+    [
+     -105.11,
+     "AKINGSANDTHESOFTHOUSANDBYTHEREWI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 117,
+   "best": -104.96719201382584,
+   "plain": "RSTHEMANDINTOTHECOUNDTHEREINTHEL",
+   "top": [
+    [
+     -104.97,
+     "RSTHEMANDINTOTHECOUNDTHEREINTHEL"
+    ],
+    [
+     -105.31,
+     "ALIVETHESOFTHEANDTHERTHEARTHOULD"
+    ],
+    [
+     -105.33,
+     "THEREATTHERESSINGOFTHERETHESANDM"
+    ],
+    [
+     -105.77,
+     "AYTHEREOFTHESTOTHESOFTHEAREDINGB"
+    ],
+    [
+     -105.8,
+     "RCOMETHEWASTHEANDTHENTHEREFOULDB"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 118,
+   "best": -103.47810251763707,
+   "plain": "LASTHANDTHANDTHESOFTHETHEPRINGWI",
+   "top": [
+    [
+     -103.48,
+     "LASTHANDTHANDTHESOFTHETHEPRINGWI"
+    ],
+    [
+     -104.11,
+     "MANDSANDTHANDTHEREDTHESTOTHEREWI"
+    ],
+    [
+     -104.64,
+     "MENTHESANDTHATTHESOFTHENTHEREOFL"
+    ],
+    [
+     -104.7,
+     "ANDSANDTHEBUTTHESOFTHINGTHERETHE"
+    ],
+    [
+     -104.72,
+     "STANDTHESCOMEANDANDINGTHERETHEPL"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 119,
+   "best": -104.36709603966654,
+   "plain": "UGHTANDOFTHERTHANDTHERESSINTHEYM",
+   "top": [
+    [
+     -104.37,
+     "UGHTANDOFTHERTHANDTHERESSINTHEYM"
+    ],
+    [
+     -104.86,
+     "INTHEREFORESTHEMENTHEREDTHESHALL"
+    ],
+    [
+     -105.45,
+     "WILLOFTHESANDSAREDTHEREDTHEROUGH"
+    ],
+    [
+     -105.93,
+     "OFTHESANDERTHEREDTHENINTHEDINGAL"
+    ],
+    [
+     -106.22,
+     "PLEANDINGINTHANDTOTHERESTOTHEREV"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 120,
+   "best": -105.40088718627382,
+   "plain": "TYOUSANDTHERTHEREOFTHEANDINTHISH",
+   "top": [
+    [
+     -105.4,
+     "TYOUSANDTHERTHEREOFTHEANDINTHISH"
+    ],
+    [
+     -105.52,
+     "DSANDTOTHEREDTHERETHERINGOFTHOUT"
+    ],
+    [
+     -106.01,
+     "EMANDTHANDTHESINGWILLTHEARTHERES"
+    ],
+    [
+     -106.24,
+     "DOMINTHEREANDTHEREWASTHETHESTHAT"
+    ],
+    [
+     -106.6,
+     "HECONTHERESTHANDTHEMOUTOFTHESTRA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 121,
+   "best": -102.44999585865952,
+   "plain": "KINGOFTHEREDANDTHERTHESWITHATION",
+   "top": [
+    [
+     -102.45,
+     "KINGOFTHEREDANDTHERTHESWITHATION"
+    ],
+    [
+     -103.94,
+     "GAINTHERESTHATHEREDANDFROMTHECOU"
+    ],
+    [
+     -103.98,
+     "YFROMTHANDTHETHEANDTHEREWITHESUS"
+    ],
+    [
+     -105.61,
+     "SOFTHEREALLETHETHANDINTHEANDTHEM"
+    ],
+    [
+     -106.13,
+     "UTOFTHEWILLASTANDINANDTHEREANDMY"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 122,
+   "best": -104.87390524439103,
+   "plain": "DTHEGREANDTHERESSTANDTHEREOFTHEM",
+   "top": [
+    [
+     -104.87,
+     "DTHEGREANDTHERESSTANDTHEREOFTHEM"
+    ],
+    [
+     -106.41,
+     "DSTHEREANDINTHELLSANDTHERETHOUWI"
+    ],
+    [
+     -107.68,
+     "RTHEAVEFORESTHALLTHEREDANDINTHEM"
+    ],
+    [
+     -107.87,
+     "YTHESANDSTANDWILLTHEYOURETHINGCO"
+    ],
+    [
+     -107.98,
+     "THEREINTHECOMEATTHESTHERETHINGLY"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 123,
+   "best": -102.23344238153072,
+   "plain": "CKINGANDTHEMANDSTHEROFTHERESTHEY",
+   "top": [
+    [
+     -102.23,
+     "CKINGANDTHEMANDSTHEROFTHERESTHEY"
+    ],
+    [
+     -104.89,
+     "BEFORTHESTTHERETHANDSOFTHENTHEMI"
+    ],
+    [
+     -105.64,
+     "USINTOTHEMANDTHETHERECOMETHEINGW"
+    ],
+    [
+     -106.79,
+     "WHATHINTHEMORETHESANDONEOFTHEREL"
+    ],
+    [
+     -107.22,
+     "CEANDINTHERTHATSINGTHEREYOUSANDW"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 124,
+   "best": -103.52392197963957,
+   "plain": "YOFTHERETHESOFTHESTHATTHEANDTHEL",
+   "top": [
+    [
+     -103.52,
+     "YOFTHERETHESOFTHESTHATTHEANDTHEL"
+    ],
+    [
+     -104.58,
+     "ISTANDTHESTHERECOMENTHETHEREANDB"
+    ],
+    [
+     -104.6,
+     "YOURETHATTHEAVETHERETHESANDINGOF"
+    ],
+    [
+     -104.95,
+     "UBLINGSTOFTHEREDTHENTHEDTHESANDW"
+    ],
+    [
+     -105.06,
+     "MANDOFTHEWASSINTHECOMENTHERINGBY"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 125,
+   "best": -102.20080979204289,
+   "plain": "GANDTHESOFTHERETHANDTHESTHATTHEM",
+   "top": [
+    [
+     -102.2,
+     "GANDTHESOFTHERETHANDTHESTHATTHEM"
+    ],
+    [
+     -102.33,
+     "YOFTHESANDTHEREDTHELOVERTHINTHEC"
+    ],
+    [
+     -104.86,
+     "YWHATTHELOVERANDANDTHERTHESTHING"
+    ],
+    [
+     -105.92,
+     "ILLINGTHERETHEANDTHERTHESTHISFAC"
+    ],
+    [
+     -106.11,
+     "GLEANDYOURINTHEREANDOFTHESTHEREM"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 126,
+   "best": -102.29402570444796,
+   "plain": "MEANDWITHANDTHERSOFTHETHERETHING",
+   "top": [
+    [
+     -102.29,
+     "MEANDWITHANDTHERSOFTHETHERETHING"
+    ],
+    [
+     -102.33,
+     "YINTHETHERETHESOFTHERINGSANDTHEB"
+    ],
+    [
+     -103.39,
+     "UTOFTHELOVERSOFTHESOFTHEMANDTHEG"
+    ],
+    [
+     -104.47,
+     "OFTHECONTHERETHATHESOFTHEWILLBED"
+    ],
+    [
+     -104.74,
+     "COUNDTHETHERETHEREATIONTHANDTHEY"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 127,
+   "best": -102.01241392586027,
+   "plain": "KINGOFTHEWITHESANDTHEREDTHERETHE",
+   "top": [
+    [
+     -102.01,
+     "KINGOFTHEWITHESANDTHEREDTHERETHE"
+    ],
+    [
+     -102.41,
+     "LYINANDTHESTANDTHESOFTHERETHEREF"
+    ],
+    [
+     -105.99,
+     "SHALLANDINTHERETHEMENTHEFORATION"
+    ],
+    [
+     -106.53,
+     "STERINGSOFTHELORDANDTHEATHEWITHT"
+    ],
+    [
+     -106.82,
+     "FTHEMANTHELOVERESANDINGANDTHANDI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 128,
+   "best": -105.61684777374342,
+   "plain": "GINTHEREFROMTHATHERANDSANDSHALLY",
+   "top": [
+    [
+     -105.62,
+     "GINTHEREFROMTHATHERANDSANDSHALLY"
+    ],
+    [
+     -105.85,
+     "USANDTHINGOFTHERETHERATELLTHEREI"
+    ],
+    [
+     -105.85,
+     "DBETHERINTHESANDTHENTHERTHEPROUG"
+    ],
+    [
+     -106.4,
+     "NDTHEINTHEARTHERETHETHESTHERSOFW"
+    ],
+    [
+     -108.36,
+     "VENINTHESANDEREOFTHETHESTHERSHAL"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 129,
+   "best": -102.47539142472027,
+   "plain": "SOFTHEPRINGTHETHEREDANDSANDTHEYW",
+   "top": [
+    [
+     -102.48,
+     "SOFTHEPRINGTHETHEREDANDSANDTHEYW"
+    ],
+    [
+     -103.57,
+     "SKINGANDTHEREARTHANDTHESTHESOFMY"
+    ],
+    [
+     -104.38,
+     "GOFTHEANDTHERESTANDTHINGSINTHELO"
+    ],
+    [
+     -104.8,
+     "TRAINTHEREANDTHESTHESOFTHOUSINGW"
+    ],
+    [
+     -105.08,
+     "OLDTHERETHATHESTANDTHEFORETHEREW"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 130,
+   "best": -102.67684052746117,
+   "plain": "ILLASTHEREOFTHERETHEMANDTHERINGS",
+   "top": [
+    [
+     -102.68,
+     "ILLASTHEREOFTHERETHEMANDTHERINGS"
+    ],
+    [
+     -103.34,
+     "UTTHERETHINGANDTHANDSOFTHESTHERE"
+    ],
+    [
+     -104.65,
+     "LYYOUNDINGTHERETHEMANDTHEOFTHESU"
+    ],
+    [
+     -105.1,
+     "MOONANDSTHESTHERETHESANDTHERINGA"
+    ],
+    [
+     -106.97,
+     "APPERANDINTHEYOURESTHATHESOFTHER"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 131,
+   "best": -101.18424623161968,
+   "plain": "VETHESANDTHETHESOFTHERINGANDTHEL",
+   "top": [
+    [
+     -101.18,
+     "VETHESANDTHETHESOFTHERINGANDTHEL"
+    ],
+    [
+     -102.58,
+     "VETHERETHINGANDTHESOFTHEREDANDSM"
+    ],
+    [
+     -104.49,
+     "KINGINTHERETHEREANDANDINGTHESTOF"
+    ],
+    [
+     -105.01,
+     "UTOFTHEFORTHATTHANDTHERESETHINGW"
+    ],
+    [
+     -105.65,
+     "INGINTHERETHATHERSANDTHETHEANDFO"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 132,
+   "best": -104.4387633375174,
+   "plain": "CEOFTHERANDTHESANDTHESTOTHERETOT",
+   "top": [
+    [
+     -104.44,
+     "CEOFTHERANDTHESANDTHESTOTHERETOT"
+    ],
+    [
+     -105.56,
+     "GAINTHERECOMEANDTHESTHESTHEANDID"
+    ],
+    [
+     -106.25,
+     "NDTHESWITHINGTHANDTHESTOFTHEARTR"
+    ],
+    [
+     -106.51,
+     "OFTHERETHENTOTHEMANDSINTHEREASTS"
+    ],
+    [
+     -106.57,
+     "BYTHEREDINTHEPRESOFTHEFOUNDTHATA"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 133,
+   "best": -104.63951654941869,
+   "plain": "ANDTHINTHERESANDINTHEREFORETHESP",
+   "top": [
+    [
+     -104.64,
+     "ANDTHINTHERESANDINTHEREFORETHESP"
+    ],
+    [
+     -105.23,
+     "YFORESORTHERETHESANDANDTHEWITHEM"
+    ],
+    [
+     -105.91,
+     "SOFTHESTHETHEFORETHERWILLANDTHEJ"
+    ],
+    [
+     -106.33,
+     "COMENTHELOVERTHATHEYOURSOFTHEPRI"
+    ],
+    [
+     -106.63,
+     "PLEARTHATIONTHESTHEWITHOUNDTHATC"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 134,
+   "best": -102.58715596085756,
+   "plain": "CHANDTHERETHEREINTHEREANDOFTHESU",
+   "top": [
+    [
+     -102.59,
+     "CHANDTHERETHEREINTHEREANDOFTHESU"
+    ],
+    [
+     -102.65,
+     "KINGSTHERETHERANDTHESOFTHEMOVERY"
+    ],
+    [
+     -103.26,
+     "SANDTHERETHANDTHEMANTHEREFORINGC"
+    ],
+    [
+     -104.89,
+     "ONOFTHERETHERTHETHESTANDTHEWASSI"
+    ],
+    [
+     -105.41,
+     "CKINGTHERSTANDTHEMATTHERESSOFTHE"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 135,
+   "best": -103.36121831231716,
+   "plain": "UTTHEREANDANDTHESANDTHERETHEFORA",
+   "top": [
+    [
+     -103.36,
+     "UTTHEREANDANDTHESANDTHERETHEFORA"
+    ],
+    [
+     -105.17,
+     "UTTHERTHEMANDTHESWITHEARTHESOFTH"
+    ],
+    [
+     -105.26,
+     "LAANDTHESOFTHETHESANDINTHESTHERE"
+    ],
+    [
+     -105.44,
+     "ISSOFTHEARTHETHETHEMANDTHEPRINGE"
+    ],
+    [
+     -105.68,
+     "UTTOTHERINGTHESTHEWILLTHESANDFOR"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 136,
+   "best": -101.76215435383085,
+   "plain": "STANDTHERESANDTHEMANDTHERINGTHEY",
+   "top": [
+    [
+     -101.76,
+     "STANDTHERESANDTHEMANDTHERINGTHEY"
+    ],
+    [
+     -102.68,
+     "TTHERINGOFTHEREOFTHEMANDTHESANDT"
+    ],
+    [
+     -106.01,
+     "TTHESTHERETHEREANDWITHERESINTHEM"
+    ],
+    [
+     -106.46,
+     "CEOFTHERESCOMEANDWITHELORDTHOUGH"
+    ],
+    [
+     -106.81,
+     "SWITHATIONSINGOFTHERTHEDFORTHEMB"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 137,
+   "best": -104.59576624129701,
+   "plain": "LTHESANDTOTHERANDTHEHAVESOFTHEMI",
+   "top": [
+    [
+     -104.6,
+     "LTHESANDTOTHERANDTHEHAVESOFTHEMI"
+    ],
+    [
+     -105.26,
+     "LTERINGOFTHEAVENTHERESTHANDTHESU"
+    ],
+    [
+     -105.4,
+     "COMESOFTHERESTANDTHEHERINGSOULDB"
+    ],
+    [
+     -105.48,
+     "FROMINGANDTHESOFTHEMENTTHEARTHEC"
+    ],
+    [
+     -105.72,
+     "MTHESTANDTHERECOUNDEDINGSOFTHERI"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 138,
+   "best": -103.85113800957023,
+   "plain": "COMEANDWITHESOFTHETHERESTHEREASU",
+   "top": [
+    [
+     -103.85,
+     "COMEANDWITHESOFTHETHERESTHEREASU"
+    ],
+    [
+     -105.57,
+     "MSANDSINTHEANDTHEARTHEREFORETHEW"
+    ],
+    [
+     -105.6,
+     "YOFTHEDINTOTHERESTHESTANDOFTHENC"
+    ],
+    [
+     -106.71,
+     "PLANDTHERETHEWASTHELORIESFORTHEY"
+    ],
+    [
+     -107.38,
+     "OFTHESHALLYOURESTORIGHTANDTHESAM"
+    ]
+   ]
+  },
+  {
+   "kind": "null",
+   "cipher": "Z32",
+   "seed": 139,
+   "best": -103.25989690143876,
+   "plain": "FALLTHERESTANDANDTHECONTHEREINGM",
+   "top": [
+    [
+     -103.26,
+     "FALLTHERESTANDANDTHECONTHEREINGM"
+    ],
+    [
+     -103.99,
+     "FATHESTHEREANDANDSOFTHERETHINGLY"
+    ],
+    [
+     -105.39,
+     "YINTHEWASTHANDINGSOFTHEREWITHAND"
+    ],
+    [
+     -105.83,
+     "KINGTHEREFOUNDINGTHESTHAVETHEREC"
+    ],
+    [
+     -108.54,
+     "SANDEREWITHEREARESTHATHERETHOULD"
+    ]
+   ]
+  }
+ ]
+}

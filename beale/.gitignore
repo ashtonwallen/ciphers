@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Re-downloadable corpus (data/corpus/manifest.csv lists it)
+data/corpus/gutenberg/
+data/corpus/*
+!data/corpus/manifest.csv
+
+# Generated search output (large; kept by the nightly backup)
+results/search/
+results/search_known90/
